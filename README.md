@@ -3,22 +3,22 @@
 ![FOSS Index - Good software. Yours to run.](docs/readme/banner.png)
 
 [![License: AGPL-3.0-only](https://img.shields.io/badge/license-AGPL--3.0--only-blue)](LICENSE)
-[![Listings: 117 tools](docs/readme/badge-listings.svg)](https://index.fossadmin.com)
-[![Site: index.fossadmin.com](docs/readme/badge-site.svg)](https://index.fossadmin.com)
+[![Listings: 117 tools](docs/readme/badge-listings.svg)](https://fossindex.org)
+[![Site: fossindex.org](docs/readme/badge-site.svg)](https://fossindex.org)
 [![Support: GitHub Sponsors](docs/readme/badge-sponsors.svg)](https://github.com/sponsors/fossadmin)
 [![Support: Liberapay](docs/readme/badge-support.svg)](https://liberapay.com/foss-index/)
 [![Deploy](https://github.com/fossadmin/foss-index/actions/workflows/pages.yml/badge.svg)](https://github.com/fossadmin/foss-index/actions/workflows/pages.yml)
 
-[About](https://index.fossadmin.com/about/) / [Funding](https://index.fossadmin.com/funding/) / [Sponsor](https://index.fossadmin.com/sponsor/) / [Submit a tool](https://index.fossadmin.com/submit/) / [Contributing](CONTRIBUTING.md) / [License](LICENSE)
+[About](https://fossindex.org/about/) / [Funding](https://fossindex.org/funding/) / [Sponsor](https://fossindex.org/sponsor/) / [Submit a tool](https://fossindex.org/submit/) / [Contributing](CONTRIBUTING.md) / [License](LICENSE)
 
 A curated, plain-HTML directory of open-source software. Each listing shows
 the project's license, its recorded release and changelog, and a "Support this
-project" panel. Live at **https://index.fossadmin.com**. It is a starting
+project" panel. Live at **https://fossindex.org**. It is a starting
 point, not a ranking.
 
 Built with Astro. The site is static: no server runtime and no accounts.
 Fonts, icons and images are served locally. Hosted
-[Umami](https://index.fossadmin.com/about/#what-about-privacy-here) provides disclosed,
+[Umami](https://fossindex.org/about/#what-about-privacy-here) provides disclosed,
 cookie-free analytics and honors Do Not Track.
 
 ![A short tour of the FOSS Index: browsing the catalog, a category page, and a listing with its quick-start tabs.](docs/readme/tour.gif)
@@ -59,7 +59,7 @@ name, purpose and license search and the `/` shortcut. Without JavaScript the
 search control is hidden and every listing remains available.
 
 Fonts, icons and images are served locally, with no embedded widgets. Hosted
-[Umami](https://index.fossadmin.com/about/#what-about-privacy-here) loads a third-party
+[Umami](https://fossindex.org/about/#what-about-privacy-here) loads a third-party
 analytics script and sends analytics events. It uses no cookies and honors Do
 Not Track. The About page explains what it records.
 
@@ -164,7 +164,7 @@ GitLab Pages builds and publishes `dist/` from the default branch
 (`npm ci`, then `npm run build`). Nothing needs to run on a server.
 
 Astro reads `CI_PAGES_URL` to set the hostname and base path; locally it falls
-back to `https://index.fossadmin.com`. Published metadata updates stay manual:
+back to `https://fossindex.org`. Published metadata updates stay manual:
 check, review the candidate, apply, build, commit and push. No recurring
 schedule or automatic source writes are enabled.
 

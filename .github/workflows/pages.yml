@@ -40,7 +40,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: https://index.fossadmin.com
+      url: https://fossindex.org
     steps:
       - uses: actions/deploy-pages@v4
 

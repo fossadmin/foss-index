@@ -192,20 +192,20 @@ else {
 }
 const sizes = { 'dist/media/tour.mp4': 4573900, 'dist/media/tour-mobile.mp4': 12119955 };
 
-// Canonical-domain guard: the public origin is https://index.fossadmin.com
+// Canonical-domain guard: the public origin is https://fossindex.org
 // everywhere. On CI, CI_PAGES_URL is the gitlab.io Pages domain and must never
 // leak into canonical links or the sitemap (regression: 2026-11-13 deploy
 // 3f57ef2 canonicalized every page to foss-index-d1c2ba.gitlab.io).
 {
   const home = read('dist/index.html');
   const canonical = (home.match(/<link rel="canonical" href="([^"]+)"/)||[])[1];
-  if (canonical !== 'https://index.fossadmin.com/') fails.push('homepage canonical must be https://index.fossadmin.com/, got '+canonical);
+  if (canonical !== 'https://fossindex.org/') fails.push('homepage canonical must be https://fossindex.org/, got '+canonical);
   const smPath = new URL('../dist/sitemap-0.xml', import.meta.url);
   if (!fs.existsSync(smPath)) { fails.push('sitemap-0.xml missing from dist (sitemap integration dropped?)'); }
   else {
     const sitemap = fs.readFileSync(smPath, 'utf8');
-    if (sitemap.includes('gitlab.io')) fails.push('sitemap URLs must use index.fossadmin.com, found gitlab.io');
-    if (!sitemap.includes('<loc>https://index.fossadmin.com/</loc>')) fails.push('sitemap must list the custom-domain homepage');
+    if (sitemap.includes('gitlab.io')) fails.push('sitemap URLs must use fossindex.org, found gitlab.io');
+    if (!sitemap.includes('<loc>https://fossindex.org/</loc>')) fails.push('sitemap must list the custom-domain homepage');
   }
 }
 for (const [f, want] of Object.entries(sizes)) {
@@ -218,7 +218,7 @@ if (!home.includes('data-tour-open')) fails.push('homepage: tour button must ren
 // with query strings and URL fragments stripped, restricted to the production
 // hostname; the About privacy answer must carry the real disclosure (region,
 // retention) and the footer must link to it.
-const scriptRe = /<script defer src="https:\/\/cloud\.umami\.is\/script\.js" data-website-id="0b53e35a-33df-477d-a489-f81c79aa0277" data-domains="index\.fossadmin\.com" data-exclude-search="true" data-exclude-hash="true" data-do-not-track="true"><\/script>/;
+const scriptRe = /<script defer src="https:\/\/cloud\.umami\.is\/script\.js" data-website-id="0b53e35a-33df-477d-a489-f81c79aa0277" data-domains="fossindex\.org,index\.fossadmin\.com" data-exclude-search="true" data-exclude-hash="true" data-do-not-track="true"><\/script>/;
 for (const page of ['dist/index.html', 'dist/about/index.html']) {
  if (!fs.existsSync(new URL('../'+page, import.meta.url))) { fails.push(page+': missing from dist'); continue; }
  const html = read(page);

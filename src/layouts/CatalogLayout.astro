@@ -5,7 +5,7 @@ import interSemibold from '../assets/fonts/inter-latin-600-normal.woff2?url';
 import loraMedium from '../assets/fonts/lora-latin-500-normal.woff2?url';
 import { catalog } from '../lib/catalog';
 const { groups, tools, tags } = await catalog();
-const { title = 'Discover open source.', description = 'Discover open source. Support the projects.', active = 'all', canonical, ogImage = 'https://index.fossadmin.com/og-image.png', ogImageWidth = '1200', ogImageHeight = '630', ogImageType = 'image/png', serifBody = false } = Astro.props;
+const { title = 'Discover open source.', description = 'Discover open source. Support the projects.', active = 'all', canonical, ogImage = 'https://fossindex.org/og-image.png', ogImageWidth = '1200', ogImageHeight = '630', ogImageType = 'image/png', serifBody = false } = Astro.props;
 const base = import.meta.env.BASE_URL;
 const canonicalUrl = canonical ?? (Astro.site ? new URL(Astro.url.pathname, Astro.site).href : undefined);
 ---
@@ -169,6 +169,6 @@ const canonicalUrl = canonical ?? (Astro.site ? new URL(Astro.url.pathname, Astr
         });
       })();
     </script>
-    <script defer src="https://cloud.umami.is/script.js" data-website-id="0b53e35a-33df-477d-a489-f81c79aa0277" data-domains="index.fossadmin.com" data-exclude-search="true" data-exclude-hash="true" data-do-not-track="true"></script>
+    <script defer src="https://cloud.umami.is/script.js" data-website-id="0b53e35a-33df-477d-a489-f81c79aa0277" data-domains="fossindex.org,index.fossadmin.com" data-exclude-search="true" data-exclude-hash="true" data-do-not-track="true"></script>
   </body>
 </html>

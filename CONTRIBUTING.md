@@ -5,7 +5,7 @@ goes in, and we keep it that way.
 
 ## Suggest a tool
 
-Use the [Submit page](https://index.fossadmin.com/submit/) on the site. Tell
+Use the [Submit page](https://fossindex.org/submit/) on the site. Tell
 us what it does and why it belongs. A suggestion is not a listing: we check
 the license, the project sources and the install docs first.
 
@@ -19,7 +19,7 @@ screenshot of what looks wrong helps.
 
 The README covers running it locally and how the release and license data is
 checked. Keep changes small and reviewable. Do not add tracking, accounts or
-additional third-party scripts. The disclosed hosted-[Umami](https://index.fossadmin.com/about/#what-about-privacy-here)
+additional third-party scripts. The disclosed hosted-[Umami](https://fossindex.org/about/#what-about-privacy-here)
 analytics counter is an intentional exception.
 
 ## Adding a listing
