@@ -109,6 +109,8 @@ from the frontmatter, and missing metadata fails the build.
 
 To suggest a tool, use the Submit page on the site.
 
+Listed projects can show a badge: see the [listing badge page](https://fossindex.org/badge/).
+
 ## Check release and license data
 
 ```sh

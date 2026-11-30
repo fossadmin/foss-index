@@ -43,3 +43,5 @@ recommend, and useful to people who want to choose open-source software. Listing
 free and cannot be bought. If the tool goes in, its page links to the
 project's own support channels so the people who rely on it can help
 fund it.
+
+Once you're listed, you can [show a badge](/badge/).
