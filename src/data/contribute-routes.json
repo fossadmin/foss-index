@@ -1681,5 +1681,25 @@
     "note": "the replaceable research policies, the most interesting contribution surface."
    }
   ]
+ },
+ "tools/lumi-eggcracker": {
+  "checkedOn": "November 29, 2026",
+  "routes": [
+   {
+    "label": "Read the contributor guide",
+    "href": "https://github.com/noqt/Lumi-Eggcracker/blob/main/CONTRIBUTING.md",
+    "note": "the project's own contribution path."
+   },
+   {
+    "label": "Report a miss from a qualified run",
+    "href": "https://github.com/noqt/Lumi-Eggcracker/issues",
+    "note": "the project explicitly invites reproducible misses."
+   },
+   {
+    "label": "Ask in current-run Q&A",
+    "href": "https://github.com/noqt/Lumi-Eggcracker/discussions/categories/q-a",
+    "note": "the maintainer's public support channel."
+   }
+  ]
  }
 }

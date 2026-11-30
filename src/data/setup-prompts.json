@@ -1245,5 +1245,15 @@
         "stop": "docker compose down without -v keeps data; remove the images and clone to fully uninstall."
       }
     }
+  },
+  "tools/lumi-eggcracker": {
+    "purpose": "AI kill switch for Linux: stop an unapproved local AI workload and its process tree from outside the sandbox, with a receipt",
+    "checkedOn": "2026-11-29",
+    "cls": "desktop",
+    "methods": {
+      "Linux": {
+        "stop": "Nothing is installed by the preview; delete the download directory. A qualified first-kill install is removed with the project's documented uninstall."
+      }
+    }
   }
 }

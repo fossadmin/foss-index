@@ -3152,5 +3152,22 @@
     "a": "A stated research preview (v0.1.0) from a university lab, first public commits in October 2026: expect evolving CLIs and configs, pinned toolchain updates via elan, and an allowlist step for the hosted workbench. Self-hosting adds Docker upkeep and about 30 GiB of disk per concurrent Mathlib run."
    }
   ]
+ },
+ "tools/lumi-eggcracker": {
+  "heading": "A kill switch that argues its own limits.",
+  "qas": [
+   {
+    "q": "What does it run on?",
+    "a": "Native Linux with unified cgroup v2, and only four qualified AI workload profiles in the current alpha. The offline preview runs anywhere with Python 3.11+. The first-kill demonstration requires a disposable Ubuntu host with root, systemd and 7 GiB of memory."
+   },
+   {
+    "q": "Where is my data?",
+    "a": "The project states there is no telemetry. The preview is fully offline. The first-kill path downloads signed release assets and, only after an explicit consent flag, a third-party Qwen model; the preflight itself makes no network request."
+   },
+   {
+    "q": "What will I maintain?",
+    "a": "An intentionally limited alpha (v1.0.10): pinned source snapshots and release identity checks, a stated qualification boundary, and a project that asks you to report misses. Expect the qualified profiles and host requirements to move as field reports come in."
+   }
+  ]
  }
 }

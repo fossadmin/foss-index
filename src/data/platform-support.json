@@ -2645,5 +2645,16 @@
     ],
     "selfHost": true,
     "note": "The CLI replay runs fully local with no model calls. The hosted workbench is an allowlisted preview and live runs need your own model-provider key, which can incur provider charges. The workbench self-hosts with Docker Compose."
+  },
+  "tools/lumi-eggcracker": {
+    "checkedOn": "2026-11-29",
+    "platforms": [
+      {
+        "name": "Linux",
+        "kind": "cgroup v2 guard, source checkout; offline preview runs anywhere",
+        "url": "https://github.com/noqt/Lumi-Eggcracker"
+      }
+    ],
+    "note": "Native Linux with unified cgroup v2 for the real guard; the first-kill demo requires a disposable Ubuntu host with root. The observe-first preview is offline and runs on any Python 3.11+."
   }
 }
