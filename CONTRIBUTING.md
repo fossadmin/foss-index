@@ -5,8 +5,9 @@ goes in, and we keep it that way.
 
 ## Suggest a tool
 
-Use the [Submit page](https://fossindex.org/submit/) on the site. Tell
-us what it does and why it belongs. A suggestion is not a listing: we check
+Open the [Submit a tool issue form](https://github.com/fossadmin/foss-index/issues/new?template=submit-a-tool.yml) and tell
+us what it does and why it belongs. The [Submit page](https://fossindex.org/submit/)
+lists what to include. A suggestion is not a listing: we check
 the license, the project sources and the install docs first.
 Projects should be at least 90 days old, with some public history.
 
