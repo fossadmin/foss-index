@@ -2628,5 +2628,22 @@
       }
     ],
     "note": "The GTA Guard desktop app is Windows x64 only; macOS and Linux installers are not provided. The browser tools run anywhere and upload nothing. Source builds need Node.js 20+."
+  },
+  "tools/theoremos": {
+    "checkedOn": "2026-11-29",
+    "platforms": [
+      {
+        "name": "Linux",
+        "kind": "CLI runner (Bun + pinned Lean toolchain)",
+        "url": "https://github.com/HuggingMath/theorem-os/blob/main/examples/getting-started/README.md"
+      },
+      {
+        "name": "Web",
+        "kind": "Hosted preview (allowlisted) with a no-account practice exercise",
+        "url": "https://app.theoremos.top/"
+      }
+    ],
+    "selfHost": true,
+    "note": "The CLI replay runs fully local with no model calls. The hosted workbench is an allowlisted preview and live runs need your own model-provider key, which can incur provider charges. The workbench self-hosts with Docker Compose."
   }
 }

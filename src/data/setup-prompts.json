@@ -1228,5 +1228,22 @@
         "stop": "Nothing is installed; close the tab."
       }
     }
+  },
+  "tools/theoremos": {
+    "purpose": "Lean 4 research workbench: inspect AI proof attempts and re-verify the original theorem with the Lean kernel (research preview)",
+    "checkedOn": "2026-11-29",
+    "cls": "desktop",
+    "methods": {
+      "Linux": {
+        "stop": "Delete the cloned repository and run directories; remove the Lean toolchain with elan if you installed it only for this."
+      },
+      "Web": {
+        "stop": "Nothing is installed; close the tab. Clearing browser storage removes the saved exercise record."
+      },
+      "Self-host": {
+        "cls": "server",
+        "stop": "docker compose down without -v keeps data; remove the images and clone to fully uninstall."
+      }
+    }
   }
 }

@@ -3135,5 +3135,22 @@
   ],
   "checkedOn": "November 29, 2026",
   "installSource": "https://malguard.site/download.html"
+ },
+ "tools/theoremos": {
+  "heading": "Proofs the model can't grade itself.",
+  "qas": [
+   {
+    "q": "What does it run on?",
+    "a": "Linux CLI for the local replay and research runs (Bun, pinned Lean 4 toolchain, Bubblewrap), a hosted web workbench in allowlisted preview, and a Docker Compose self-host. No Windows or macOS route is documented."
+   },
+   {
+    "q": "Where is my data?",
+    "a": "The preset replay is fully local: no account, no API key, no model calls. Live research runs send problems to the model provider you configure with your own key, which can incur provider charges. Attempt archives stay in your run directory; the separate public proof archive is opt-in publication, not automatic."
+   },
+   {
+    "q": "What will I maintain?",
+    "a": "A stated research preview (v0.1.0) from a university lab, first public commits in October 2026: expect evolving CLIs and configs, pinned toolchain updates via elan, and an allowlist step for the hosted workbench. Self-hosting adds Docker upkeep and about 30 GiB of disk per concurrent Mathlib run."
+   }
+  ]
  }
 }

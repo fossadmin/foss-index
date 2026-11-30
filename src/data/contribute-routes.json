@@ -1661,5 +1661,25 @@
     "note": "the project's security policy and trust model."
    }
   ]
+ },
+ "tools/theoremos": {
+  "checkedOn": "November 29, 2026",
+  "routes": [
+   {
+    "label": "Browse open issues",
+    "href": "https://github.com/HuggingMath/theorem-os/issues",
+    "note": "the public tracker, small and young."
+   },
+   {
+    "label": "Read the usage guide",
+    "href": "https://github.com/HuggingMath/theorem-os/blob/main/docs/usage.md",
+    "note": "how runs, replays and resumes fit together."
+   },
+   {
+    "label": "Study the M1-M5 module guide",
+    "href": "https://github.com/HuggingMath/theorem-os/blob/main/docs/solver-modules.md",
+    "note": "the replaceable research policies, the most interesting contribution surface."
+   }
+  ]
  }
 }
