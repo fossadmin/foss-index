@@ -5,7 +5,8 @@ description: Suggest an open-source tool for the index. A person reviews every s
 
 Know a tool that belongs here? Suggestions are welcome. The index stays
 small and curated on purpose, so nothing is listed automatically: a
-person reviews each submission first.
+person reviews each submission first. We aim to review suggestions
+weekly. Inclusion isn't guaranteed.
 
 ## What to include
 

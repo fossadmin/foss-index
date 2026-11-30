@@ -1,6 +1,9 @@
 name: Submit a tool
 description: Suggest an open-source tool for the index. A person reviews every submission before anything is listed.
 body:
+  - type: markdown
+    attributes:
+      value: We aim to review suggestions weekly. Inclusion isn't guaranteed.
   - type: input
     attributes:
       label: Project link
