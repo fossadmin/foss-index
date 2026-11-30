@@ -2960,5 +2960,30 @@
   ],
   "checkedOn": "November 26, 2026",
   "installSource": "https://github.com/MGM-FALCON/quelllm-mcp#readme"
+ },
+ "tools/bleachbit": {
+  "heading": "A cleaner with nothing up its sleeve.",
+  "qas": [
+   {
+    "q": "What does it run on?",
+    "a": "Windows and Linux as a desktop app, with a portable Windows zip and a full command-line interface for scripts and fleets."
+   },
+   {
+    "q": "Where is my data?",
+    "a": "On your machine. There is no account or cloud component, and the project states all features work offline. Deletion is the product: preview the exact file list before you clean."
+   },
+   {
+    "q": "What will I maintain?",
+    "a": "Occasional updates through the installer or your distro. GPL-3.0-or-later, 18+ years of active development, current release v6.0.6 (October 2026)."
+   }
+  ],
+  "actions": [
+   {
+    "label": "Give back",
+    "href": "#project-support"
+   }
+  ],
+  "checkedOn": "November 29, 2026",
+  "installSource": "https://www.bleachbit.org/download"
  }
 }

@@ -1144,5 +1144,18 @@
       "NixOS": {}
     },
     "cls": "desktop"
+  },
+  "tools/bleachbit": {
+    "purpose": "Local system cleaner for Windows and Linux: junk files, browser traces and secure deletion, preview-first",
+    "checkedOn": "2026-11-29",
+    "cls": "desktop",
+    "methods": {
+      "Windows": {
+        "stop": "Uninstall from Windows Settings, or delete the portable folder; nothing else is installed."
+      },
+      "Linux": {
+        "stop": "Remove the distro package (for example sudo apt remove bleachbit) or delete the source checkout."
+      }
+    }
   }
 }

@@ -2500,5 +2500,21 @@
       }
     ],
     "note": "Runs locally wherever Python 3.10+ and an MCP-compatible client run; the README documents pip and uvx installs from git. Model data is fetched from the quelllm.fr API at query time, so it needs network access. A desktop tool is not evidence of a native phone app."
+  },
+  "tools/bleachbit": {
+    "checkedOn": "2026-11-29",
+    "platforms": [
+      {
+        "name": "Windows",
+        "kind": "Installer or portable zip",
+        "url": "https://www.bleachbit.org/download"
+      },
+      {
+        "name": "Linux",
+        "kind": "Distro packages or source",
+        "url": "https://www.bleachbit.org/download"
+      }
+    ],
+    "note": "A desktop cleaner for your own machine; the command-line interface covers scripting and fleets. There is no phone app."
   }
 }

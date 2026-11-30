@@ -1552,5 +1552,24 @@
     "note": "The free CC BY 4.0 catalog API the server queries."
    }
   ]
+ },
+ "tools/bleachbit": {
+  "checkedOn": "November 29, 2026",
+  "fundingSource": {
+   "label": "project's funding file",
+   "href": "https://github.com/bleachbit/bleachbit/blob/master/.github/FUNDING.yml"
+  },
+  "routes": [
+   {
+    "label": "Read the contribute page",
+    "href": "https://www.bleachbit.org/contribute",
+    "note": "the project's own guide to helping, including CleanerML and translations."
+   },
+   {
+    "label": "Translate on Weblate",
+    "href": "https://hosted.weblate.org/projects/bleachbit/",
+    "note": "the project's live translation platform."
+   }
+  ]
  }
 }
