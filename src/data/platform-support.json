@@ -2566,45 +2566,36 @@
   },
   "tools/webdecoy-node": {
     "checkedOn": "2026-11-29",
-    "server": {
-      "label": "Node.js in your own app or edge runtime",
-      "platforms": [
-        {
-          "name": "Node.js",
-          "kind": "npm package (@webdecoy/node plus a framework adapter)",
-          "url": "https://github.com/WebDecoy/node#readme"
-        }
-      ]
-    },
-    "clients": [
+    "platforms": [
       {
-        "name": "Middleware",
-        "kind": "Middleware for Express, Fastify, Next.js or Hono; fetch/node:http wrappers",
-        "url": "https://docs.webdecoy.com/sdk-plugins/node-sdk/"
+        "name": "Linux",
+        "kind": "Node.js 20+ npm package (@webdecoy/node) with framework adapters",
+        "url": "https://github.com/WebDecoy/node#readme"
+      },
+      {
+        "name": "Windows",
+        "kind": "Node.js 20+ npm package (@webdecoy/node) with framework adapters",
+        "url": "https://github.com/WebDecoy/node#readme"
+      },
+      {
+        "name": "macOS",
+        "kind": "Node.js 20+ npm package (@webdecoy/node) with framework adapters",
+        "url": "https://github.com/WebDecoy/node#readme"
       }
     ],
-    "note": "Runs as a library inside the app it protects: local rules need no account, API key or outbound calls."
+    "note": "Middleware that runs as a library inside the app it protects: local rules need no account, API key or outbound calls. Adapters cover Express, Fastify, Next.js and Hono."
   },
   "tools/whisper-web": {
     "checkedOn": "2026-11-29",
-    "server": {
-      "label": "nothing - it runs in your browser",
-      "platforms": [
-        {
-          "name": "Web",
-          "kind": "Hosted copy, or self-host as a static site",
-          "url": "https://whisperwebfree.com/"
-        }
-      ]
-    },
-    "clients": [
+    "platforms": [
       {
-        "name": "Any modern browser",
-        "kind": "WebAssembly or WebGPU; no account or install",
-        "url": "https://github.com/whisper-web-online/whisper-web#readme"
+        "name": "Web",
+        "kind": "Hosted copy, or self-host as a static site",
+        "url": "https://whisperwebfree.com/"
       }
     ],
-    "note": "Transcription happens on your device: media files are never uploaded anywhere."
+    "selfHost": true,
+    "note": "Runs in any modern browser (WebAssembly or WebGPU), hosted or self-hosted: no account or install. Transcription happens on your device; media files are never uploaded."
   },
   "tools/codex-quota-overlay": {
     "checkedOn": "2026-11-29",

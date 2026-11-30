@@ -4,6 +4,7 @@ description: Private audio and video transcription in the browser - Whisper runs
 added: 2026-11-30
 category: Creative
 tags:
+- Self-hosted
 - Audio
 - Transcription
 - Local-first
