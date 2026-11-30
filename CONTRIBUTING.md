@@ -8,6 +8,7 @@ goes in, and we keep it that way.
 Use the [Submit page](https://fossindex.org/submit/) on the site. Tell
 us what it does and why it belongs. A suggestion is not a listing: we check
 the license, the project sources and the install docs first.
+Projects should be at least 90 days old, with some public history.
 
 ## Report a mistake
 

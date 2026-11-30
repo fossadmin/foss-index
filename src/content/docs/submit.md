@@ -8,6 +8,10 @@ small and curated on purpose, so nothing is listed automatically: a
 person reviews each submission first. We aim to review suggestions
 weekly. Inclusion isn't guaranteed.
 
+We don't list projects that are brand new. A project should be at least
+90 days old, with some public history of releases or commits, before we
+consider it. If yours is younger, we're happy to look again later.
+
 ## What to include
 
 - **A link to the project.** Its website or source repository is enough

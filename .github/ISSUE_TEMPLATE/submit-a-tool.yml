@@ -3,7 +3,7 @@ description: Suggest an open-source tool for the index. A person reviews every s
 body:
   - type: markdown
     attributes:
-      value: We aim to review suggestions weekly. Inclusion isn't guaranteed.
+      value: We aim to review suggestions weekly. Inclusion isn't guaranteed. We don't list projects younger than 90 days, so please suggest it again once it has some history.
   - type: input
     attributes:
       label: Project link
