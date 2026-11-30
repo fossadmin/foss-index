@@ -2985,5 +2985,130 @@
   ],
   "checkedOn": "November 29, 2026",
   "installSource": "https://www.bleachbit.org/download"
+ },
+ "tools/fcaptcha": {
+  "heading": "CAPTCHA without the third party.",
+  "qas": [
+   {
+    "q": "What does it run on?",
+    "a": "A container on your server (Go reference server; Python and Node servers kept in lockstep). Forms load the widget from your domain and verify tokens against your endpoint."
+   },
+   {
+    "q": "Where is my data?",
+    "a": "Per the project's COMPLIANCE.md, visitor signals stay on your server: no cookies, no third-party sharing, nothing written to disk. An optional hosted WebDecoy service exists and is not required."
+   },
+   {
+    "q": "What will I maintain?",
+    "a": "Container updates and site keys. MIT, very active, with accessibility and false-positive budgets enforced in CI; same vendor as the WebDecoy platform, which it can report to but does not require."
+   }
+  ],
+  "actions": [
+   {
+    "label": "Give back",
+    "href": "#project-support"
+   }
+  ],
+  "checkedOn": "November 29, 2026",
+  "installSource": "https://github.com/WebDecoy/FCaptcha/blob/main/INSTALLATION.md"
+ },
+ "tools/treseko-community": {
+  "heading": "One console for QA work, on your own server.",
+  "qas": [
+   {
+    "q": "What does it run on?",
+    "a": "A server you run with Docker Compose - FastAPI, React, PostgreSQL and Redis in containers, plus an optional automation worker for Playwright, Cypress or Selenium results."
+   },
+   {
+    "q": "Where is my data?",
+    "a": "Test cases, runs, evidence, bugs and reports live in your own PostgreSQL and storage. Nothing depends on the vendor's hosted services."
+   },
+   {
+    "q": "What will I maintain?",
+    "a": "Updates via the project's release packages (not git pull), backups of volumes and secrets. Community is AGPL-3.0-or-later with some Premium-gated features; a young project with one named maintainer."
+   }
+  ],
+  "actions": [
+   {
+    "label": "Give back",
+    "href": "#project-support"
+   }
+  ],
+  "checkedOn": "November 29, 2026",
+  "installSource": "https://github.com/treseko/treseko-platform/blob/main/docs/en/INSTALLATION.md"
+ },
+ "tools/webdecoy-node": {
+  "heading": "Bot tripwires that never leave your app.",
+  "qas": [
+   {
+    "q": "What does it run on?",
+    "a": "Inside your Node.js or edge app as middleware (Express, Fastify, Next.js, Hono) or fetch/node:http wrappers. No separate service to run."
+   },
+   {
+    "q": "Where is my data?",
+    "a": "Nowhere, for local rules: no account, no API key, no outbound calls. Passing an API key explicitly opts into the vendor's hosted dashboard; nothing requires it."
+   },
+   {
+    "q": "What will I maintain?",
+    "a": "An npm dependency and your rule list. MIT and actively developed but young and pre-1.0 (v0.34.0), so pin a version. Monitor mode lets you review verdicts before enforcing."
+   }
+  ],
+  "actions": [
+   {
+    "label": "Give back",
+    "href": "#project-support"
+   }
+  ],
+  "checkedOn": "November 29, 2026",
+  "installSource": "https://github.com/WebDecoy/node#readme"
+ },
+ "tools/whisper-web": {
+  "heading": "Transcription with nothing uploaded.",
+  "qas": [
+   {
+    "q": "What does it run on?",
+    "a": "Entirely in your browser (WebAssembly or WebGPU). Use the project's hosted copy or self-host the static export on any web host."
+   },
+   {
+    "q": "Where is my data?",
+    "a": "Media processing stays on your device: files and recordings are never uploaded, and history sits in local browser storage you can clear. The app still makes network requests - model download, pasted media URLs, and analytics on the hosted copy; a self-hosted build has none unless configured."
+   },
+   {
+    "q": "What will I maintain?",
+    "a": "Nothing for the hosted copy. Self-hosting is a static build (pnpm build, serve out/). MIT, one focused maintainer, with a test suite and security policy."
+   }
+  ],
+  "actions": [
+   {
+    "label": "Give back",
+    "href": "#project-support"
+   }
+  ],
+  "checkedOn": "November 29, 2026",
+  "installSource": "https://github.com/whisper-web-online/whisper-web#readme"
+ },
+ "tools/codex-quota-overlay": {
+  "heading": "See Codex quota without leaving the window.",
+  "qas": [
+   {
+    "q": "What does it run on?",
+    "a": "Windows 10/11 x64 as a released installer or portable ZIP; macOS is source/CI-validated only. It is a companion to OpenAI's Codex desktop app (proprietary) and needs it running and signed in."
+   },
+   {
+    "q": "Where is my data?",
+    "a": "It reads the local Codex App Server's documented rate-limit and usage methods only. Trend samples stay in memory unless you opt into persistence, and the optional anonymous heartbeat is off unless you configure it."
+   },
+   {
+    "q": "What will I maintain?",
+    "a": "A small tray app that upgrades an existing install in place. Young single-maintainer project; check repo activity before relying on it long term."
+   }
+  ],
+  "actions": [
+   {
+    "label": "Give back",
+    "href": "#project-support"
+   }
+  ],
+  "checkedOn": "November 29, 2026",
+  "installSource": "https://github.com/cpys/codex-quota-overlay#readme"
  }
 }

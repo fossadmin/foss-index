@@ -2516,5 +2516,110 @@
       }
     ],
     "note": "A desktop cleaner for your own machine; the command-line interface covers scripting and fleets. There is no phone app."
+  },
+  "tools/fcaptcha": {
+    "checkedOn": "2026-11-29",
+    "server": {
+      "label": "a self-hosted FCaptcha server",
+      "platforms": [
+        {
+          "name": "Linux",
+          "kind": "Docker (AMD64/ARM64), Compose or Helm",
+          "url": "https://github.com/WebDecoy/FCaptcha/blob/main/INSTALLATION.md"
+        }
+      ]
+    },
+    "clients": [
+      {
+        "name": "Web",
+        "kind": "Widget served from your own domain",
+        "url": "https://webdecoy.com/product/fcaptcha-demo/"
+      }
+    ],
+    "note": "Protects forms on sites you run: visitors see one checkbox or nothing at all, and verification happens against your own server."
+  },
+  "tools/treseko-community": {
+    "checkedOn": "2026-11-29",
+    "server": {
+      "label": "a self-hosted Treseko Community server",
+      "platforms": [
+        {
+          "name": "Linux",
+          "kind": "Docker Compose (recommended for production)",
+          "url": "https://github.com/treseko/treseko-platform/blob/main/docs/en/INSTALLATION.md"
+        }
+      ]
+    },
+    "clients": [
+      {
+        "name": "Web",
+        "kind": "Browser interface",
+        "url": "https://treseko.com"
+      },
+      {
+        "name": "Windows",
+        "kind": "Local PowerShell installer for evaluation",
+        "url": "https://github.com/treseko/treseko-platform#quick-start"
+      }
+    ],
+    "note": "Use the browser interface of a Treseko server you run. Linux is the recommended production host; the Windows PowerShell installer suits local evaluation."
+  },
+  "tools/webdecoy-node": {
+    "checkedOn": "2026-11-29",
+    "server": {
+      "label": "Node.js in your own app or edge runtime",
+      "platforms": [
+        {
+          "name": "Node.js",
+          "kind": "npm package (@webdecoy/node plus a framework adapter)",
+          "url": "https://github.com/WebDecoy/node#readme"
+        }
+      ]
+    },
+    "clients": [
+      {
+        "name": "Middleware",
+        "kind": "Middleware for Express, Fastify, Next.js or Hono; fetch/node:http wrappers",
+        "url": "https://docs.webdecoy.com/sdk-plugins/node-sdk/"
+      }
+    ],
+    "note": "Runs as a library inside the app it protects: local rules need no account, API key or outbound calls."
+  },
+  "tools/whisper-web": {
+    "checkedOn": "2026-11-29",
+    "server": {
+      "label": "nothing - it runs in your browser",
+      "platforms": [
+        {
+          "name": "Web",
+          "kind": "Hosted copy, or self-host as a static site",
+          "url": "https://whisperwebfree.com/"
+        }
+      ]
+    },
+    "clients": [
+      {
+        "name": "Any modern browser",
+        "kind": "WebAssembly or WebGPU; no account or install",
+        "url": "https://github.com/whisper-web-online/whisper-web#readme"
+      }
+    ],
+    "note": "Transcription happens on your device: media files are never uploaded anywhere."
+  },
+  "tools/codex-quota-overlay": {
+    "checkedOn": "2026-11-29",
+    "platforms": [
+      {
+        "name": "Windows",
+        "kind": "Native desktop companion (released build, 10/11 x64)",
+        "url": "https://github.com/cpys/codex-quota-overlay/releases"
+      },
+      {
+        "name": "macOS",
+        "kind": "Source and CI validation only; no released installer",
+        "url": "https://github.com/cpys/codex-quota-overlay"
+      }
+    ],
+    "note": "Companion to OpenAI Codex desktop (proprietary): it does nothing without that app running and signed in. No Linux build because no Codex Desktop app exists for Linux."
   }
 }

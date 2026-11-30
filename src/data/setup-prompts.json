@@ -1157,5 +1157,63 @@
         "stop": "Remove the distro package (for example sudo apt remove bleachbit) or delete the source checkout."
       }
     }
+  },
+  "tools/fcaptcha": {
+    "purpose": "Self-hosted invisible CAPTCHA, drop-in for Turnstile, reCAPTCHA or hCaptcha",
+    "checkedOn": "2026-11-29",
+    "cls": "server",
+    "methods": {
+      "Docker": {
+        "stop": "docker stop fcaptcha && docker rm fcaptcha (state is process-local unless REDIS_URL is set)"
+      },
+      "Compose, Helm and more": {
+        "skip": "pointer to other official routes; the Docker route carries the prompt"
+      }
+    }
+  },
+  "tools/treseko-community": {
+    "purpose": "Self-hosted QA test management for cases, runs, evidence, bugs and reports",
+    "checkedOn": "2026-11-29",
+    "cls": "server",
+    "methods": {
+      "Linux or macOS": {
+        "stop": "docker compose down without -v (the -v flag deletes data)"
+      },
+      "Windows (PowerShell)": {}
+    }
+  },
+  "tools/webdecoy-node": {
+    "purpose": "Local-first bot detection middleware for a Node.js app: tripwires, honeytokens and rate limits with no account or API key",
+    "checkedOn": "2026-11-29",
+    "cls": "server",
+    "methods": {
+      "Any Node app": {
+        "stop": "npm uninstall @webdecoy/node and remove the detector and middleware/wrapper calls from your code"
+      },
+      "Express, Fastify, Next.js or Hono": {
+        "skip": "framework adapter variant of the same npm install; the core route carries the prompt"
+      }
+    }
+  },
+  "tools/whisper-web": {
+    "purpose": "Private in-browser audio and video transcription (Whisper on your device, no account or upload)",
+    "checkedOn": "2026-11-29",
+    "cls": "desktop",
+    "methods": {
+      "Web browser": {
+        "stop": "Nothing to uninstall: close the tab; clear the site's browser data to remove cached models and history."
+      },
+      "Self-host": {
+        "stop": "Delete the served out/ directory from your static host."
+      }
+    }
+  },
+  "tools/codex-quota-overlay": {
+    "purpose": "Open-source companion for OpenAI Codex desktop that keeps quota, reset times and usage forecasts beside the conversation title",
+    "methods": {
+      "Windows": {}
+    },
+    "cls": "desktop",
+    "checkedOn": "2026-11-29"
   }
 }

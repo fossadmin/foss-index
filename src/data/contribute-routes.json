@@ -1571,5 +1571,75 @@
     "note": "the project's live translation platform."
    }
   ]
+ },
+ "tools/fcaptcha": {
+  "checkedOn": "November 29, 2026",
+  "routes": [
+   {
+    "label": "Read the contributing guide",
+    "href": "https://github.com/WebDecoy/FCaptcha/blob/main/CONTRIBUTING.md",
+    "note": "the project's own guide for getting involved."
+   },
+   {
+    "label": "Benchmark evidence and limits",
+    "href": "https://github.com/WebDecoy/FCaptcha/tree/main/bench",
+    "note": "the measured traces behind every shipped threshold."
+   }
+  ]
+ },
+ "tools/treseko-community": {
+  "checkedOn": "November 29, 2026",
+  "routes": [
+   {
+    "label": "Read the contributing guide",
+    "href": "https://github.com/treseko/treseko-platform/blob/main/CONTRIBUTING.md",
+    "note": "the project's own guide for getting involved."
+   },
+   {
+    "label": "Open or follow an issue",
+    "href": "https://github.com/treseko/treseko-platform/issues",
+    "note": "the support route the maintainer listed in the submission."
+   }
+  ]
+ },
+ "tools/webdecoy-node": {
+  "checkedOn": "November 29, 2026",
+  "routes": [
+   {
+    "label": "Read the contributing guide",
+    "href": "https://github.com/WebDecoy/node/blob/main/CONTRIBUTING.md",
+    "note": "the project's own guide for getting involved."
+   },
+   {
+    "label": "Run the local examples",
+    "href": "https://github.com/WebDecoy/node/tree/main/examples",
+    "note": "small apps that demonstrate tripwires and verdicts without an account."
+   }
+  ]
+ },
+ "tools/whisper-web": {
+  "checkedOn": "November 29, 2026",
+  "routes": [
+   {
+    "label": "Read the contributing guide",
+    "href": "https://github.com/whisper-web-online/whisper-web/blob/main/CONTRIBUTING.md",
+    "note": "the project's own guide for getting involved."
+   },
+   {
+    "label": "Review the security policy",
+    "href": "https://github.com/whisper-web-online/whisper-web/blob/main/SECURITY.md",
+    "note": "how to report a vulnerability privately."
+   }
+  ]
+ },
+ "tools/codex-quota-overlay": {
+  "checkedOn": "November 29, 2026",
+  "routes": [
+   {
+    "label": "Join the community discussions",
+    "href": "https://github.com/cpys/codex-quota-overlay/discussions",
+    "note": "questions, ideas and help with the project."
+   }
+  ]
  }
 }
