@@ -1215,5 +1215,18 @@
     },
     "cls": "desktop",
     "checkedOn": "2026-11-29"
+  },
+  "tools/malguard-core": {
+    "purpose": "Local static inspection of GTA 5 mods and suspicious files before installation, with fail-closed verdicts (Windows preview, unsigned)",
+    "checkedOn": "2026-11-29",
+    "cls": "desktop",
+    "methods": {
+      "Windows": {
+        "stop": "Uninstall from Windows Settings like any desktop app."
+      },
+      "Web": {
+        "stop": "Nothing is installed; close the tab."
+      }
+    }
   }
 }

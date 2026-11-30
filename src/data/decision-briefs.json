@@ -3110,5 +3110,30 @@
   ],
   "checkedOn": "November 29, 2026",
   "installSource": "https://github.com/cpys/codex-quota-overlay#readme"
+ },
+ "tools/malguard-core": {
+  "heading": "A scanner that admits what it can't prove.",
+  "qas": [
+   {
+    "q": "What does it run on?",
+    "a": "Windows x64 as an unsigned preview installer, plus two browser tools (file hash, link check) that run anywhere with no install. No macOS or Linux build."
+   },
+   {
+    "q": "Where is my data?",
+    "a": "Files are analyzed locally by default. Optional features make network calls: signed threat-intelligence updates, and - disclosed in the privacy policy - an anonymous first-launch beacon and a coarse compatibility report, both disabled via environment variables. The project states no file is uploaded without an explicit action."
+   },
+   {
+    "q": "What will I maintain?",
+    "a": "Pre-release software: verify the SHA-256 of each installer, expect an unrecognized-app warning on the unsigned build, and treat verdicts as evidence, not guarantees - the project says the same itself."
+   }
+  ],
+  "actions": [
+   {
+    "label": "Read the trust model",
+    "href": "https://github.com/MalGuard/malguard-core/blob/main/SECURITY.md"
+   }
+  ],
+  "checkedOn": "November 29, 2026",
+  "installSource": "https://malguard.site/download.html"
  }
 }

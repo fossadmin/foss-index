@@ -1641,5 +1641,25 @@
     "note": "questions, ideas and help with the project."
    }
   ]
+ },
+ "tools/malguard-core": {
+  "checkedOn": "November 29, 2026",
+  "routes": [
+   {
+    "label": "Pick a good first issue",
+    "href": "https://github.com/MalGuard/malguard-core/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22",
+    "note": "labeled beginner issues in the public tracker."
+   },
+   {
+    "label": "Read the contributor quickstart",
+    "href": "https://github.com/MalGuard/malguard-core/blob/main/docs/CONTRIBUTOR_QUICKSTART.md",
+    "note": "the project's own guide to running tests and contributing."
+   },
+   {
+    "label": "Report a security issue",
+    "href": "https://github.com/MalGuard/malguard-core/blob/main/SECURITY.md",
+    "note": "the project's security policy and trust model."
+   }
+  ]
  }
 }

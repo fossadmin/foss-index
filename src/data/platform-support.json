@@ -2612,5 +2612,21 @@
       }
     ],
     "note": "Companion to OpenAI Codex desktop (proprietary): it does nothing without that app running and signed in. No Linux build because no Codex Desktop app exists for Linux."
+  },
+  "tools/malguard-core": {
+    "checkedOn": "2026-11-29",
+    "platforms": [
+      {
+        "name": "Windows",
+        "kind": "Unsigned preview installer (x64)",
+        "url": "https://malguard.site/download.html"
+      },
+      {
+        "name": "Web",
+        "kind": "Local web tools, no install",
+        "url": "https://malguard.site/tools.html"
+      }
+    ],
+    "note": "The GTA Guard desktop app is Windows x64 only; macOS and Linux installers are not provided. The browser tools run anywhere and upload nothing. Source builds need Node.js 20+."
   }
 }
