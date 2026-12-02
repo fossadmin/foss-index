@@ -49,11 +49,11 @@ test('nixos coverage is accurate: five modules, copyparty package-only',()=>{
 test('release records are present with the stated check date',()=>{
  assert.equal(releases['TechnitiumSoftware/DnsServer'].version,'v15.6.2');
  assert.equal(releases['AnalogJ/scrutiny'].version,'v0.10.0');
- assert.equal(releases['cryptpad/cryptpad'].version,'2026.10.1');
- assert.equal(releases['ollama/ollama'].version,'v0.40.16');
- assert.equal(releases['9001/copyparty'].version,'v1.20.26');
- assert.equal(releases['warp-tech/warpgate'].version,'v0.30.4');
- assert.match(releases['warp-tech/warpgate'].changelog,/moved from Eugeny\/warpgate/);
+ assert.equal(releases['cryptpad/cryptpad'].version,'2026.10.2');
+ assert.equal(releases['ollama/ollama'].version,'v0.40.19');
+ assert.equal(releases['9001/copyparty'].version,'v1.20.28');
+ assert.equal(releases['warp-tech/warpgate'].version,'v0.31.1');
+ assert.match(releases['warp-tech/warpgate'].changelog,/GitOps/);
  for(const key of ['TechnitiumSoftware/DnsServer','AnalogJ/scrutiny','cryptpad/cryptpad','ollama/ollama','9001/copyparty','warp-tech/warpgate']){
   assert.equal(releases[key].checkedOn,'2026-11-12');assert.ok(releases[key].url.startsWith('https://'));
  }
@@ -76,7 +76,7 @@ test('mealie listing is complete and honestly scoped (100th listing)',()=>{
  assert.match(text,/default\s+admin\s+credentials/);
  assert.ok(support['tools/mealie']);assert.ok(!support['tools/tandoor'],'tandoor must stay unlisted (Commons Clause)');
  assert.ok(!fs.existsSync(new URL('../src/content/docs/tools/tandoor.md',import.meta.url)));
- assert.equal(releases['mealie-recipes/mealie'].version,'v3.30.0');
+ assert.equal(releases['mealie-recipes/mealie'].version,'v3.31.0');
  assert.equal(releases['mealie-recipes/mealie'].checkedOn,'2026-11-12');
  const icons=read('public/icons/NOTICE.md'),shots=read('public/screenshots/NOTICE.md');
  assert.ok(icons.includes('## mealie.png'));assert.ok(shots.includes('## mealie-source.webp'));

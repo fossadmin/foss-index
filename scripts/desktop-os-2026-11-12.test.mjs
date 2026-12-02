@@ -33,13 +33,14 @@ test('release records are site-scoped snapshots with the stated caveat',()=>{
  assert.equal(releases['BlackArch/blackarch'].version,'2023.05.01');
  assert.equal(releases['BlackArch/blackarch'].manualOnly,true);
  assert.equal(releases['QubesOS'].version,'4.3.2');
- assert.equal(releases['gitlab.tails.boum.org/tails/tails'].version,'7.17');
+ assert.equal(releases['gitlab.tails.boum.org/tails/tails'].version,'7.18');
  assert.equal(releases['nest.parrot.sh'].version,'7.4');
  assert.equal(releases['omacom/omarchy'].version,'v4.5.0');
  assert.match(releases['omacom/omarchy'].changelog,/GitHub release v4\.5\.0 matches the omarchy\.org ISO/);
- for(const key of ['AlmaLinux','BlackArch/blackarch','QubesOS','gitlab.tails.boum.org/tails/tails','nest.parrot.sh','omacom/omarchy']){
+ for(const key of ['AlmaLinux','BlackArch/blackarch','QubesOS','nest.parrot.sh','omacom/omarchy']){
   assert.equal(releases[key].manual,true);assert.equal(releases[key].checkedOn,'2026-11-12');assert.ok(releases[key].url.startsWith('https://'));
  }
+ assert.equal(releases['gitlab.tails.boum.org/tails/tails'].manual,true);assert.equal(releases['gitlab.tails.boum.org/tails/tails'].checkedOn,'2026-12-02');
 });
 test('asset notices cover the six new icons and screenshots',()=>{
  const icons=read('public/icons/NOTICE.md'),shots=read('public/screenshots/NOTICE.md');
