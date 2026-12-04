@@ -28,11 +28,7 @@
         "url": "https://joplinapp.org/download/"
       }
     ],
-    "note": "Desktop and mobile apps share the Joplin project. Choose the download for your device; sync services are a separate choice.",
-    "selfHost": {
-      "label": "Joplin Server (official Docker image)",
-      "url": "https://hub.docker.com/r/joplin/server"
-    }
+    "note": "Desktop and mobile apps share the Joplin project. Choose the download for your device; sync services are a separate choice."
   },
   "tools/simplex-chat": {
     "checkedOn": "2026-11-12",

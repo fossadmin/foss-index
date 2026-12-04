@@ -82,7 +82,7 @@ test('required-server listings carry the Self-hosted tag; optional self-hosting 
  for(const [id,rec] of Object.entries(support)) assert.equal(Boolean(rec.selfHost),SH.has(id),id+' selfHost only on optional-self-host listings');
  for(const id of SH) assert.ok(tagged.has(id),id+' optional self-host carries the discovery tag');
 });
-const SH=new Set(['tools/actual-budget','tools/trilium-notes','tools/joplin','tools/netbird','tools/penpot','tools/whisper-web','tools/theoremos']);
+const SH=new Set(['tools/actual-budget','tools/trilium-notes','tools/netbird','tools/penpot','tools/whisper-web','tools/theoremos']);
 
 test('exclusions re-verified: zotero web library and logseq iOS app exist officially',()=>{
  const z=support['tools/zotero'];
