@@ -67,7 +67,7 @@ const links = [
       {tool.release.url && <a href={tool.release.url}>Open the project's release source ↗</a>}
     </div>)}
     {(platformSupport as Record<string, any>)[entry.id] && <PlatformSupport record={(platformSupport as Record<string, any>)[entry.id]} />}
-    {brief && <DecisionBrief {...brief} />}
+    {brief && <h2 class="brief-tagline">{brief.heading}</h2>}
     {shot && <figure class="shot" data-shot>{preview
       ? <video class="shot-video" controls preload="none" playsinline poster={preview.poster ? `${import.meta.env.BASE_URL}${preview.poster}` : `${import.meta.env.BASE_URL}screenshots/${shot.src}`} width={preview.width} height={preview.height} style={`aspect-ratio: ${preview.width} / ${preview.height}`} aria-label={shot.alt}><source src={`${import.meta.env.BASE_URL}${preview.src}`} type="video/mp4" />{shot.alt}</video>
       : <img src={`${import.meta.env.BASE_URL}screenshots/${shot.src}`} alt={shot.alt} width={shot.width} height={shot.height} style={shot.height > shot.width ? "width:auto;max-width:100%;max-height:560px;margin-inline:auto" : undefined} decoding="async" />}<figcaption>{!(preview && preview.poster) && (shot.commons
@@ -78,7 +78,7 @@ const links = [
       ? <>Our own screenshot of {shot.credit}{shot.version ? ` ${shot.version}` : ''}. {shot.captionNote ?? "Empty default state, not a production setup."}</>
       : <>Official screenshot from <a href={shot.sourceUrl}>{shot.credit} ↗</a>{shot.license ? <> ({shot.license})</> : null}. {shot.captionNote ?? 'Demo data.'}</>)}{data.icon && <> The tool icon is the project's own mark.</>} {preview && <>{preview.note} </>}<a href={serviceCreditHref}>Image credits</a>.</figcaption></figure>}
     {!shot && data.icon && <p class="privacy-note"><a href={serviceCreditHref}>Image credits</a></p>}
-    <div class="prose"><QuickStartPairing><Content />{setupPromptList.map(p => <SetupPrompt {...p} />)}</QuickStartPairing></div>
+    <div class="prose"><QuickStartPairing><Fragment slot="brief">{brief && <DecisionBrief {...brief} />}</Fragment><Content />{setupPromptList.map(p => <SetupPrompt {...p} />)}</QuickStartPairing></div>
     {tool && data.guides && data.guides.length > 0 && <section class="related-guides" aria-labelledby="guides-heading">
       <p class="eyebrow">From our blog</p><h2 id="guides-heading">Related guides</h2>
       <ul>{data.guides.map(g => <li><a href={g.url} data-umami-event="outbound-click" data-umami-event-link="guide" data-umami-event-tool={entry.id}>{g.label} ↗</a></li>)}</ul>
@@ -114,6 +114,8 @@ const links = [
     const fig = document.querySelector('[data-shot]');
     const qs = [...document.querySelectorAll('.prose h2')].find((h) => h.textContent.trim().toLowerCase() === 'quick start');
     if (fig && qs) qs.before(fig);
+    const box = document.querySelector('.decision-brief');
+    if (box && qs) qs.before(box);
   })();
   document.querySelectorAll('.prose h2').forEach((h2) => {
     if (h2.textContent.trim().toLowerCase() !== 'quick start') return;

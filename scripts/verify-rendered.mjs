@@ -76,13 +76,21 @@ for (const id of Object.keys(support)) {
  const iDB = at('<section class="decision-brief"');
  if (iDB < 0) fails.push(slug+': decision brief missing');
  else if (!html.includes(esc(briefs[id].heading))) fails.push(slug+': decision brief heading not rendered');
+ else {
+  // Per-tool tagline heads the page body, above the first paragraphs; the "Before you install" box sits right before Quick start.
+  const iTag = at('class="brief-tagline"'), iProse = at('class="prose"'), iTitle = at('id="before-you-install"');
+  if (iTag < 0) fails.push(slug+': brief tagline missing');
+  else if (iProse >= 0 && iTag > iProse) fails.push(slug+': brief tagline is after the first paragraphs');
+  if (iTitle < iDB) fails.push(slug+': "Before you install" is not the box heading');
+  if (iProse >= 0 && iDB < iProse) fails.push(slug+': Before you install box is above the intro paragraphs');
+ }
 
- // Shared section order: release < platform support < decision brief < Quick start
+ // Shared section order: release < platform support < tagline < intro < decision brief < Quick start
  const iQS = at('id="quick-start"');
  if (iQS < 0) fails.push(slug+': Quick start section missing from rendered page');
  if (hasBlock && at('class="changelog"') > iPS) fails.push(slug+': release block after platform support');
  if (iDB >= 0 && iDB < iPS) fails.push(slug+': decision brief above platform support');
- if (iQS >= 0 && iDB >= 0 && iQS < iDB) fails.push(slug+': Quick start above decision brief');
+ if (iQS >= 0 && iDB >= 0 && iDB > iQS) fails.push(slug+': decision brief is not directly before Quick start');
 
  // Support panel, setup prompts, tags
  if (!html.includes('id="project-support"')) fails.push(slug+': support panel missing');

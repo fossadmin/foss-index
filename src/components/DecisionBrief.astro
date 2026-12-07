@@ -8,11 +8,12 @@ interface Props {
   checkedOn: string;
   installSource?: string;
 }
-const { heading, qas, actions = [], checkedOn, installSource } = Astro.props;
+const { heading, qas, actions: allActions = [], checkedOn, installSource } = Astro.props;
+// "Give back" only jumped to the support panel further down; the box keeps its other links.
+const actions = allActions.filter(a => a.label !== 'Give back');
 ---
 <section class="decision-brief" aria-labelledby="before-you-install">
-  <p class="eyebrow">Before you install</p>
-  <h2 id="before-you-install">{heading}</h2>
+  <h2 id="before-you-install" class="brief-title">Before you install</h2>
   <dl>
     {qas.map(({ q, a }) => <div><dt>{q}</dt><dd>{a}</dd></div>)}
   </dl>

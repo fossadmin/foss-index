@@ -43,9 +43,10 @@ which fails if either one does:
   the four data records, a required section, or when sections or method tabs
   are out of order.
 - `scripts/verify-rendered.mjs` (runs after the build) checks the built
-  pages: the release block, platform-support section, decision brief,
-  support panel, setup prompts and tag links are present and in the right
-  order on all 100 listings, matching their data records.
+  pages: the release block, platform-support section, tagline, the "Before
+  you install" box (right before Quick start, after the intro and
+  screenshot), support panel, setup prompts and tag links are present and
+  in the right order on every listing, matching their data records.
 
 Run `npm run build` before proposing a listing; a green build means both
 guards passed.
