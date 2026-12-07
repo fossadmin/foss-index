@@ -3,9 +3,9 @@ title: Submit a tool
 description: Suggest an open-source tool for the index. A person reviews every submission before anything is listed.
 ---
 
-Know a tool that belongs here? Suggestions are welcome. The index stays
-small and curated on purpose, so nothing is listed automatically: a
-person reviews each submission first. We aim to review suggestions
+Know a tool that belongs here? Suggestions are welcome. The index is
+curated on purpose, so nothing is listed automatically: a person
+reviews each submission first. We aim to review suggestions
 weekly. Inclusion isn't guaranteed.
 
 ## What we list, and what we pass on
