@@ -51,6 +51,9 @@ whisperwebfree.com (verified loading in a real browser on November 29,
 2026), and because the site is a static export you can also serve the
 same app from any web host or your own machine.
 
+In short: the hosted copy at whisperwebfree.com tracks page and interaction
+data. The local or self-hosted build does not.
+
 ## Quick start
 
 *Checked against the repository on November 29, 2026. We built the
