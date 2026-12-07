@@ -17,6 +17,8 @@ what we look for:
   project should be at least 90 days old, with some public history of
   releases or commits, before we consider it. If yours is younger, we're
   happy to look again later.
+- **It is still being worked on.** We list projects that were updated in the
+  last 6 months, with a commit or a release.
 - **It works on its own.** A tool for a closed product, such as a plugin
   or a companion app, is fine if it runs locally, is honest about what it
   needs, and says plainly that the closed product is required.
@@ -26,8 +28,14 @@ what we look for:
 - **It is a real tool, not a lead for a service.** We pass on hosted
   copies of simple pages that are mostly there to show ads, and on tools
   that only work inside a closed product with no open use.
-- **It is mainly run by the people who use it.** We pass on ad-supported
-  hosted sites. We list tools that people mainly run themselves.
+- **It is truly open source.** We pass on projects that are not, such as
+  source-available code or licenses that are free only for non-commercial
+  use.
+- **It works without the publisher's service.** We pass on tools that need
+  the publisher's own cloud account or paid service to be useful.
+- **The code is what we list.** We list the open source code and show how
+  to run it yourself. If a project's own hosted site has ads or tracking,
+  we say so on the page.
 
 If a tool has telemetry, a paid edition or an optional hosted service, say
 so when you suggest it. That is not a reason to pass by itself, and we
