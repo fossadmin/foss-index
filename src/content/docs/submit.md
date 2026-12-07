@@ -26,6 +26,8 @@ what we look for:
 - **It is a real tool, not a lead for a service.** We pass on hosted
   copies of simple pages that are mostly there to show ads, and on tools
   that only work inside a closed product with no open use.
+- **It is mainly run by the people who use it.** We pass on ad-supported
+  hosted sites. We list tools that people mainly run themselves.
 
 If a tool has telemetry, a paid edition or an optional hosted service, say
 so when you suggest it. That is not a reason to pass by itself, and we
