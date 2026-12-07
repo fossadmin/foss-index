@@ -10,6 +10,10 @@ us what it does and why it belongs. The [Submit page](https://fossindex.org/subm
 lists what to include. A suggestion is not a listing: we check
 the license, the project sources and the install docs first.
 Projects should be at least 90 days old, with some public history.
+We also pass on tools that mostly exist to promote the publisher's own products,
+especially if they also send usage data to the publisher by default, and on tools
+that only work inside a closed product with no open use. The Submit page has the
+full list.
 
 ## Report a mistake
 

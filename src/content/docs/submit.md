@@ -12,6 +12,26 @@ We don't list projects that are brand new. A project should be at least
 90 days old, with some public history of releases or commits, before we
 consider it. If yours is younger, we're happy to look again later.
 
+## What we list, and what we pass on
+
+We list open-source tools that people can actually use and trust. Some
+things that help:
+
+- **It works on its own.** A tool for a closed product, such as a plugin
+  or a companion app, is fine if it runs locally, is honest about what it
+  needs, and says plainly that the closed product is required.
+- **It is not mainly an ad.** We pass on tools that mostly exist to
+  promote the publisher's own products, especially if they also send
+  usage data to the publisher by default.
+- **It is a real tool, not a lead for a service.** We pass on hosted
+  copies of simple pages that are mostly there to show ads, and on tools
+  that only work inside a closed product with no open use.
+
+If a tool has telemetry, a paid edition or an optional hosted service, say
+so when you suggest it. That is not a reason to pass by itself, and we
+describe it on the listing. These are guidelines, not a checklist. We
+decide each one by hand.
+
 ## What to include
 
 - **A link to the project.** Its website or source repository is enough
