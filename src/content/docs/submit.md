@@ -42,6 +42,9 @@ so when you suggest it. That is not a reason to pass by itself, and we
 describe it on the listing. These are guidelines, not a checklist. We
 decide each one by hand.
 
+Once a tool is listed, we can still mark or remove it if it changes. Read
+the [removal and review policy](/about/#removal-and-review).
+
 ## What to include
 
 - **A link to the project.** Its website or source repository is enough
