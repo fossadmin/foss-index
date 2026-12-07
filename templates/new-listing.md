@@ -37,6 +37,14 @@ screenshot:
 <Intro prose: 2-3 sentences. What it does, what makes it worth listing.
 No marketing voice.>
 
+<!-- Page order (rendered from the data records, not from this file): title
+and platforms, then the tagline (decision-briefs.json "heading", one plain
+sentence), then the intro above and the screenshot, then the "Before you
+install" box (the three questions), then Quick start. Do not put the tagline
+in the body. Do not add a "Give back" action to decision-briefs.json: the
+page no longer shows it. "actions" is only for outside links such as an
+official demo. -->
+
 ## Quick start
 
 <!-- Method tabs: Docker first, NixOS last (both when the project supports

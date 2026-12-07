@@ -4,6 +4,12 @@
 // still come from SetupPrompt.astro (single source of markup); this wrapper
 // only repositions them in the rendered HTML.
 import { pairQuickStart } from '../lib/pair-quick-start.js';
-const html = pairQuickStart(await Astro.slots.render('default'));
+let html = pairQuickStart(await Astro.slots.render('default'));
+// The "Before you install" box sits right before Quick start, after the intro and screenshot.
+const brief = Astro.slots.has('brief') ? await Astro.slots.render('brief') : '';
+if (brief.trim()) {
+  const qs = /<h2\b[^>]*>\s*Quick start\s*<\/h2>/i.exec(html);
+  html = qs ? html.slice(0, qs.index) + brief + html.slice(qs.index) : brief + html;
+}
 ---
 <Fragment set:html={html} />

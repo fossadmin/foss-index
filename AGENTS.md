@@ -36,6 +36,10 @@ it that way.
 - `public/icons/`, `public/screenshots/` - self-hosted assets with
   `NOTICE.md` attribution and `screenshots/licenses/` texts where required.
 - `scripts/` - the guards and the release checker.
+- Page order on every tool page: title and platforms, the tagline (the
+  `heading` in `decision-briefs.json`), the intro and screenshot, the
+  "Before you install" box, then Quick start. The box has no "Give back"
+  link; keep `actions` to outside links only.
 
 ## Listing contract
 

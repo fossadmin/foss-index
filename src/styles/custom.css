@@ -1658,7 +1658,8 @@ html.js .qs-jump {
 #project-support { scroll-margin-top: 24px; }
 .catalog-support { display: block; width: fit-content; margin: 0 16px 12px; font-family: var(--mono); font-size: 11px; line-height: 1.5; text-decoration: underline; text-underline-offset: 3px; }
 .decision-brief { margin: 24px 0; padding: 20px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-.decision-brief h2 { margin: 8px 0 18px; font-size: 23px; line-height: 1.3; letter-spacing: -.02em; }
+.decision-brief .brief-title { margin: 0 0 14px; font: 11px/1.5 var(--mono); letter-spacing: .07em; text-transform: uppercase; color: var(--moss); }
+.brief-tagline { margin: 24px 0 18px; font-size: 23px; line-height: 1.3; letter-spacing: -.02em; }
 .decision-brief dl { margin: 0; }
 .decision-brief dl > div { display: grid; grid-template-columns: 145px 1fr; gap: 16px; margin: 12px 0; }
 .decision-brief dt { font-weight: 600; font-size: 14px; }
@@ -1671,7 +1672,7 @@ html.js .qs-jump {
 .pilot-contribute p, .pilot-contribute li { font-size: 14px; line-height: 1.7; }
 @media (max-width: 650px) {
   .decision-brief dl > div { grid-template-columns: 1fr; gap: 4px; margin: 18px 0; }
-  .decision-brief h2 { font-size: 21px; }
+  .brief-tagline { font-size: 21px; }
 }
 /* Iconless listings (a restricted mark under an explicit NO_ICON exception in
    the listing-structure test): the row renders an empty muted tile in the icon
