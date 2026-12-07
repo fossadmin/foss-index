@@ -2652,5 +2652,17 @@
       }
     ],
     "note": "Native Linux with unified cgroup v2 for the real guard; the first-kill demo requires a disposable Ubuntu host with root. The observe-first preview is offline and runs on any Python 3.11+."
+  },
+  "tools/typematchup": {
+    "checkedOn": "2026-12-06",
+    "platforms": [
+      {
+        "name": "Web",
+        "kind": "Self-host the Next.js app, or open the one-page calculator in dataset/",
+        "url": "https://github.com/lincyang720/type-chart-calculator#getting-started"
+      }
+    ],
+    "selfHost": true,
+    "note": "Runs in any modern browser once built or served locally. The one-page calculator in dataset/ needs no install; a Python command-line version is included."
   }
 }

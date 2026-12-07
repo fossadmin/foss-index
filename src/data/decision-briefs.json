@@ -3169,5 +3169,30 @@
     "a": "An intentionally limited alpha (v1.0.10): pinned source snapshots and release identity checks, a stated qualification boundary, and a project that asks you to report misses. Expect the qualified profiles and host requirements to move as field reports come in."
    }
   ]
+ },
+ "tools/typematchup": {
+  "heading": "Type matchups from code you run.",
+  "qas": [
+   {
+    "q": "What does it run on?",
+    "a": "A Next.js app on Node.js that you build and serve yourself, or a single HTML file in the dataset folder that needs nothing at all."
+   },
+   {
+    "q": "Where is my data?",
+    "a": "We did not audit what it stores. A plain build still loads the maintainer's Umami counter and the repository's settings turn on AdSense, so change both before you build."
+   },
+   {
+    "q": "What will I maintain?",
+    "a": "A small web app and its Node dependencies. MIT, one maintainer, active this month, no stars or outside contributors yet."
+   }
+  ],
+  "actions": [
+   {
+    "label": "Give back",
+    "href": "#project-support"
+   }
+  ],
+  "checkedOn": "December 6, 2026",
+  "installSource": "https://github.com/lincyang720/type-chart-calculator#readme"
  }
 }

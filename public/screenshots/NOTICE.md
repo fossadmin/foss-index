@@ -693,3 +693,6 @@ Pi-hole's screenshot still needs a supported replacement or permission. The Comm
 
 ## quelllm-mcp.webp
 - Our own capture (2026-11-26): the quelllm.fr catalogue view (French), the open-weight model table the MCP server queries; the server itself has no interface. Dismissed the site's own Black Friday reminder and sticky kit bar via their on-page dismiss controls before capturing; converted to WebP only.
+
+## typematchup.webp
+- Our own capture (2026-12-06): the home page of the repository built at commit 2df933d and run locally with the AdSense switches off. Cropped to the top 1280x720 and converted to WebP only.

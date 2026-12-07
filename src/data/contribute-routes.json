@@ -1701,5 +1701,15 @@
     "note": "the maintainer's public support channel."
    }
   ]
+ },
+ "tools/typematchup": {
+  "checkedOn": "December 6, 2026",
+  "routes": [
+   {
+    "label": "Open or follow an issue",
+    "href": "https://github.com/lincyang720/type-chart-calculator/issues",
+    "note": "the project's issue tracker."
+   }
+  ]
  }
 }

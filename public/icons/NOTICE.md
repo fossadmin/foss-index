@@ -656,3 +656,8 @@ The official writing-about page asks for advance contact for logos and other vis
 - Source: https://quelllm.fr/favicon.svg
 - The site states no separate logo license; the mark belongs to the project
 - Changes: none (SVG as shipped)
+
+## typematchup.svg
+- Project: TypeMatchup (github.com/lincyang720/type-chart-calculator)
+- Source: public/favicon.svg in the project repository (MIT)
+- Changes: none (SVG as shipped)
