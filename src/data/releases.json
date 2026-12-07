@@ -450,7 +450,7 @@
     "url": "https://github.com/penpot/penpot/releases/tag/2.19.5",
     "changelog": "\n### :bug: Bugs fixed\n\n- Revert [#13165](https://github.com/penpot/penpot/issues/13165), because it causes more regression, the issue is already correctly fixed on the upcoming 2.20.0"
   },
-  "simonmichael/hledger": {
+  "hledgerorg/hledger": {
     "license": "GPL-3.0-or-later",
     "version": "2.0",
     "date": "2026-12-02T01:23:03Z",
@@ -897,7 +897,7 @@
   "MalGuard/malguard-core": {
     "license": "MIT"
   },
-  "HuggingMath/theorem-os": {
+  "HuggingMath/theorem-os-harness": {
     "license": "AGPL-3.0"
   },
   "treseko/treseko-platform": {

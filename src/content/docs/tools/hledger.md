@@ -7,7 +7,7 @@ tags:
 - Plain text accounting
 icon: hledger.svg
 mark: HL
-repository: https://github.com/simonmichael/hledger
+repository: https://github.com/hledgerorg/hledger
 license: GPL-3.0-or-later
 funding:
   githubSponsors: https://github.com/sponsors/simonmichael
@@ -21,7 +21,7 @@ screenshot:
   width: 1400
   height: 758
   credit: the hledger repository
-  sourceUrl: https://github.com/simonmichael/hledger/blob/972bf9099b2403c38a967618c45da3a6331ae501/.sandstorm/screenshot2.png
+  sourceUrl: https://github.com/hledgerorg/hledger/blob/972bf9099b2403c38a967618c45da3a6331ae501/.sandstorm/screenshot2.png
   license: GPL-3.0
   captionNote: "The project's own demo journal, not our data. The project does not say which release this shows, so the interface may differ from the current version."
 guides:

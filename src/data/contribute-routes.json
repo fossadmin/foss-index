@@ -1667,17 +1667,17 @@
   "routes": [
    {
     "label": "Browse open issues",
-    "href": "https://github.com/HuggingMath/theorem-os/issues",
+    "href": "https://github.com/HuggingMath/theorem-os-harness/issues",
     "note": "the public tracker, small and young."
    },
    {
     "label": "Read the usage guide",
-    "href": "https://github.com/HuggingMath/theorem-os/blob/main/docs/usage.md",
+    "href": "https://github.com/HuggingMath/theorem-os-harness/blob/main/docs/usage.md",
     "note": "how runs, replays and resumes fit together."
    },
    {
     "label": "Study the M1-M5 module guide",
-    "href": "https://github.com/HuggingMath/theorem-os/blob/main/docs/solver-modules.md",
+    "href": "https://github.com/HuggingMath/theorem-os-harness/blob/main/docs/solver-modules.md",
     "note": "the replaceable research policies, the most interesting contribution surface."
    }
   ]

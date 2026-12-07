@@ -58,7 +58,7 @@ it with `Nat.zero_add` and re-verifies the whole problem.
 
 1. Install Git, Bun 1.2+, Node.js 22+, Python 3 and Bubblewrap, then
    the pinned compiler: `elan toolchain install leanprover/lean4:v4.36.0`.
-2. Clone and install: `git clone https://github.com/HuggingMath/theorem-os.git && cd theorem-os && bun install --frozen-lockfile`.
+2. Clone and install: `git clone https://github.com/HuggingMath/theorem-os-harness.git && cd theorem-os-harness && bun install --frozen-lockfile`.
 3. Run the replay and read the result:
    `export THEOREMOS_REPLAY="$PWD/../theorem-os-runs/first-replay"`,
    then `bun run math doctor --lean-only`,
@@ -107,8 +107,8 @@ worth a recheck as it matures.
 
 ## Documentation
 
-- [English README and quick start](https://github.com/HuggingMath/theorem-os/blob/main/README_EN.md)
-- [Getting-started replay example](https://github.com/HuggingMath/theorem-os/blob/main/examples/getting-started/README.md)
-- [Usage guide](https://github.com/HuggingMath/theorem-os/blob/main/docs/usage.md)
-- [Web workbench deployment guide](https://github.com/HuggingMath/theorem-os/blob/main/docs/web-workbench.md)
-- [Solver modules M1-M5](https://github.com/HuggingMath/theorem-os/blob/main/docs/solver-modules.md)
+- [English README and quick start](https://github.com/HuggingMath/theorem-os-harness/blob/main/README.md)
+- [Getting-started replay example](https://github.com/HuggingMath/theorem-os-harness/blob/main/examples/getting-started/README.md)
+- [Usage guide](https://github.com/HuggingMath/theorem-os-harness/blob/main/docs/usage.md)
+- [Web workbench deployment guide](https://github.com/HuggingMath/theorem-os-harness/blob/main/docs/web-workbench.md)
+- [Solver modules M1-M5](https://github.com/HuggingMath/theorem-os-harness/blob/main/docs/solver-modules.md)
