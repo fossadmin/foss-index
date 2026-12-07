@@ -1711,5 +1711,220 @@
     "note": "the project's issue tracker."
    }
   ]
+ },
+ "tools/traccar": {
+  "checkedOn": "December 6, 2026",
+  "routes": [
+   {
+    "label": "Open or follow an issue",
+    "href": "https://github.com/traccar/traccar/issues",
+    "note": "the project's issue tracker."
+   }
+  ]
+ },
+ "tools/teslamate": {
+  "checkedOn": "December 6, 2026",
+  "routes": [
+   {
+    "label": "Open or follow an issue",
+    "href": "https://github.com/teslamate-org/teslamate/issues",
+    "note": "the project's issue tracker."
+   }
+  ]
+ },
+ "tools/grocy": {
+  "checkedOn": "December 6, 2026",
+  "routes": [
+   {
+    "label": "Open or follow an issue",
+    "href": "https://github.com/grocy/grocy/issues",
+    "note": "the project's issue tracker."
+   }
+  ]
+ },
+ "tools/node-red": {
+  "checkedOn": "December 6, 2026",
+  "routes": [
+   {
+    "label": "Open or follow an issue",
+    "href": "https://github.com/node-red/node-red/issues",
+    "note": "the project's issue tracker."
+   }
+  ]
+ },
+ "tools/music-assistant": {
+  "checkedOn": "December 6, 2026",
+  "routes": [
+   {
+    "label": "Open or follow an issue",
+    "href": "https://github.com/music-assistant/server/issues",
+    "note": "the project's issue tracker."
+   }
+  ]
+ },
+ "tools/frigate": {
+  "checkedOn": "December 6, 2026",
+  "routes": [
+   {
+    "label": "Open or follow an issue",
+    "href": "https://github.com/blakeblackshear/frigate/issues",
+    "note": "the project's issue tracker."
+   }
+  ]
+ },
+ "tools/androbd": {
+  "checkedOn": "December 6, 2026",
+  "routes": [
+   {
+    "label": "Open or follow an issue",
+    "href": "https://github.com/fr3ts0n/AndrOBD/issues",
+    "note": "the project's issue tracker."
+   }
+  ]
+ },
+ "tools/rclone": {
+  "checkedOn": "December 6, 2026",
+  "routes": [
+   {
+    "label": "Open or follow an issue",
+    "href": "https://github.com/rclone/rclone/issues",
+    "note": "the project's issue tracker."
+   }
+  ]
+ },
+ "tools/localsend": {
+  "checkedOn": "December 6, 2026",
+  "routes": [
+   {
+    "label": "Open or follow an issue",
+    "href": "https://github.com/localsend/localsend/issues",
+    "note": "the project's issue tracker."
+   }
+  ]
+ },
+ "tools/magic-wormhole": {
+  "checkedOn": "December 6, 2026",
+  "routes": [
+   {
+    "label": "Open or follow an issue",
+    "href": "https://github.com/magic-wormhole/magic-wormhole/issues",
+    "note": "the project's issue tracker."
+   }
+  ]
+ },
+ "tools/onionshare": {
+  "checkedOn": "December 6, 2026",
+  "routes": [
+   {
+    "label": "Open or follow an issue",
+    "href": "https://github.com/onionshare/onionshare/issues",
+    "note": "the project's issue tracker."
+   }
+  ]
+ },
+ "tools/dufs": {
+  "checkedOn": "December 6, 2026",
+  "routes": [
+   {
+    "label": "Open or follow an issue",
+    "href": "https://github.com/sigoden/dufs/issues",
+    "note": "the project's issue tracker."
+   }
+  ]
+ },
+ "tools/seafile": {
+  "checkedOn": "December 6, 2026",
+  "routes": [
+   {
+    "label": "Open or follow an issue",
+    "href": "https://github.com/haiwen/seafile-server/issues",
+    "note": "the server's issue tracker."
+   }
+  ]
+ },
+ "tools/alr": {
+  "checkedOn": "December 6, 2026",
+  "routes": [
+   {
+    "label": "Open or follow an issue",
+    "href": "https://github.com/dilneiss/alr/issues",
+    "note": "the project's issue tracker."
+   }
+  ]
+ },
+ "tools/soloknuckle": {
+  "checkedOn": "December 6, 2026",
+  "routes": [
+   {
+    "label": "Open or follow an issue",
+    "href": "https://github.com/z99wE/soloknuckle/issues",
+    "note": "the project's issue tracker."
+   }
+  ]
+ },
+ "tools/inkiva": {
+  "checkedOn": "December 6, 2026",
+  "routes": [
+   {
+    "label": "Open or follow an issue",
+    "href": "https://github.com/Bulls1986/Inkiva/issues",
+    "note": "the project's issue tracker."
+   }
+  ]
+ },
+ "tools/agent-barn": {
+  "checkedOn": "December 6, 2026",
+  "routes": [
+   {
+    "label": "Open or follow an issue",
+    "href": "https://github.com/aai-labs/agent-barn/issues",
+    "note": "the project's issue tracker."
+   }
+  ]
+ },
+ "tools/coolify": {
+  "checkedOn": "December 6, 2026",
+  "routes": [
+   {
+    "label": "Open or follow an issue",
+    "href": "https://github.com/coollabsio/coolify/issues",
+    "note": "the project's issue tracker."
+   }
+  ]
+ },
+ "tools/nod": {
+  "checkedOn": "December 6, 2026",
+  "routes": [
+   {
+    "label": "Open or follow an issue",
+    "href": "https://github.com/n8n-io/nod/issues",
+    "note": "the project's issue tracker."
+   }
+  ]
+ },
+ "tools/open-design": {
+  "checkedOn": "December 6, 2026",
+  "routes": [
+   {
+    "label": "Open or follow an issue",
+    "href": "https://github.com/nexu-io/open-design/issues",
+    "note": "the project's issue tracker."
+   }
+  ]
+ },
+ "tools/voxtype": {
+  "checkedOn": "November 26, 2026",
+  "routes": [
+   {
+    "label": "Voxtype issues",
+    "href": "https://github.com/peteonrails/voxtype/issues",
+    "note": "The project's issue tracker for bug reports and requests."
+   },
+   {
+    "label": "Contributing guide",
+    "href": "https://github.com/peteonrails/voxtype/blob/main/CONTRIBUTING.md",
+    "note": "How the project takes code and documentation changes."
+   }
+  ]
  }
 }

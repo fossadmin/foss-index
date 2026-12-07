@@ -1268,5 +1268,247 @@
         "stop": "Nothing to stop: close the tab and delete the cloned folder."
       }
     }
+  },
+  "tools/traccar": {
+    "purpose": "Self-hosted GPS tracking server with a web map and phone apps",
+    "checkedOn": "2026-12-06",
+    "cls": "server",
+    "methods": {
+      "Docker": {
+        "stop": "docker stop traccar and docker rm traccar; the volumes you mounted keep your data"
+      },
+      "Linux or Windows package": {
+        "stop": "Stop the Traccar service and remove its install folder; your database holds the data"
+      }
+    }
+  },
+  "tools/teslamate": {
+    "purpose": "Self-hosted Tesla data logger with Grafana dashboards",
+    "checkedOn": "2026-12-06",
+    "cls": "server",
+    "methods": {
+      "Docker Compose": {
+        "stop": "docker compose down without -v (the -v flag deletes data)"
+      }
+    }
+  },
+  "tools/grocy": {
+    "purpose": "Self-hosted household manager for groceries, stock, chores and meal plans",
+    "checkedOn": "2026-12-06",
+    "cls": "server",
+    "methods": {
+      "Release package": {
+        "stop": "Remove the site from your web server and delete the data folder"
+      },
+      "Docker": {
+        "stop": "docker stop the container; keep the config volume if you want to keep your data"
+      }
+    }
+  },
+  "tools/node-red": {
+    "purpose": "Visual flow-based automation tool that runs on Node.js",
+    "checkedOn": "2026-12-06",
+    "cls": "server",
+    "methods": {
+      "Docker": {
+        "stop": "docker stop mynodered; add a volume for /data if you want to keep flows"
+      },
+      "npm": {
+        "stop": "Stop the node-red process; flows live in ~/.node-red"
+      }
+    }
+  },
+  "tools/music-assistant": {
+    "purpose": "Self-hosted music library and multi-room player manager",
+    "checkedOn": "2026-12-06",
+    "cls": "server",
+    "methods": {
+      "Docker": {
+        "stop": "docker compose down without -v; the /data volume keeps your library index"
+      },
+      "Home Assistant app": {
+        "stop": "Stop and uninstall the app in Home Assistant; its data goes with it"
+      }
+    }
+  },
+  "tools/frigate": {
+    "purpose": "Self-hosted network video recorder with local object detection",
+    "checkedOn": "2026-12-06",
+    "cls": "server",
+    "methods": {
+      "Docker Compose": {
+        "stop": "docker compose down without -v; recordings sit on the storage path you mounted"
+      }
+    }
+  },
+  "tools/androbd": {
+    "purpose": "Android app for reading car diagnostics through an ELM327 adapter",
+    "checkedOn": "2026-12-06",
+    "cls": "desktop",
+    "methods": {
+      "Android": {
+        "stop": "Uninstall the app from the phone; there is no server to stop"
+      }
+    }
+  },
+  "tools/rclone": {
+    "purpose": "Command-line tool to copy and sync files to cloud and other storage",
+    "checkedOn": "2026-12-06",
+    "cls": "desktop",
+    "methods": {
+      "Install script": {
+        "stop": "Remove the rclone binary; ~/.config/rclone/rclone.conf holds remote credentials, so delete it if you are done"
+      },
+      "Other installs": {
+        "stop": "Uninstall with the same package manager; delete rclone.conf if you are done"
+      }
+    }
+  },
+  "tools/localsend": {
+    "purpose": "App to send files between nearby devices over the local network",
+    "checkedOn": "2026-12-06",
+    "cls": "desktop",
+    "methods": {
+      "Install": {
+        "stop": "Uninstall the app with the store or package manager you used"
+      }
+    }
+  },
+  "tools/magic-wormhole": {
+    "purpose": "Command-line tool to send files between two computers with a short code",
+    "checkedOn": "2026-12-06",
+    "cls": "desktop",
+    "methods": {
+      "Package or pip": {
+        "stop": "pip uninstall magic-wormhole, or remove the OS package"
+      }
+    }
+  },
+  "tools/onionshare": {
+    "purpose": "Desktop app to share files over the Tor network",
+    "checkedOn": "2026-12-06",
+    "cls": "desktop",
+    "methods": {
+      "Desktop app": {
+        "stop": "Stop sharing in the app, then uninstall it"
+      }
+    }
+  },
+  "tools/dufs": {
+    "purpose": "Single-binary HTTP and WebDAV file server",
+    "checkedOn": "2026-12-06",
+    "cls": "server",
+    "methods": {
+      "Docker": {
+        "stop": "docker stop the container; it is removed (--rm) and your folder is untouched"
+      },
+      "Binary": {
+        "stop": "Stop the dufs process"
+      }
+    }
+  },
+  "tools/seafile": {
+    "purpose": "Self-hosted file sync and sharing server with encrypted libraries",
+    "checkedOn": "2026-12-06",
+    "cls": "server",
+    "methods": {
+      "Docker (Community edition)": {
+        "stop": "docker compose down without -v (the -v flag deletes data)"
+      }
+    }
+  },
+  "tools/alr": {
+    "purpose": "Local-first Rust decision runtime with REST and MCP",
+    "checkedOn": "2026-12-06",
+    "cls": "desktop",
+    "methods": {
+      "Build from source": {
+        "stop": "Stop the playground process and delete the cloned folder; .env holds your keys, so delete it if you are done"
+      },
+      "Docker Compose": {
+        "stop": "docker compose down without -v (the -v flag deletes data)"
+      }
+    }
+  },
+  "tools/soloknuckle": {
+    "purpose": "Command-line safety gate for AI-written code",
+    "checkedOn": "2026-12-06",
+    "cls": "desktop",
+    "methods": {
+      "npx": {
+        "stop": "Remove the git hooks that init added and delete ~/.soloknuckle if you used a model provider key"
+      }
+    }
+  },
+  "tools/inkiva": {
+    "purpose": "Desktop WYSIWYG Markdown editor",
+    "checkedOn": "2026-12-06",
+    "cls": "desktop",
+    "methods": {
+      "GitHub Releases": {
+        "stop": "Uninstall Inkiva with your system uninstaller"
+      },
+      "Build from source": {
+        "stop": "Delete the cloned folder"
+      }
+    }
+  },
+  "tools/agent-barn": {
+    "purpose": "Self-hosted control plane for AI agents",
+    "checkedOn": "2026-12-06",
+    "cls": "server",
+    "methods": {
+      "Docker Compose (local)": {
+        "stop": "./stop.sh stops containers; for Docker, docker stop works too, and docker compose down without -v keeps data"
+      }
+    }
+  },
+  "tools/coolify": {
+    "purpose": "Self-hosted deploy platform for apps, databases and services",
+    "checkedOn": "2026-12-06",
+    "cls": "server",
+    "methods": {
+      "Install script": {
+        "stop": "docker stop the coolify containers; removing /data/coolify and its Docker volumes deletes your data"
+      }
+    }
+  },
+  "tools/nod": {
+    "purpose": "Open source personal AI agent for email, calendar, chat and the web",
+    "checkedOn": "2026-12-06",
+    "cls": "desktop",
+    "methods": {
+      "macOS app": {
+        "stop": "Quit and delete Nod from Applications; revoke each app connection and model key you gave it"
+      },
+      "Windows and Linux (preview)": {
+        "stop": "Uninstall with your system uninstaller and revoke the connections and keys you gave it"
+      },
+      "Run from source": {
+        "stop": "Stop pnpm start and docker stop its containers; revoke connections and keys"
+      }
+    }
+  },
+  "tools/open-design": {
+    "purpose": "Local-first AI design workspace that uses your own coding agent",
+    "checkedOn": "2026-12-06",
+    "cls": "desktop",
+    "methods": {
+      "Desktop app": {
+        "stop": "Uninstall the app with your system uninstaller and delete any API keys you saved in it"
+      },
+      "Run from source (Linux)": {
+        "stop": "Stop pnpm tools-dev and delete the cloned folder; remove any API keys you saved"
+      }
+    }
+  },
+  "tools/voxtype": {
+    "purpose": "Local push-to-talk dictation that types transcribed speech at the cursor",
+    "checkedOn": "2026-11-26",
+    "methods": {
+      "Linux and macOS": {},
+      "NixOS": {}
+    },
+    "cls": "desktop"
   }
 }

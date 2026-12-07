@@ -12,12 +12,12 @@ const prompts = JSON.parse(read('src/data/setup-prompts.json'));
 // Restricted-asset exception (explicit, per listing): these projects' logo
 // terms require permission we do not have, so the listing shows NO icon and
 // no monogram - a real icon or nothing, never a substitute.
-const NO_ICON = new Set(['tools/joplin']);
+const NO_ICON = new Set(['tools/joplin','tools/dufs']);
 const LEAD_INS = new Set(['Try it and keep a way out', 'License and what is bundled']);
 const FOLLOW_UPS = new Set(['First steps', 'First use', "Why it's listed", 'Support and contribute']);
 
 test('every listing carries the full section and data contract (templates/new-listing.md)', () => {
- assert.equal(files.length, 128);
+ assert.equal(files.length, 149);
  for (const f of files) {
   const slug = f.slice(0, -3), id = 'tools/'+slug;
   const text = read('src/content/docs/tools/'+f);

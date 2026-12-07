@@ -2664,5 +2664,491 @@
     ],
     "selfHost": true,
     "note": "Runs in any modern browser once built or served locally. The one-page calculator in dataset/ needs no install; a Python command-line version is included."
+  },
+  "tools/traccar": {
+    "checkedOn": "2026-12-06",
+    "server": {
+      "label": "a Traccar server",
+      "platforms": [
+        {
+          "name": "Linux",
+          "kind": "Docker image or zip package",
+          "url": "https://www.traccar.org/download/"
+        },
+        {
+          "name": "Windows",
+          "kind": "Zip package",
+          "url": "https://www.traccar.org/download/"
+        }
+      ]
+    },
+    "clients": [
+      {
+        "name": "Web",
+        "kind": "Browser app served by the server",
+        "url": "https://www.traccar.org/download/"
+      },
+      {
+        "name": "Android",
+        "kind": "Traccar Manager and Traccar Client apps",
+        "url": "https://www.traccar.org/download/"
+      },
+      {
+        "name": "iOS",
+        "kind": "Traccar Manager and Traccar Client apps",
+        "url": "https://www.traccar.org/download/"
+      }
+    ],
+    "note": "These are ways to use a Traccar server. The Linux and Windows server packages and the Docker image are listed on the official download page; the phone apps are separate from the server."
+  },
+  "tools/teslamate": {
+    "checkedOn": "2026-12-06",
+    "server": {
+      "label": "a TeslaMate server",
+      "platforms": [
+        {
+          "name": "Linux",
+          "kind": "Docker Compose",
+          "url": "https://docs.teslamate.org/docs/installation/docker/"
+        }
+      ]
+    },
+    "clients": [
+      {
+        "name": "Web",
+        "kind": "Browser app and Grafana dashboards",
+        "url": "https://docs.teslamate.org/docs/installation/docker/"
+      }
+    ],
+    "note": "Documented here as a Docker Compose install on a server or home machine. It also needs your Tesla account."
+  },
+  "tools/grocy": {
+    "checkedOn": "2026-12-06",
+    "server": {
+      "label": "a Grocy server",
+      "platforms": [
+        {
+          "name": "Linux",
+          "kind": "PHP release package or community Docker image",
+          "url": "https://github.com/grocy/grocy#readme"
+        }
+      ]
+    },
+    "clients": [
+      {
+        "name": "Web",
+        "kind": "Browser app",
+        "url": "https://github.com/grocy/grocy#readme"
+      }
+    ],
+    "note": "Runs on any web server with PHP; Grocy Desktop is a separate Windows package. The Docker image is a community image, not the project's own."
+  },
+  "tools/node-red": {
+    "checkedOn": "2026-12-06",
+    "server": {
+      "label": "a Node-RED runtime",
+      "platforms": [
+        {
+          "name": "Linux",
+          "kind": "npm or Docker",
+          "url": "https://nodered.org/docs/getting-started/"
+        },
+        {
+          "name": "Windows",
+          "kind": "npm",
+          "url": "https://nodered.org/docs/getting-started/"
+        },
+        {
+          "name": "macOS",
+          "kind": "npm",
+          "url": "https://nodered.org/docs/getting-started/"
+        }
+      ]
+    },
+    "clients": [
+      {
+        "name": "Web",
+        "kind": "Browser flow editor",
+        "url": "https://nodered.org/docs/getting-started/"
+      }
+    ],
+    "note": "Node-RED runs as a Node.js service and you edit flows in a browser. Install routes are from the official getting started page."
+  },
+  "tools/music-assistant": {
+    "checkedOn": "2026-12-06",
+    "server": {
+      "label": "a Music Assistant server",
+      "platforms": [
+        {
+          "name": "Linux",
+          "kind": "Docker (host networking) or Home Assistant app",
+          "url": "https://www.music-assistant.io/installation/"
+        }
+      ]
+    },
+    "clients": [
+      {
+        "name": "Web",
+        "kind": "Browser app",
+        "url": "https://www.music-assistant.io/installation/"
+      }
+    ],
+    "note": "Needs a 64-bit host with at least 2 GB of RAM on the same layer 2 network as the players. Some music sources need your own subscription."
+  },
+  "tools/frigate": {
+    "checkedOn": "2026-12-06",
+    "server": {
+      "label": "a Frigate server",
+      "platforms": [
+        {
+          "name": "Linux",
+          "kind": "Docker Compose",
+          "url": "https://docs.frigate.video/frigate/installation/"
+        }
+      ]
+    },
+    "clients": [
+      {
+        "name": "Web",
+        "kind": "Browser app (authenticated on port 8971)",
+        "url": "https://docs.frigate.video/frigate/installation/"
+      }
+    ],
+    "note": "Docker Compose is the recommended install in the official docs. Frigate+ is a separate optional paid service."
+  },
+  "tools/androbd": {
+    "checkedOn": "2026-12-06",
+    "platforms": [
+      {
+        "name": "Android",
+        "kind": "Native app from F-Droid or GitHub releases",
+        "url": "https://github.com/fr3ts0n/AndrOBD#install"
+      }
+    ],
+    "note": "Android only. It needs a separate ELM327 compatible OBD adapter for a real car; demo mode needs none."
+  },
+  "tools/rclone": {
+    "checkedOn": "2026-12-06",
+    "platforms": [
+      {
+        "name": "Linux",
+        "kind": "Command-line binary",
+        "url": "https://rclone.org/install/"
+      },
+      {
+        "name": "macOS",
+        "kind": "Command-line binary",
+        "url": "https://rclone.org/install/"
+      },
+      {
+        "name": "Windows",
+        "kind": "Command-line binary",
+        "url": "https://rclone.org/install/"
+      }
+    ],
+    "note": "A command-line tool. The storage services you connect to are separate and have their own accounts and terms."
+  },
+  "tools/localsend": {
+    "checkedOn": "2026-12-06",
+    "platforms": [
+      {
+        "name": "Windows",
+        "kind": "Native app",
+        "url": "https://github.com/localsend/localsend#readme"
+      },
+      {
+        "name": "macOS",
+        "kind": "Native app",
+        "url": "https://github.com/localsend/localsend#readme"
+      },
+      {
+        "name": "Linux",
+        "kind": "Native app",
+        "url": "https://github.com/localsend/localsend#readme"
+      },
+      {
+        "name": "Android",
+        "kind": "Native app",
+        "url": "https://github.com/localsend/localsend#readme"
+      },
+      {
+        "name": "iOS",
+        "kind": "Native app",
+        "url": "https://github.com/localsend/localsend#readme"
+      }
+    ],
+    "note": "Both devices must be on the same local network. No account or internet is needed to send."
+  },
+  "tools/magic-wormhole": {
+    "checkedOn": "2026-12-06",
+    "platforms": [
+      {
+        "name": "Linux",
+        "kind": "Command-line tool (package, Homebrew, pip or binary)",
+        "url": "https://github.com/magic-wormhole/magic-wormhole#readme"
+      },
+      {
+        "name": "macOS",
+        "kind": "Command-line tool (package, Homebrew, pip or binary)",
+        "url": "https://github.com/magic-wormhole/magic-wormhole#readme"
+      },
+      {
+        "name": "Windows",
+        "kind": "Command-line tool (package, Homebrew, pip or binary)",
+        "url": "https://github.com/magic-wormhole/magic-wormhole#readme"
+      }
+    ],
+    "note": "Both people need the tool. By default it uses the project author's public mailbox server and transit relay, which can be replaced with your own."
+  },
+  "tools/onionshare": {
+    "checkedOn": "2026-12-06",
+    "platforms": [
+      {
+        "name": "Windows",
+        "kind": "Desktop app",
+        "url": "https://onionshare.org"
+      },
+      {
+        "name": "macOS",
+        "kind": "Desktop app",
+        "url": "https://onionshare.org"
+      },
+      {
+        "name": "Linux",
+        "kind": "Desktop app",
+        "url": "https://onionshare.org"
+      }
+    ],
+    "note": "The receiving person uses Tor Browser. A command-line version is available with pip."
+  },
+  "tools/dufs": {
+    "checkedOn": "2026-12-06",
+    "server": {
+      "label": "a Dufs server",
+      "platforms": [
+        {
+          "name": "Linux",
+          "kind": "Binary, Docker or cargo install",
+          "url": "https://github.com/sigoden/dufs#readme"
+        },
+        {
+          "name": "macOS",
+          "kind": "Binary or Homebrew",
+          "url": "https://github.com/sigoden/dufs#readme"
+        },
+        {
+          "name": "Windows",
+          "kind": "Binary",
+          "url": "https://github.com/sigoden/dufs#readme"
+        }
+      ]
+    },
+    "clients": [
+      {
+        "name": "Web",
+        "kind": "Browser page and WebDAV",
+        "url": "https://github.com/sigoden/dufs#readme"
+      }
+    ],
+    "note": "Release binaries are published for several systems; check the releases page for yours."
+  },
+  "tools/seafile": {
+    "checkedOn": "2026-12-06",
+    "server": {
+      "label": "a Seafile server",
+      "platforms": [
+        {
+          "name": "Linux",
+          "kind": "Docker (Community edition)",
+          "url": "https://manual.seafile.com/latest/setup/setup_ce_by_docker/"
+        }
+      ]
+    },
+    "clients": [
+      {
+        "name": "Windows",
+        "kind": "Sync and drive clients",
+        "url": "https://www.seafile.com/en/download/"
+      },
+      {
+        "name": "macOS",
+        "kind": "Sync and drive clients",
+        "url": "https://www.seafile.com/en/download/"
+      },
+      {
+        "name": "Linux",
+        "kind": "Sync client",
+        "url": "https://www.seafile.com/en/download/"
+      },
+      {
+        "name": "iOS",
+        "kind": "Mobile app",
+        "url": "https://www.seafile.com/en/download/"
+      },
+      {
+        "name": "Web",
+        "kind": "Browser app",
+        "url": "https://www.seafile.com/en/download/"
+      }
+    ],
+    "note": "These are ways to use a Seafile server. The official download page also lists an Android client, which we did not check separately."
+  },
+  "tools/alr": {
+    "checkedOn": "2026-12-06",
+    "platforms": [
+      {
+        "name": "Linux",
+        "kind": "Build from source (Rust)",
+        "url": "https://github.com/dilneiss/alr#readme"
+      },
+      {
+        "name": "macOS",
+        "kind": "Build from source (Rust)",
+        "url": "https://github.com/dilneiss/alr#readme"
+      },
+      {
+        "name": "Windows",
+        "kind": "Build from source (Rust)",
+        "url": "https://github.com/dilneiss/alr#readme"
+      }
+    ],
+    "note": "Documented as a build from source. There are no stable releases yet. Platforms listed are what Rust supports; we have not built it."
+  },
+  "tools/soloknuckle": {
+    "checkedOn": "2026-12-06",
+    "platforms": [
+      {
+        "name": "Linux",
+        "kind": "npm package (Node 20+)",
+        "url": "https://github.com/z99wE/soloknuckle#readme"
+      },
+      {
+        "name": "macOS",
+        "kind": "npm package (Node 20+)",
+        "url": "https://github.com/z99wE/soloknuckle#readme"
+      },
+      {
+        "name": "Windows",
+        "kind": "npm package (Node 20+)",
+        "url": "https://github.com/z99wE/soloknuckle#readme"
+      }
+    ],
+    "note": "A Node command-line tool. We ran it on Linux only."
+  },
+  "tools/inkiva": {
+    "checkedOn": "2026-12-06",
+    "platforms": [
+      {
+        "name": "Windows",
+        "kind": "Installer (x64)",
+        "url": "https://github.com/Bulls1986/Inkiva/releases/latest"
+      },
+      {
+        "name": "macOS",
+        "kind": "DMG (Intel and Apple Silicon)",
+        "url": "https://github.com/Bulls1986/Inkiva/releases/latest"
+      }
+    ],
+    "note": "No Linux build is published."
+  },
+  "tools/agent-barn": {
+    "checkedOn": "2026-12-06",
+    "server": {
+      "label": "an Agent Barn server",
+      "platforms": [
+        {
+          "name": "Linux",
+          "kind": "Docker Compose with k3d (local) or Helm on Kubernetes",
+          "url": "https://github.com/aai-labs/agent-barn#readme"
+        }
+      ]
+    },
+    "clients": [
+      {
+        "name": "Web",
+        "kind": "Browser app",
+        "url": "https://github.com/aai-labs/agent-barn#readme"
+      }
+    ],
+    "note": "Documented as a local Docker stack or a Kubernetes deployment. Needs an OpenRouter key. Analytics on by default."
+  },
+  "tools/coolify": {
+    "checkedOn": "2026-12-06",
+    "server": {
+      "label": "a Coolify server",
+      "platforms": [
+        {
+          "name": "Linux",
+          "kind": "Install script (Docker)",
+          "url": "https://coolify.io/docs/start-with-self-hosted"
+        }
+      ]
+    },
+    "clients": [
+      {
+        "name": "Web",
+        "kind": "Browser dashboard",
+        "url": "https://coolify.io/docs/start-with-self-hosted"
+      }
+    ],
+    "note": "Linux server only (amd64 or arm64). Coolify Cloud is a separate paid hosted service."
+  },
+  "tools/nod": {
+    "checkedOn": "2026-12-06",
+    "platforms": [
+      {
+        "name": "macOS",
+        "kind": "DMG (Apple silicon and Intel)",
+        "url": "https://github.com/n8n-io/nod/releases/latest"
+      },
+      {
+        "name": "Windows",
+        "kind": "Installer (preview)",
+        "url": "https://nod.n8n.io/docs/get-started/install-desktop/"
+      },
+      {
+        "name": "Linux",
+        "kind": "x64 build (preview)",
+        "url": "https://nod.n8n.io/docs/get-started/install-desktop/"
+      }
+    ],
+    "note": "macOS is the main target. Windows and Linux are labeled previews by the project."
+  },
+  "tools/open-design": {
+    "checkedOn": "2026-12-06",
+    "platforms": [
+      {
+        "name": "macOS",
+        "kind": "Desktop app (Apple silicon and Intel)",
+        "url": "https://github.com/nexu-io/open-design/releases"
+      },
+      {
+        "name": "Windows",
+        "kind": "Desktop app (x64)",
+        "url": "https://github.com/nexu-io/open-design/releases"
+      },
+      {
+        "name": "Linux",
+        "kind": "Run from source (no prebuilt app)",
+        "url": "https://github.com/nexu-io/open-design#readme"
+      }
+    ],
+    "note": "No prebuilt Linux app is published; the project tracks it in an open issue."
+  },
+  "tools/voxtype": {
+    "checkedOn": "2026-11-26",
+    "platforms": [
+      {
+        "name": "Linux",
+        "kind": "Daemon with CLI (Wayland and X11)",
+        "url": "https://github.com/peteonrails/voxtype#readme"
+      },
+      {
+        "name": "macOS",
+        "kind": "Apple Silicon (arm64), macOS 13 or later",
+        "url": "https://github.com/peteonrails/voxtype#readme"
+      }
+    ],
+    "note": "Linux x86_64 (AVX2 needed for prebuilt binaries) and aarch64; macOS on Apple Silicon only per the install guide. Runs locally; models download on first setup. A desktop tool is not evidence of a native phone app."
   }
 }

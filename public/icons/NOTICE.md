@@ -661,3 +661,104 @@ The official writing-about page asks for advance contact for logos and other vis
 - Project: TypeMatchup (github.com/lincyang720/type-chart-calculator)
 - Source: public/favicon.svg in the project repository (MIT)
 - Changes: none (SVG as shipped)
+
+## traccar.svg
+- Project: Traccar (github.com/traccar/traccar)
+- Source: public/logo.svg in github.com/traccar/traccar-web (Apache-2.0)
+- Changes: none (SVG as shipped)
+
+## teslamate.svg
+- Project: TeslaMate (github.com/teslamate-org/teslamate)
+- Source: elixir/priv/static/images/logo_icon.svg in github.com/teslamate-org/teslamate (AGPL-3.0)
+- Changes: none (SVG as shipped)
+
+## grocy.svg
+- Project: Grocy (github.com/grocy/grocy)
+- Source: public/img/icon.svg in github.com/grocy/grocy (MIT)
+- Changes: none (SVG as shipped)
+
+## node-red.svg
+- Project: Node-RED (github.com/node-red/node-red)
+- Source: https://nodered.org/about/resources/media/node-red-icon-2.svg (nodered.org site repository, Apache-2.0); mark belongs to the project
+- Changes: none (SVG as shipped)
+
+## music-assistant.svg
+- Project: Music Assistant (github.com/music-assistant/server)
+- Source: src/assets/icon.svg in github.com/music-assistant/frontend (Apache-2.0); mark belongs to the project
+- Changes: none (SVG as shipped)
+
+## frigate.svg
+- Project: Frigate (github.com/blakeblackshear/frigate)
+- Source: web/images/branding/favicon.svg in github.com/blakeblackshear/frigate (MIT code). The Frigate name and logo are trademarks of Frigate, Inc. and are not covered by the MIT license; shown to identify the project
+- Changes: none (SVG as shipped)
+
+## androbd.png
+- Project: AndrOBD (github.com/fr3ts0n/AndrOBD)
+- Source: fastlane/metadata/android/en-US/images/icon.png in github.com/fr3ts0n/AndrOBD (GPL-3.0); mark belongs to the project
+- Changes: none
+
+## rclone.svg
+- Project: rclone (github.com/rclone/rclone)
+- Source: graphics/logo/svg/logo_symbol_color.svg in github.com/rclone/rclone (MIT); mark belongs to the project
+- Changes: none (SVG as shipped)
+
+## localsend.png
+- Project: LocalSend (github.com/localsend/localsend)
+- Source: app/assets/img/logo-512.png in github.com/localsend/localsend (Apache-2.0); mark belongs to the project
+- Changes: none
+
+## magic-wormhole.png
+- Project: Magic Wormhole (github.com/magic-wormhole/magic-wormhole)
+- Source: docs/_static/wormhole.png in github.com/magic-wormhole/magic-wormhole (MIT); mark belongs to the project
+- Changes: none
+
+## onionshare.png
+- Project: OnionShare (github.com/onionshare/onionshare)
+- Source: desktop/onionshare/resources/images/logo.png in github.com/onionshare/onionshare (GPL-3.0); mark belongs to the project
+- Changes: none
+
+## seafile.png
+- Project: Seafile (github.com/haiwen/seafile-server)
+- Source: data/icons/128x128/apps/seafile.png in github.com/haiwen/seafile-client (GPL-2.0); mark belongs to the project
+- Changes: none
+
+## alr.png
+- Project: ALR (github.com/dilneiss/alr)
+- Source: static/alr-logo.webp in github.com/dilneiss/alr (MIT); mark belongs to the project
+- Changes: converted to PNG and resized only
+
+## soloknuckle.png
+- Project: Soloknuckle (github.com/z99wE/soloknuckle)
+- Source: SOLOKNUCKLE_logo.png and assets/soloknuckle-logo.svg in github.com/z99wE/soloknuckle (ISC); mark belongs to the project
+- Changes: SVG rasterized to PNG and resized only
+
+## inkiva.png
+- Project: Inkiva (github.com/Bulls1986/Inkiva)
+- Source: docs/assets/inkiva-logo.svg in github.com/Bulls1986/Inkiva (GPL-3.0); mark belongs to the project
+- Changes: SVG rasterized to PNG and resized only
+
+## agent-barn.png
+- Project: Agent Barn (github.com/aai-labs/agent-barn)
+- Source: .github/assets/agent-barn-logo.webp in github.com/aai-labs/agent-barn (Apache-2.0); mark belongs to the project
+- Changes: converted to PNG and resized only
+
+## coolify.svg
+- Project: Coolify (github.com/coollabsio/coolify)
+- Source: public/coolify-logo.svg in github.com/coollabsio/coolify (Apache-2.0); mark belongs to the project
+- Changes: none (SVG as shipped)
+
+## nod.svg
+- Project: Nod (github.com/n8n-io/nod)
+- Source: docs/public/favicon.svg in github.com/n8n-io/nod (Apache-2.0); mark belongs to the project
+- Changes: none (SVG as shipped)
+
+## open-design.svg
+- Project: OpenDesign (github.com/nexu-io/open-design)
+- Source: apps/web/public/app-icon.svg in github.com/nexu-io/open-design (Apache-2.0); mark belongs to the project
+- Changes: none (SVG as shipped)
+
+## voxtype.svg
+- Project: Voxtype
+- Source: https://github.com/peteonrails/voxtype/blob/main/assets/icon.svg
+- Repository license: MIT; a code license does not grant rights in the mark, which belongs to the project
+- Changes: none (SVG as shipped)
