@@ -8,15 +8,15 @@ small and curated on purpose, so nothing is listed automatically: a
 person reviews each submission first. We aim to review suggestions
 weekly. Inclusion isn't guaranteed.
 
-We don't list projects that are brand new. A project should be at least
-90 days old, with some public history of releases or commits, before we
-consider it. If yours is younger, we're happy to look again later.
-
 ## What we list, and what we pass on
 
-We list open-source tools that people can actually use and trust. Some
-things that help:
+We list open-source tools that people can actually use and trust. Here is
+what we look for:
 
+- **It is not brand new.** We don't list projects that are brand new. A
+  project should be at least 90 days old, with some public history of
+  releases or commits, before we consider it. If yours is younger, we're
+  happy to look again later.
 - **It works on its own.** A tool for a closed product, such as a plugin
   or a companion app, is fine if it runs locally, is honest about what it
   needs, and says plainly that the closed product is required.
