@@ -313,10 +313,13 @@ input {
   background: var(--cream);
 }
 .breadcrumb {
-  text-decoration: none;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
-.edition {
-  font-size: 10px;
+.breadcrumb a {
+  text-decoration: none;
 }
 main {
   padding: 44px;
@@ -996,9 +999,6 @@ html.js .qs-jump {
     width: 22px;
     height: 22px;
   }
-  .edition {
-    display: none;
-  }
   .tool-meta {
     font-size: 10px;
   }
@@ -1067,10 +1067,6 @@ html.js .qs-jump {
   .topbar {
     height: 46px;
     padding: 0 20px;
-  }
-  .edition {
-    display: inline;
-    font-size: 9px;
   }
   main {
     padding: 29px 20px 32px;
@@ -1240,9 +1236,6 @@ html.js .qs-jump {
   }
 }
 @media (max-width: 650px) {
-  .edition {
-    display: none;
-  }
   .breadcrumb {
     white-space: nowrap;
   }
@@ -1298,7 +1291,7 @@ html.js .qs-jump {
  .rail .brand { min-height:44px; max-width:calc(100% - 108px); }
  .rail-menu { position:absolute; top:16px; right:12px; width:44px; height:44px; min-height:44px; padding:10px; margin:0; border:0; justify-content:center; }
  .topbar { position:fixed; top:16px; right:68px; width:44px; height:44px; padding:0; border:0; background:transparent; z-index:4; /* above the sticky .rail (z-index:3) so the theme toggle stays visible and tappable */ }
- .topbar .breadcrumb,.topbar .edition { display:none; }
+ .topbar .breadcrumb { display:none; }
  .topbar .theme-switcher { margin:0 auto; }
  .rail-collapse { padding-top:8px; }
 }

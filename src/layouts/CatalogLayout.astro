@@ -7,6 +7,7 @@ import { catalog } from '../lib/catalog';
 const { groups, tools, tags } = await catalog();
 const { title = 'Discover open source.', description = 'Discover open source. Support the projects.', active = 'all', canonical, ogImage = 'https://fossindex.org/og-image.png', ogImageWidth = '1200', ogImageHeight = '630', ogImageType = 'image/png', serifBody = false } = Astro.props;
 const base = import.meta.env.BASE_URL;
+const crumbs = Astro.url.pathname.slice(base.replace(/\/$/, '').length).split('/').filter(Boolean);
 const canonicalUrl = canonical ?? (Astro.site ? new URL(Astro.url.pathname, Astro.site).href : undefined);
 ---
 <!doctype html>
@@ -61,7 +62,7 @@ const canonicalUrl = canonical ?? (Astro.site ? new URL(Astro.url.pathname, Astr
         </div>
       </aside>
       <div class="main-column">
-        <header class="topbar"><a href={base} class="breadcrumb">~/foss-index</a><span class="edition">A small, growing directory</span><div class="theme-switcher" hidden>
+        <header class="topbar"><nav class="breadcrumb" aria-label="Page path"><a href={base}>~/fossindex</a>{crumbs.map((c, i) => <span aria-current={i === crumbs.length - 1 ? 'page' : undefined}>/{decodeURIComponent(c)}</span>)}</nav><div class="theme-switcher" hidden>
           <input id="theme-switcher" type="checkbox" />
           <label for="theme-switcher">
             <span class="sr-only">Switch between light and dark mode</span>
