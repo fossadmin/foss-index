@@ -52,6 +52,12 @@ snippets and install notes come from each project's own documentation.
 Read the license and the project's own docs before committing to
 anything.
 
+## Removal and review
+
+We list tools that are genuinely open source. If a project changes to a non-open license, or we find tracking, ads or other behavior we flag in its code, we remove it or mark it. Listings are reviewed again from time to time, and removal is our call.
+
+Listings are reviewed by a very small team, and we can't audit every line of every project. We check what we can, but a listing is not a security guarantee. Review a tool yourself before you rely on it, and tell us if you spot a problem.
+
 ## Do you use AI on this project?
 
 Yes, and we're glad to say how. The index began as a personal project: a

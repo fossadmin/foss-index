@@ -3,7 +3,7 @@ description: Suggest an open-source tool for the index. A person reviews every s
 body:
   - type: markdown
     attributes:
-      value: We aim to review suggestions weekly. Inclusion isn't guaranteed. We don't list projects younger than 90 days, so please suggest it again once it has some history. Before you submit, please read [what we list, and what we pass on](https://fossindex.org/submit/#what-we-list-and-what-we-pass-on).
+      value: We aim to review suggestions weekly. Inclusion isn't guaranteed. We don't list projects younger than 90 days, so please suggest it again once it has some history. Before you submit, please read [what we list, and what we pass on](https://fossindex.org/submit/#what-we-list-and-what-we-pass-on). Listings can be marked or removed later; see our [removal and review policy](https://fossindex.org/about/#removal-and-review).
   - type: input
     attributes:
       label: Project link
