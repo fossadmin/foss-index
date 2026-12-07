@@ -696,3 +696,114 @@ Pi-hole's screenshot still needs a supported replacement or permission. The Comm
 
 ## typematchup.webp
 - Our own capture (2026-12-06): the home page of the repository built at commit 2df933d and run locally with the AdSense switches off. Cropped to the top 1280x720 and converted to WebP only.
+
+## traccar.webp
+- Project: Traccar
+- Source: https://github.com/traccar/traccar/blob/master/.github/screenshot.png
+- Repository license: Apache-2.0. The project's own screenshot from its repository. Not our install.
+- Changes: resized to at most 1280 px wide where larger, recompressed to WebP only, no cropping or compositing.
+
+## teslamate.webp
+- Project: TeslaMate
+- Source: https://github.com/teslamate-org/teslamate/blob/main/website/static/screenshots/overview.png
+- Repository license: AGPL-3.0. The project's own docs screenshot of its Grafana overview dashboard. Not our install.
+- Changes: resized to at most 1280 px wide where larger, recompressed to WebP only, no cropping or compositing.
+
+## grocy.webp
+- Project: Grocy
+- Source: https://github.com/grocy/grocy/blob/master/.github/publication_assets/stock.png
+- Repository license: MIT. The project's own publication screenshot of the stock overview. Not our install.
+- Changes: resized to at most 1280 px wide where larger, recompressed to WebP only, no cropping or compositing.
+
+## node-red.webp
+- Project: Node-RED
+- Source: https://nodered.org/images/node-red-screenshot.png
+- Repository license: Apache-2.0. The project's own screenshot from nodered.org (its site repository is Apache-2.0). Not our install.
+- Changes: resized to at most 1280 px wide where larger, recompressed to WebP only, no cropping or compositing.
+
+## music-assistant.webp
+- Project: Music Assistant
+- Source: https://github.com/music-assistant/music-assistant.io/blob/main/public/assets/screenshots/homescreen.png
+- Repository license: Apache-2.0. The project's own documentation screenshot (its docs repository is Apache-2.0). Not our install.
+- Changes: resized to at most 1280 px wide where larger, recompressed to WebP only, no cropping or compositing.
+
+## frigate.webp
+- Project: Frigate
+- Source: https://github.com/blakeblackshear/frigate/blob/dev/docs/static/img/home-ui.png
+- Repository license: MIT. The project's own documentation screenshot of the home view. Not our install.
+- Changes: resized to at most 1280 px wide where larger, recompressed to WebP only, no cropping or compositing.
+
+## androbd.webp
+- Project: AndrOBD
+- Source: https://github.com/fr3ts0n/AndrOBD/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/Screenshot_04.png
+- Repository license: GPL-3.0. The project's own store screenshot, which shows the app's menu in demo mode. Not our install.
+- Changes: resized to at most 1280 px wide where larger, recompressed to WebP only, no cropping or compositing.
+
+## rclone.webp
+- Our own capture (2026-12-06): Our own run of rclone v1.76.0 on a made-up local folder; only the log timestamps were removed, the rest is unedited. It copies local folder to local folder, so no cloud account is involved. Resized to at most 1280 px wide and converted to WebP only.
+
+## localsend.webp
+- Project: LocalSend
+- Source: https://github.com/localsend/website/blob/main/public/img/screenshot-pc.webp
+- Repository license: Apache-2.0. The project's own website image (its website repository is Apache-2.0), a laptop mockup of the receive screen. Not our install.
+- Changes: resized to at most 1280 px wide where larger, recompressed to WebP only, no cropping or compositing.
+
+## magic-wormhole.webp
+- Our own capture (2026-12-06): Our own terminal output from magic-wormhole 0.25.0 installed with pip. It shows the command help only: we did not send anything, so no relay was contacted. Resized to at most 1280 px wide and converted to WebP only.
+
+## onionshare.webp
+- Project: OnionShare
+- Source: https://github.com/onionshare/onionshare/blob/main/desktop/screenshots/onionshare-share-server.png
+- Repository license: GPL-3.0. The project's own screenshot of the share screen. Not our install.
+- Changes: resized to at most 1280 px wide where larger, recompressed to WebP only, no cropping or compositing.
+
+## dufs.webp
+- Our own capture (2026-12-06): Our own capture of Dufs v0.47.0 serving a made-up folder on localhost with uploads enabled, as the Quick start shows. Resized to at most 1280 px wide and converted to WebP only.
+
+## seafile.webp
+- Project: Seafile
+- Source: https://github.com/haiwen/seafile-admin-docs/blob/master/manual/images/system-admin.png
+- Repository license: Apache-2.0. A small fragment of the admin pages from the project's own manual (its docs repository is Apache-2.0). It is an older, cropped image, not a full view of the current interface. Not our install.
+- Changes: resized to at most 1280 px wide where larger, recompressed to WebP only, no cropping or compositing.
+
+## alr.webp
+- Project: ALR
+- Source: https://github.com/dilneiss/alr/blob/main/static/learning-lab-v2.png
+- Repository license: MIT. The project's own screenshot of its Learning Lab page in the repository. Not our install.
+- Changes: resized to at most 1280 px wide where larger, recompressed to WebP only, no cropping or compositing.
+
+## soloknuckle.webp
+- Our own capture (2026-12-06): Our own run of soloknuckle 1.3.6 on an empty folder, so most scores are low by design. Condensed to the score lines and redrawn as plain text by us; the scores are the real output. Resized to at most 1280 px wide and converted to WebP only.
+
+## inkiva.webp
+- Project: Inkiva
+- Source: https://github.com/Bulls1986/Inkiva/blob/develop/packages/desktop/test/e2e/visual-regression.spec.ts-snapshots/light-main-window-linux.png
+- Repository license: GPL-3.0. A screenshot from the project's own visual-regression tests in its repository (GPL-3.0). It shows the editor with sample text and a Chinese-language menu bar, not our install. Not our install.
+- Changes: resized to at most 1280 px wide where larger, recompressed to WebP only, no cropping or compositing.
+
+## agent-barn.webp
+- Project: Agent Barn
+- Source: https://github.com/aai-labs/agent-barn/blob/main/docs/features/agent-workflows/evidence/af-389/05-completed.png
+- Repository license: Apache-2.0. The project's own screenshot, which it says uses synthetic test data. Not our install.
+- Changes: resized to at most 1280 px wide where larger, recompressed to WebP only, no cropping or compositing.
+
+## coolify.webp
+- Project: Coolify
+- Source: https://github.com/coollabsio/coolify/blob/main/.github/assets/screenshots/dashboard-light.png
+- Repository license: Apache-2.0. The project's own dashboard screenshot from its README assets. Not our install.
+- Changes: resized to at most 1280 px wide where larger, recompressed to WebP only, no cropping or compositing.
+
+## nod.webp
+- Project: Nod
+- Source: https://github.com/n8n-io/nod/blob/main/docs/src/assets/readme/approval.webp
+- Repository license: Apache-2.0. A promotional image from the project's README showing an approval step. It is a designed mockup with sample text, not a plain capture of the app. Not our install.
+- Changes: resized to at most 1280 px wide where larger, recompressed to WebP only, no cropping or compositing.
+
+## open-design.webp
+- Project: OpenDesign
+- Source: https://github.com/nexu-io/open-design/blob/main/docs/screenshots/product-tour/home-workspace-2026-09-30-220844.png
+- Repository license: Apache-2.0. The project's own product-tour screenshot in its repository. Not our install.
+- Changes: resized to at most 1280 px wide where larger, recompressed to WebP only, no cropping or compositing.
+
+## voxtype.webp
+- Our own capture (2026-11-26): the project's homepage https://voxtype.io/ at 1280x720, above the fold. It is the project's website, not the tool: Voxtype is a background daemon with no main window. Converted to WebP only.

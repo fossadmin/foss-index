@@ -3194,5 +3194,410 @@
   ],
   "checkedOn": "December 6, 2026",
   "installSource": "https://github.com/lincyang720/type-chart-calculator#readme"
+ },
+ "tools/traccar": {
+  "heading": "Your own GPS tracking server.",
+  "qas": [
+   {
+    "q": "What does it run on?",
+    "a": "A Java server you run on Linux, Windows or Docker, with a web app and optional phone apps. Trackers connect over many device protocols."
+   },
+   {
+    "q": "Where is my data?",
+    "a": "On your server, in its own database. We did not audit the code for outbound calls. Traccar also sells managed hosting, which is optional."
+   },
+   {
+    "q": "What will I maintain?",
+    "a": "The server, its database, tracker ports and HTTPS. Apache-2.0, active this month."
+   }
+  ],
+  "checkedOn": "December 6, 2026",
+  "installSource": "https://www.traccar.org/docker/"
+ },
+ "tools/teslamate": {
+  "heading": "Your Tesla drive and charge history, on your own server.",
+  "qas": [
+   {
+    "q": "What does it run on?",
+    "a": "Docker Compose: the TeslaMate app, a Postgres database, Grafana and an MQTT broker."
+   },
+   {
+    "q": "Where is my data?",
+    "a": "In your database, but it reaches Tesla through your account token, and the web interface and MQTT broker have no login in the standard setup."
+   },
+   {
+    "q": "What will I maintain?",
+    "a": "Four containers, backups and updates. AGPL-3.0-or-later, active this month."
+   }
+  ],
+  "checkedOn": "December 6, 2026",
+  "installSource": "https://docs.teslamate.org/docs/installation/docker/"
+ },
+ "tools/grocy": {
+  "heading": "Household stock and chores, on your own PHP server.",
+  "qas": [
+   {
+    "q": "What does it run on?",
+    "a": "A PHP web app with SQLite. A release zip on a web server, or a community Docker image."
+   },
+   {
+    "q": "Where is my data?",
+    "a": "In a SQLite file on your server. We did not audit outbound calls."
+   },
+   {
+    "q": "What will I maintain?",
+    "a": "A small PHP app and its backups. MIT, one main maintainer, slower release pace (last release September 2026)."
+   }
+  ],
+  "checkedOn": "December 6, 2026",
+  "installSource": "https://github.com/grocy/grocy#readme"
+ },
+ "tools/node-red": {
+  "heading": "Wire devices and services together in a browser.",
+  "qas": [
+   {
+    "q": "What does it run on?",
+    "a": "Node.js, as an npm install or the official Docker image. You edit flows in a browser."
+   },
+   {
+    "q": "Where is my data?",
+    "a": "Flows and credentials sit in your Node-RED folder. Community nodes are separate packages we did not review."
+   },
+   {
+    "q": "What will I maintain?",
+    "a": "The runtime, your flows and the community nodes you add. Apache-2.0, OpenJS Foundation project, active this month."
+   }
+  ],
+  "checkedOn": "December 6, 2026",
+  "installSource": "https://nodered.org/docs/getting-started/"
+ },
+ "tools/music-assistant": {
+  "heading": "One music library for every speaker in the house.",
+  "qas": [
+   {
+    "q": "What does it run on?",
+    "a": "Docker with host networking, or as a Home Assistant app, on a 64-bit machine on the same network as your speakers."
+   },
+   {
+    "q": "Where is my data?",
+    "a": "The library index is on your server. Streaming sources go through your own accounts. We did not audit outbound calls."
+   },
+   {
+    "q": "What will I maintain?",
+    "a": "A server container and your provider logins. Apache-2.0, active this month. Bundled service credentials are only licensed for official builds."
+   }
+  ],
+  "checkedOn": "December 6, 2026",
+  "installSource": "https://www.music-assistant.io/installation/"
+ },
+ "tools/frigate": {
+  "heading": "Local AI detection for your IP cameras.",
+  "qas": [
+   {
+    "q": "What does it run on?",
+    "a": "Docker Compose on a machine that can decode your camera streams. An accelerator helps with several cameras."
+   },
+   {
+    "q": "Where is my data?",
+    "a": "Recordings stay on your disks. Anonymous analytics are off by default; the version check is on by default and can be turned off. Frigate+ is optional and paid."
+   },
+   {
+    "q": "What will I maintain?",
+    "a": "A container, storage, camera credentials and updates. MIT code, trademarked name and logo, active this month."
+   }
+  ],
+  "checkedOn": "December 6, 2026",
+  "installSource": "https://docs.frigate.video/frigate/installation/"
+ },
+ "tools/androbd": {
+  "heading": "Car diagnostics on your own Android phone.",
+  "qas": [
+   {
+    "q": "What does it run on?",
+    "a": "An Android phone, plus an ELM327 OBD adapter over Bluetooth, USB or Wi-Fi. Demo mode needs neither."
+   },
+   {
+    "q": "Where is my data?",
+    "a": "On the phone. We did not audit the app for network use."
+   },
+   {
+    "q": "What will I maintain?",
+    "a": "Nothing beyond app updates. GPL-3.0, active this month, donation funded."
+   }
+  ],
+  "checkedOn": "December 6, 2026",
+  "installSource": "https://github.com/fr3ts0n/AndrOBD#install"
+ },
+ "tools/rclone": {
+  "heading": "Copy and sync files to almost any storage.",
+  "qas": [
+   {
+    "q": "What does it run on?",
+    "a": "A single command-line binary on Linux, macOS, Windows and more. Remotes are configured by you."
+   },
+   {
+    "q": "Where is my data?",
+    "a": "Where you point it. Files go only to the remotes you configure. We ran it on local folders only."
+   },
+   {
+    "q": "What will I maintain?",
+    "a": "Your remote configs and any scheduled jobs. MIT, large active project."
+   }
+  ],
+  "checkedOn": "December 6, 2026",
+  "installSource": "https://rclone.org/install/"
+ },
+ "tools/localsend": {
+  "heading": "Send files between nearby devices, no cloud.",
+  "qas": [
+   {
+    "q": "What does it run on?",
+    "a": "An app on Windows, macOS, Linux, Android or iOS. No server of your own."
+   },
+   {
+    "q": "Where is my data?",
+    "a": "Files go device to device on your local network. We did not audit the app for other network use."
+   },
+   {
+    "q": "What will I maintain?",
+    "a": "Nothing beyond app updates, which are manual. Apache-2.0, active this month."
+   }
+  ],
+  "checkedOn": "December 6, 2026",
+  "installSource": "https://github.com/localsend/localsend#readme"
+ },
+ "tools/magic-wormhole": {
+  "heading": "Send a file with a short code.",
+  "qas": [
+   {
+    "q": "What does it run on?",
+    "a": "A Python command-line tool on Linux, macOS and Windows. Both people run it."
+   },
+   {
+    "q": "Where is my data?",
+    "a": "Files are encrypted end to end, but by default the tool uses the author's public mailbox and relay servers, which may be shut down. You can run your own."
+   },
+   {
+    "q": "What will I maintain?",
+    "a": "Nothing for normal use. MIT, active this month."
+   }
+  ],
+  "checkedOn": "December 6, 2026",
+  "installSource": "https://github.com/magic-wormhole/magic-wormhole#readme"
+ },
+ "tools/onionshare": {
+  "heading": "Share files from your own computer over Tor.",
+  "qas": [
+   {
+    "q": "What does it run on?",
+    "a": "A desktop app on Windows, macOS or Linux that uses the Tor network. The other person uses Tor Browser."
+   },
+   {
+    "q": "Where is my data?",
+    "a": "Files stay on your computer and move through Tor. We did not audit the app."
+   },
+   {
+    "q": "What will I maintain?",
+    "a": "Nothing beyond app updates. GPL-3.0, active this month."
+   }
+  ],
+  "checkedOn": "December 6, 2026",
+  "installSource": "https://onionshare.org"
+ },
+ "tools/dufs": {
+  "heading": "A one-binary file server for a folder.",
+  "qas": [
+   {
+    "q": "What does it run on?",
+    "a": "One Rust binary or a Docker image. You browse it in a web page or mount it over WebDAV."
+   },
+   {
+    "q": "Where is my data?",
+    "a": "In the folder you serve. We did not audit outbound calls. We ran it on localhost only."
+   },
+   {
+    "q": "What will I maintain?",
+    "a": "One process, your access rules and HTTPS. Dual MIT or Apache-2.0, last release October 2026."
+   }
+  ],
+  "checkedOn": "December 6, 2026",
+  "installSource": "https://github.com/sigoden/dufs#readme"
+ },
+ "tools/seafile": {
+  "heading": "Your own file sync server, with an open core.",
+  "qas": [
+   {
+    "q": "What does it run on?",
+    "a": "Docker with MySQL, Redis and a web proxy, on a Linux host with about 2 GB of RAM."
+   },
+   {
+    "q": "Where is my data?",
+    "a": "On your server. The Professional edition and the hosted plans are paid; the Community edition is the free open source one. We did not audit outbound calls."
+   },
+   {
+    "q": "What will I maintain?",
+    "a": "Several containers, backups and updates. The server is AGPL-3.0, the web front end Apache-2.0, the clients GPL-2.0."
+   }
+  ],
+  "checkedOn": "December 6, 2026",
+  "installSource": "https://manual.seafile.com/latest/setup/setup_ce_by_docker/"
+ },
+ "tools/alr": {
+  "heading": "A local decision engine that stops asking the model the same question.",
+  "qas": [
+   {
+    "q": "What does it run on?",
+    "a": "A Rust binary you build from source, or Docker Compose with Qdrant. It serves a local web playground, a REST API and MCP."
+   },
+   {
+    "q": "Where is my data?",
+    "a": "On your machine. Optional teachers send examples to the model provider you configure. Pre-release, so check before trusting it with real data."
+   },
+   {
+    "q": "What will I maintain?",
+    "a": "Your own build and keys. Development pre-releases only, created September 2026."
+   }
+  ],
+  "checkedOn": "December 6, 2026",
+  "installSource": "https://github.com/dilneiss/alr#readme"
+ },
+ "tools/soloknuckle": {
+  "heading": "Pre-push and CI checks for code an AI wrote.",
+  "qas": [
+   {
+    "q": "What does it run on?",
+    "a": "Node.js 20 or newer, through npx or a project install. It also runs as an MCP server."
+   },
+   {
+    "q": "Where is my data?",
+    "a": "Checks are local. Only the optional audit and pr commands send code to the model provider you choose."
+   },
+   {
+    "q": "What will I maintain?",
+    "a": "Git hooks and a CI step in your repo. ISC licence, created August 2026, few stars."
+   }
+  ],
+  "checkedOn": "December 6, 2026",
+  "installSource": "https://github.com/z99wE/soloknuckle#readme"
+ },
+ "tools/inkiva": {
+  "heading": "A MarkText-based Markdown editor with history and recovery.",
+  "qas": [
+   {
+    "q": "What does it run on?",
+    "a": "Windows x64 and macOS, from GitHub Releases. No Linux build."
+   },
+   {
+    "q": "Where is my data?",
+    "a": "Your files stay local. It checks for updates; we did not inspect what that check sends."
+   },
+   {
+    "q": "What will I maintain?",
+    "a": "App updates. GPL-3.0, derived from MarkText, created September 2026."
+   }
+  ],
+  "checkedOn": "December 6, 2026",
+  "installSource": "https://github.com/Bulls1986/Inkiva/releases/latest"
+ },
+ "tools/agent-barn": {
+  "heading": "Run AI agents for your team on your own cluster.",
+  "qas": [
+   {
+    "q": "What does it run on?",
+    "a": "Docker with a local k3d cluster, or your own Kubernetes with Helm. Many services: API, database, model proxy and one pod per agent."
+   },
+   {
+    "q": "Where is my data?",
+    "a": "In your own PostgreSQL. Usage analytics go to the publisher by default (ANALYTICS_ENABLED=false turns them off, confirmed in code), and model calls go to OpenRouter."
+   },
+   {
+    "q": "What will I maintain?",
+    "a": "The whole stack. The publisher sells managed plans. Apache-2.0, created May 2026."
+   }
+  ],
+  "checkedOn": "December 6, 2026",
+  "installSource": "https://github.com/aai-labs/agent-barn#readme"
+ },
+ "tools/coolify": {
+  "heading": "Deploy apps and databases on your own servers with a Heroku-style dashboard.",
+  "qas": [
+   {
+    "q": "What does it run on?",
+    "a": "A Linux server with SSH and Docker, 2 CPU cores and 2 GB RAM at minimum. The installer is a script run as root."
+   },
+   {
+    "q": "Where is my data?",
+    "a": "On your servers. Anonymous telemetry (installation count and error reports) is on by default and can be switched off in Settings, Advanced. The publisher also sells Coolify Cloud."
+   },
+   {
+    "q": "What will I maintain?",
+    "a": "The server, Docker, updates, backups and security of everything you deploy. Apache-2.0, very active."
+   }
+  ],
+  "checkedOn": "December 6, 2026",
+  "installSource": "https://coolify.io/docs/start-with-self-hosted"
+ },
+ "tools/nod": {
+  "heading": "A personal AI agent on your computer that asks before it acts.",
+  "qas": [
+   {
+    "q": "What does it run on?",
+    "a": "A desktop app for macOS 14 or later, with Windows and Linux previews. Or run from source with Node and Docker."
+   },
+   {
+    "q": "Where is my data?",
+    "a": "On your machine, but requests go to the model provider you connect, and usage sharing to n8n is on by default (off in Settings, Privacy & data). It can also be run with a local model."
+   },
+   {
+    "q": "What will I maintain?",
+    "a": "Your model keys, spending limit and each app connection. Research preview, created September 2026. Apache-2.0."
+   }
+  ],
+  "checkedOn": "December 6, 2026",
+  "installSource": "https://nod.n8n.io/docs/get-started/install-desktop/"
+ },
+ "tools/open-design": {
+  "heading": "A design workspace driven by the coding agent you already use.",
+  "qas": [
+   {
+    "q": "What does it run on?",
+    "a": "A desktop app for macOS and Windows, or run from source with Node 24. Needs a coding-agent CLI or an API key you supply."
+   },
+   {
+    "q": "Where is my data?",
+    "a": "Projects stay local, but model requests go to the provider you connect. Safety and reliability telemetry is always on; analytics and replay need consent. The publisher sells a cloud and credit plans."
+   },
+   {
+    "q": "What will I maintain?",
+    "a": "Your agent or API setup and its costs. Apache-2.0, very active, created April 2026."
+   }
+  ],
+  "checkedOn": "December 6, 2026",
+  "installSource": "https://github.com/nexu-io/open-design#readme"
+ },
+ "tools/voxtype": {
+  "heading": "Dictate into any app, with speech recognition that stays on your machine.",
+  "qas": [
+   {
+    "q": "Which package?",
+    "a": "Arch: paru -S voxtype-bin. Debian, Ubuntu and Fedora: .deb or .rpm from releases. macOS: brew install --cask peteonrails/voxtype/voxtype. NixOS: pkgs.voxtype (nixpkgs-unstable) or the upstream flake."
+   },
+   {
+    "q": "Where does my work live?",
+    "a": "Audio is transcribed locally by default and nothing is sent to a cloud service unless you configure a remote Whisper server. Models are stored on your machine."
+   },
+   {
+    "q": "Will it run on my machine?",
+    "a": "Linux on x86_64 with AVX2 or aarch64, with Wayland compositors best supported, or macOS on Apple Silicon."
+   }
+  ],
+  "actions": [
+   {
+    "label": "Give back",
+    "href": "#project-support"
+   }
+  ],
+  "checkedOn": "November 26, 2026",
+  "installSource": "https://github.com/peteonrails/voxtype/blob/main/docs/INSTALL.md"
  }
 }
