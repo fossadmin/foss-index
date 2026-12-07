@@ -916,5 +916,8 @@
   },
   "whisper-web-online/whisper-web": {
     "license": "MIT"
+  },
+  "lincyang720/type-chart-calculator": {
+    "license": "MIT"
   }
 }

@@ -1255,5 +1255,18 @@
         "stop": "Nothing is installed by the preview; delete the download directory. A qualified first-kill install is removed with the project's documented uninstall."
       }
     }
+  },
+  "tools/typematchup": {
+    "purpose": "Self-hosted Pokémon type calculator (weaknesses, resistances and immunities) with an open type-chart dataset",
+    "checkedOn": "2026-12-06",
+    "cls": "desktop",
+    "methods": {
+      "Self-host": {
+        "stop": "Stop the npm process and delete the cloned folder."
+      },
+      "One-page calculator": {
+        "stop": "Nothing to stop: close the tab and delete the cloned folder."
+      }
+    }
   }
 }

@@ -23,10 +23,10 @@ test('platform names and client roles enter normal AND search',()=>{
  assert.equal(platformSearch(undefined),'');
 });
 test('all platform claims have dated official evidence, no unreviewed platform guess',()=>{
- assert.equal(Object.keys(support).length,127);
+ assert.equal(Object.keys(support).length,128);
  for(const [id,r] of Object.entries(support)){
   assert.ok(fs.existsSync(new URL('../src/content/docs/'+id+'.md',import.meta.url)),id);
-  assert.ok(['2026-11-12','2026-11-15','2026-11-22','2026-11-23','2026-11-26','2026-11-29'].includes(r.checkedOn),id+' checkedOn '+r.checkedOn);assert.ok(r.note);
+  assert.ok(['2026-11-12','2026-11-15','2026-11-22','2026-11-23','2026-11-26','2026-11-29','2026-12-06'].includes(r.checkedOn),id+' checkedOn '+r.checkedOn);assert.ok(r.note);
   if(r.server){
    assert.ok(r.server.label && r.server.platforms.length,'server block needs label and platforms: '+id);
    assert.ok((r.clients??[]).length,'server block needs clients: '+id);
@@ -58,7 +58,7 @@ test('unreviewed listings are not automatically called unsupported and aliases a
 
 test('all existing and new phone OS listings reviewed, OS hardware is not an app platform',()=>{
  const tools=fs.readdirSync(new URL('../src/content/docs/tools',import.meta.url)).filter(x=>x.endsWith('.md'));
- assert.equal(tools.length,127);
+ assert.equal(tools.length,128);
  for(const f of tools) assert.ok(support['tools/'+f.slice(0,-3)],f);
  const os=Object.values(support).filter(r=>r.role==='operating-system');
  assert.equal(os.length,19);assert.ok(os.every(r=>r.platforms.length===0));
@@ -82,7 +82,7 @@ test('required-server listings carry the Self-hosted tag; optional self-hosting 
  for(const [id,rec] of Object.entries(support)) assert.equal(Boolean(rec.selfHost),SH.has(id),id+' selfHost only on optional-self-host listings');
  for(const id of SH) assert.ok(tagged.has(id),id+' optional self-host carries the discovery tag');
 });
-const SH=new Set(['tools/actual-budget','tools/trilium-notes','tools/netbird','tools/penpot','tools/whisper-web','tools/theoremos']);
+const SH=new Set(['tools/actual-budget','tools/trilium-notes','tools/netbird','tools/penpot','tools/whisper-web','tools/theoremos','tools/typematchup']);
 
 test('exclusions re-verified: zotero web library and logseq iOS app exist officially',()=>{
  const z=support['tools/zotero'];
