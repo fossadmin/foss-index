@@ -1510,5 +1510,15 @@
       "NixOS": {}
     },
     "cls": "desktop"
+  },
+  "tools/dawarich": {
+    "purpose": "Self-hosted location history tracker and map, a Google Timeline replacement",
+    "checkedOn": "2026-12-07",
+    "cls": "server",
+    "methods": {
+      "Docker Compose": {
+        "stop": "Run docker compose down without -v in the folder with your compose file; the named volumes keep your data until you remove them"
+      }
+    }
   }
 }

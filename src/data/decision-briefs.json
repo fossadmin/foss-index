@@ -3599,5 +3599,24 @@
   ],
   "checkedOn": "November 26, 2026",
   "installSource": "https://github.com/peteonrails/voxtype/blob/main/docs/INSTALL.md"
+ },
+ "tools/dawarich": {
+  "heading": "Your own location history, a Google Timeline replacement.",
+  "qas": [
+   {
+    "q": "What does it run on?",
+    "a": "A Docker Compose stack (app, PostGIS database, Redis) on a server with about 2 GB of RAM. Phone apps for iOS and Android send the positions."
+   },
+   {
+    "q": "Where is my data?",
+    "a": "On your server. The map background loads from a tile host by default (tyles.dwri.xyz), and place names only come from a service if you set one up. Telemetry code is off on self-hosted installs by default (read in source, not tested). The publisher sells Dawarich Cloud."
+   },
+   {
+    "q": "What will I maintain?",
+    "a": "The three containers, backups, updates (read the release notes first, breaking changes happen) and HTTPS. AGPL-3.0, active this month, created March 2024."
+   }
+  ],
+  "checkedOn": "December 7, 2026",
+  "installSource": "https://dawarich.app/docs/intro"
  }
 }

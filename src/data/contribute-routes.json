@@ -1926,5 +1926,20 @@
     "note": "How the project takes code and documentation changes."
    }
   ]
+ },
+ "tools/dawarich": {
+  "checkedOn": "December 7, 2026",
+  "routes": [
+   {
+    "label": "Open or follow an issue",
+    "href": "https://github.com/Freika/dawarich/issues",
+    "note": "the project's issue tracker."
+   },
+   {
+    "label": "Contributing guide",
+    "href": "https://github.com/Freika/dawarich/blob/master/CONTRIBUTING.md",
+    "note": "how to contribute to Dawarich."
+   }
+  ]
  }
 }
