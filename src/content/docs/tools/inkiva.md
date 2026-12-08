@@ -13,13 +13,13 @@ repository: https://github.com/Bulls1986/Inkiva
 license: GPL-3.0
 screenshot:
   src: inkiva.webp
-  alt: "Inkiva editor window with an outline sidebar and a note titled Inkiva visual baseline with a quote, checklist and table"
-  width: 1280
-  height: 720
+  alt: "Inkiva editor window with an outline sidebar and a note titled Write in Inkiva, with a quote, checklist, table and code block"
+  width: 1200
+  height: 800
   credit: "Inkiva contributors"
-  sourceUrl: https://github.com/Bulls1986/Inkiva/blob/develop/packages/desktop/test/e2e/visual-regression.spec.ts-snapshots/light-main-window-linux.png
+  sourceUrl: https://github.com/Bulls1986/Inkiva/blob/e463652cb7641f274bf238574f19cbd4acac4452/packages/website/public/docs/assets/inkiva-interface.png
   license: GPL-3.0
-  captionNote: "A screenshot from the project's own visual-regression tests in its repository (GPL-3.0). It shows the editor with sample text and a Chinese-language menu bar, not our install."
+  captionNote: "The project's own v0.8.0 screenshot of the editor, from its repository (GPL-3.0), offered by the project. Not our install."
 ---
 
 Inkiva is a desktop Markdown editor where you write and see formatted text
@@ -29,8 +29,7 @@ builds. There is no Linux build.
 
 Inkiva is based on MarkText, and the README says so. Its own work is
 GPL-3.0, and MarkText's notices are kept in NOTICE.md. The project was
-created in September 2026, so it is new. The screenshot above comes from the project's own
-test files and shows a Chinese-language interface. The README says packaging and updater are still maturing.
+created in September 2026, so it is new. The screenshot above is the project's own v0.8.0 screenshot. The README says packaging and updater are still maturing.
 
 ## Quick start
 

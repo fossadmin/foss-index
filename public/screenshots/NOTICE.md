@@ -777,9 +777,9 @@ Pi-hole's screenshot still needs a supported replacement or permission. The Comm
 
 ## inkiva.webp
 - Project: Inkiva
-- Source: https://github.com/Bulls1986/Inkiva/blob/develop/packages/desktop/test/e2e/visual-regression.spec.ts-snapshots/light-main-window-linux.png
-- Repository license: GPL-3.0. A screenshot from the project's own visual-regression tests in its repository (GPL-3.0). It shows the editor with sample text and a Chinese-language menu bar, not our install. Not our install.
-- Changes: resized to at most 1280 px wide where larger, recompressed to WebP only, no cropping or compositing.
+- Source: https://github.com/Bulls1986/Inkiva/blob/e463652cb7641f274bf238574f19cbd4acac4452/packages/website/public/docs/assets/inkiva-interface.png
+- Repository license: GPL-3.0. The project's own v0.8.0 screenshot of the editor, from its repository (GPL-3.0), offered by the project. Not our install.
+- Changes: recompressed to WebP only, no resizing, cropping or compositing.
 
 ## agent-barn.webp
 - Project: Agent Barn
