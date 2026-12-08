@@ -762,3 +762,8 @@ The official writing-about page asks for advance contact for logos and other vis
 - Source: https://github.com/peteonrails/voxtype/blob/main/assets/icon.svg
 - Repository license: MIT; a code license does not grant rights in the mark, which belongs to the project
 - Changes: none (SVG as shipped)
+
+## dawarich.png
+- Project: Dawarich (github.com/Freika/dawarich)
+- Source: public/icon-512.png in github.com/Freika/dawarich (AGPL-3.0); mark belongs to the project
+- Changes: none (PNG as shipped)
