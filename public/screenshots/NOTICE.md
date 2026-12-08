@@ -807,3 +807,9 @@ Pi-hole's screenshot still needs a supported replacement or permission. The Comm
 
 ## voxtype.webp
 - Our own capture (2026-11-26): the project's homepage https://voxtype.io/ at 1280x720, above the fold. It is the project's website, not the tool: Voxtype is a background daemon with no main window. Converted to WebP only.
+
+## dawarich.webp
+- Project: Dawarich
+- Source: https://github.com/Freika/dawarich/blob/master/screenshots/map.png
+- Repository license: AGPL-3.0. The project's own screenshot from its repository. It shows an older version of the interface (1.8.0 in the corner); the current release is 1.24.0. Not our install.
+- Changes: resized to at most 1280 px wide where larger, recompressed to WebP only, no cropping or compositing.

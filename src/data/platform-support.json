@@ -3150,5 +3150,46 @@
       }
     ],
     "note": "Linux x86_64 (AVX2 needed for prebuilt binaries) and aarch64; macOS on Apple Silicon only per the install guide. Runs locally; models download on first setup. A desktop tool is not evidence of a native phone app."
+  },
+  "tools/dawarich": {
+    "checkedOn": "2026-12-07",
+    "server": {
+      "label": "a Dawarich server",
+      "platforms": [
+        {
+          "name": "Linux",
+          "kind": "Docker Compose",
+          "url": "https://dawarich.app/docs/intro"
+        },
+        {
+          "name": "macOS",
+          "kind": "Docker Compose",
+          "url": "https://dawarich.app/docs/self-hosting/installation/docker/"
+        },
+        {
+          "name": "Windows",
+          "kind": "Docker Compose",
+          "url": "https://dawarich.app/docs/self-hosting/installation/docker/"
+        }
+      ]
+    },
+    "clients": [
+      {
+        "name": "Web",
+        "kind": "Browser app served by the server",
+        "url": "https://dawarich.app/docs/intro"
+      },
+      {
+        "name": "iOS",
+        "kind": "Dawarich app, connects to a self-hosted server",
+        "url": "https://dawarich.app/docs/dawarich-for-ios/"
+      },
+      {
+        "name": "Android",
+        "kind": "Dawarich app, connects to a self-hosted server",
+        "url": "https://dawarich.app/docs/dawarich-for-android/"
+      }
+    ],
+    "note": "These are ways to use a Dawarich server. The server runs in Docker (the docs also cover Synology and UGREEN NAS). We did not check the phone apps in their stores or what they cost."
   }
 }
