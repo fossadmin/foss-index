@@ -53,7 +53,7 @@ for an existing DNS resolver before starting. Save this as `compose.yaml`:
 ```yaml
 services:
   pihole:
-    image: pihole/pihole:2026.10.1
+    image: pihole/pihole:2026.11.0
     ports:
       - "53:53/tcp"
       - "53:53/udp"

@@ -42,7 +42,7 @@ For a local monitoring lab, create `compose.yaml`:
 ```yaml
 services:
   victoriametrics:
-    image: victoriametrics/victoria-metrics:v1.156.0
+    image: victoriametrics/victoria-metrics:v1.158.0
     command:
       - -storageDataPath=/storage
       - -selfScrapeInterval=5s

@@ -14,10 +14,10 @@
     "license": "Apache-2.0"
   },
   "gotify/server": {
-    "version": "v3.1.1",
-    "date": "2026-09-15T18:20:20Z",
-    "url": "https://github.com/gotify/server/releases/tag/v3.1.1",
-    "changelog": "- Require an elevated session for creating users (GHSA-phfm-q6fr-wv34 via #1048)\r\n- Move theme selection and password change to separate settings page (#1040 via #1041 by @justadityaraj)\r\n- Disable password change form when [`GOTIFY_LOCALAUTH_ENABLED`](https://gotify.net/docs/config#gotify-localauth-enabled) is disabled (#1040 via #1041 by @justadityaraj)\r\n- Fix crash when a Let's Encrypt request fails (#1046 by @NotAFlightRisk)\r\n- Update dependencies",
+    "version": "v3.2.0",
+    "date": "2026-12-04T20:38:31Z",
+    "url": "https://github.com/gotify/server/releases/tag/v3.2.0",
+    "changelog": "Notable features:\r\n- Add MCP endpoint for sending messages. See [MCP Docs](https://gotify.net/docs/mcp) (#1059 via #1066 by @RedwindA)\r\n- Add CLI commands for account recovery. See [User CLI Docs](https://gotify.net/docs/user-cli) (#1043 via #1095 by @Shrinet82)\r\n- Render message action buttons from the [`client::action`](https://gotify.net/docs/msgextras#client-action) extra in the UI (#494 via #1088 by @EinfacheSache)\r\n- Limit the request body size. See [`GOTIFY_SERVER_MAX_BODY_BYTES`](https://gotify.net/docs/config#gotify-server-max-body-bytes) (#950 via #1073 by @TameTheGame)\r\n\r\nSecurity f",
     "license": "MIT"
   },
   "grafana/grafana": {
@@ -49,17 +49,17 @@
     "license": "GPL-2.0"
   },
   "karakeep-app/karakeep": {
-    "version": "v0.35.0",
-    "date": "2026-11-15T15:29:32Z",
-    "url": "https://github.com/karakeep-app/karakeep/releases/tag/v0.35.0",
-    "changelog": "# 0.35.0\r\n\r\nWelcome to the `0.35.0` release of Karakeep!\r\n\r\nTwo important milestones happened since the last release: Karakeep crossed **30k stars on GitHub** \ud83c\udf89, and we now own **[karakeep.com](https://karakeep.com)**! Thanks to everyone who's been using, sharing and supporting Karakeep to get us here \u2764\ufe0f. As such, I've come bearing gifts. If you're an OSS user, this release is a big release. If you're a cloud user, the coupon code `30KSTAR` gives you 25% off for three months of Karakeep cloud (for new subscriptions only).\r\n\r\nThe title of this release is security and polish. Unless you've been",
+    "version": "v0.36.0",
+    "date": "2026-12-06T03:06:52Z",
+    "url": "https://github.com/karakeep-app/karakeep/releases/tag/v0.36.0",
+    "changelog": "# 0.36.0\r\n\r\nWelcome to the `0.36.0` release of Karakeep!\r\n\r\nThis is a quick one, three weeks after 0.35. The year recap is back with a new design, and the mobile app now keeps saving links and notes while your server is unreachable. Most of the remaining work went into the crawler and into performance. Parsing is faster, metadata is cleaner, pages in charsets other than UTF-8 no longer come out garbled, and the web app and workers use less memory and ship less JavaScript.\r\n\r\nWith this release, I'm also **refreshing the contribution guidelines** ([CONTRIBUTING.md](https://github.com/karakeep-ap",
     "license": "AGPL-3.0"
   },
   "netbirdio/netbird": {
-    "version": "v0.84.1",
-    "date": "2026-12-01T18:32:22Z",
-    "url": "https://github.com/netbirdio/netbird/releases/tag/v0.84.1",
-    "changelog": "## Changelog\n* c3cbccca7ec0cf3bfc0326f45d33a7684e70a07f [management] Make synthesised proxy-access policy IDs unique per target (#8796) (#8803)\n* a055f4fb3f89e50bea5937bc65ee951adf3ab7f7 [management] Fix group conversion on account fallback path for nmap components (#8792) (#8802)\n\n",
+    "version": "v0.85.0",
+    "date": "2026-12-07T19:39:20Z",
+    "url": "https://github.com/netbirdio/netbird/releases/tag/v0.85.0",
+    "changelog": "# Release Notes for v0.85.0\r\n\r\n## Highlights\r\n\r\n### \ud83d\udee1\ufe0f Post-quantum key exchange with ML-KEM (experimental, opt-in)\r\n\r\nPeers can now derive their WireGuard pre-shared key from a hybrid **X25519 + ML-KEM-1024** key exchange, so traffic recorded today cannot be decrypted later by an attacker with a quantum computer. The key stays secret as long as either X25519 or ML-KEM holds. ML-KEM is the replacement for Rosenpass: the exchange rides the connection offer and answer the peers already send through Signal, at about 3.2 KB per exchange, and the key is rotated at every WireGuard rekey over the tu",
     "license": "BSD-3-Clause / AGPL-3.0"
   },
   "nextcloud/server": {
@@ -84,10 +84,10 @@
     "license": "AGPL-3.0"
   },
   "Kozea/Radicale": {
-    "version": "v3.9.2",
-    "date": "2026-11-17T06:45:10Z",
-    "url": "https://github.com/Kozea/Radicale/releases/tag/v3.9.2",
-    "changelog": "# Fixes:\r\n* Fix: [server] report an inactive SSL protocol before assigning version 0\r\n* Fix: [auth] keep the LDAP server hostname as SNI when a CA file is set\r\n* Fix: propfind CS:getctag: use the sync-token so the value never repeats\r\n* Fix: [auth]: add server hostname as SNI option (ldap3+tls) for proper validation did not strip non-standard port\r\n* Fix: propfind: honor [storage] skip_broken_item=True (uncatched after changes in 3.9.1)\r\n* Fix: report: use [reporting] max_expand_occurrence also for unbounded RRULE enumeration\r\n\r\n# Performance\r\n* Performance: remove not required `_clean_history",
+    "version": "v3.9.3",
+    "date": "2026-12-05T09:46:13Z",
+    "url": "https://github.com/Kozea/Radicale/releases/tag/v3.9.3",
+    "changelog": "> [!IMPORTANT]\r\n> Some fixes are security or stability relevant in certain configurations, so update is strongly recommended.\r\n\r\n# Fixes\r\n* Fix: [rights] from_file: the rights file is read as UTF-8, with or without a BOM, like configuration files. It used to be read with the locale encoding, so on Windows with a legacy code page, or another non-UTF-8 locale, a non-ASCII rule failed to load or silently did not match. A rights file saved in a legacy encoding has to be converted to UTF-8\r\n* Fix: configuration files are read as UTF-8, with or without a BOM. They used to be read with the locale enc",
     "license": "GPL-3.0"
   },
   "syncthing/syncthing": {
@@ -98,10 +98,10 @@
     "license": "MPL-2.0"
   },
   "umami-software/umami": {
-    "version": "v3.5.0",
-    "date": "2026-11-12T02:57:20Z",
-    "url": "https://github.com/umami-software/umami/releases/tag/v3.5.0",
-    "changelog": "Umami `v3.5.0` adds **browser error tracking**, improved replay navigation, and fixes across tracking, reporting, and sharing.\r\n\r\n## New features\r\n\r\n### Browser error tracking\r\n\r\nCapture JavaScript errors alongside your analytics and investigate affected visits.\r\n\r\n- Automatically capture uncaught exceptions and unhandled promise rejections with `data-errors=\"true\"`\r\n- Capture handled errors with `umami.captureException()`\r\n- Group errors into issues with stack traces, occurrence counts, and session details\r\n- Resolve, ignore, and reopen issues\r\n- Search and filter by release, environment, bro",
+    "version": "v3.5.1",
+    "date": "2026-12-02T23:12:08Z",
+    "url": "https://github.com/umami-software/umami/releases/tag/v3.5.1",
+    "changelog": "Umami v3.5.1 is a maintenance release with funnel and goal improvements, a new Event properties board component, network-based traffic filtering, and security, tracking, and reporting fixes.\r\n\r\n## Updates\r\n- Added a strict order option to funnels, so each step must be the very next page view or event. Funnel steps now match only page views or only custom events, based on the step type.\r\n- Added maximized funnel and goal views with a conversion summary, time between steps, breakdowns by session attribute, and conversion over time. #4568\r\n- Added an Event properties board component that breaks d",
     "license": "MIT"
   },
   "louislam/uptime-kuma": {
@@ -168,10 +168,10 @@
     "license": "MIT"
   },
   "home-assistant/core": {
-    "version": "2026.12.0",
-    "date": "2026-12-02T18:57:16Z",
-    "url": "https://github.com/home-assistant/core/releases/tag/2026.12.0",
-    "changelog": "Home Assistant 2026.12 is here! \ud83c\udf89\r\n\r\nRead all about it in the [release notes](https://www.home-assistant.io/blog/2026/12/02/release-202612/).\r\n\r\n- 15 new integrations\r\n- 5,111 pull requests by 626 people\r\n- [Full changelog](https://www.home-assistant.io/changelogs/core-2026.12)\r\n\r\nEnjoy the release!",
+    "version": "2026.12.1",
+    "date": "2026-12-07T18:38:25Z",
+    "url": "https://github.com/home-assistant/core/releases/tag/2026.12.1",
+    "changelog": "- Bump bosch-shc-camera-client to 0.8.3 ([@mosandlt] - [#193834]) ([bosch_smart_camera docs]) (dependency)\r\n- Update ghcr.io/alexxit/go2rtc Docker tag to v1.10.0 (@renovatebot - [#195428]) ([go2rtc docs]) (dependency)\r\n- Log the reason when the Bosch Smart Camera list request fails ([@mosandlt] - [#195784]) ([bosch_smart_camera docs])\r\n- Fix missing SwitchBot Cloud remotes ([@XiaoLing-git] - [#196289]) ([switchbot_cloud docs])\r\n- Show the Shelly logo on media browser folders ([@balloob] - [#196251]) ([shelly docs])\r\n- Remove empty street names from Waze Travel Time filters ([@cpruijsen] - [#19",
     "license": "Apache-2.0"
   },
   "LibreOffice/core": {
@@ -283,10 +283,10 @@
   },
   "signalapp/Signal-Desktop": {
     "license": "AGPL-3.0",
-    "version": "v8.36.0",
-    "date": "2026-11-19T14:53:14Z",
-    "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.36.0",
-    "changelog": "- Your top stickers now have a place to remain stuck. Add any sticker pack to your list of favorites so it's easy to stick with the ones you love.\r\n"
+    "version": "v8.37.0",
+    "date": "2026-12-03T02:29:01Z",
+    "url": "https://github.com/signalapp/Signal-Desktop/releases/tag/v8.37.0",
+    "changelog": "- Additional small tweaks, bug fixes, and performance enhancements. Thanks for using Signal!"
   },
   "gorhill/uBlock": {
     "license": "GPL-3.0",
@@ -318,10 +318,10 @@
   },
   "logseq/logseq": {
     "license": "AGPL-3.0",
-    "version": "2.0.2",
-    "date": "2026-10-07T14:18:57Z",
-    "url": "https://github.com/logseq/logseq/releases/tag/2.0.2",
-    "changelog": "Logseq 2.0.2 Beta brings smoother editing, faster startup, and more reliable everyday workflows to the DB version.\r\n\r\n[Join the iOS TestFlight beta](https://testflight.apple.com/join/eBcJ9Hpc), 2.0.2 is currently under App Store review.\r\n\r\nWeb app: https://app.logseq.com/\r\n\r\n## Features\r\n\r\n- Gallery cards can now use URL properties as covers.\r\n- Added a \"Clear heading\" slash command.\r\n- Improved video embeds, with resizable desktop players and clickable YouTube timestamps.\r\n\r\n## Thanks\r\n\r\n- **Special thanks to our community PR contributors!** Your fixes, performance improvements, translations,"
+    "version": "2.0.4",
+    "date": "2026-12-04T15:04:03Z",
+    "url": "https://github.com/logseq/logseq/releases/tag/2.0.4",
+    "changelog": "Logseq 2.0.4 Beta speeds up large DB graph downloads and lets self-hosted graph owners create access tokens for the Logseq REST API.\r\n\r\n## Features\r\n\r\n- **Create access tokens for self-hosted graphs.** Graph owners can create, list, and revoke graph-scoped personal access tokens in Settings.\r\n\r\n## Enhancements\r\n\r\n- **Open downloaded graphs sooner.** Logseq opens the graph while up to four attachments download at a time in the background. It rebuilds the search index after switching. Temporary download graphs stay out of the graph switcher. If you switch away, Logseq fetches any remaining attac"
   },
   "simplex-chat/simplex-chat": {
     "license": "AGPL-3.0",
@@ -345,10 +345,10 @@
     "checkedOn": "2026-11-10"
   },
   "NixOS/nixpkgs": {
-    "version": "26.05",
+    "version": "26.11",
     "url": "https://nixos.org/download/",
     "manual": true,
-    "checkedOn": "2026-11-10",
+    "checkedOn": "2026-12-07",
     "license": "Per-package licenses"
   },
   "NikKurkov/sitewatcher": {
@@ -382,10 +382,10 @@
   },
   "ventoy/Ventoy": {
     "license": "GPL-3.0-or-later",
-    "version": "v1.1.18",
-    "date": "2026-10-09T05:20:45Z",
-    "url": "https://github.com/ventoy/Ventoy/releases/tag/v1.1.18",
-    "changelog": "**Changelog**\r\n1. Experimental support for SteamOS recovery images. (#3712 #2875 #1815)\r\n2. Improve the Linux remount feature to make the ISO partition mountable out of the box on mainstream desktop distros. ([Notes](https://www.ventoy.net/en/doc_linux_remount.html))\r\n3. Suppress the duplicate disk icons in the sidebar on some Linux desktop distros.\r\n4. Change the ISO partition dm name to stable /dev/mapper/VentoyPart, please refer [Notes](https://www.ventoy.net/en/doc_linux_remount.html)\r\n5. Make the ISO partition mountable for CloneZilla. (#3274)\r\n6. Fix Fedora 45 beta boot issue.\r\n7. Fix th"
+    "version": "v1.1.19",
+    "date": "2026-12-04T11:46:38Z",
+    "url": "https://github.com/ventoy/Ventoy/releases/tag/v1.1.19",
+    "changelog": "**Changelog**\r\n1. Fix the grub2 mode regression introduced in 1.1.18. (#3772 #3817)\r\n2. Fix the storage probe issue for Ubuntu Server 2204/2404/2604 (#3810)\r\n3. Fix the data sync issue in Ventoy2Disk.sh (#3806)\r\n4. Add a cleanup service for VentoyPart udev rules files.\r\n5. Fix the boot issue for nixos 2605+. (#3813)\r\n6. Fix the boot issue for latest coreos. (#3797)\r\n7. Fix the plugson check for conf replace setting. (#3793)\r\n\r\n\r\n\r\n\r\n\r\n**SHA256**\r\n```\r\n7eaa775fc5ecaef75ee81b5f0e98c976560db8e1d4032190ea8d70144da1e4a9  ventoy-1.1.19-linux.tar.gz\r\n3ef9d79c62c266f1eaadcd992b7c60fd77f2ec317e47a1fe1a"
   },
   "audacity/audacity": {
     "license": "GPL-3.0",
@@ -431,10 +431,10 @@
   },
   "jgraph/drawio-desktop": {
     "license": "GPL-3.0",
-    "version": "v32.7.4",
-    "date": "2026-11-17T22:20:36Z",
-    "url": "https://github.com/jgraph/drawio-desktop/releases/tag/v32.7.4",
-    "changelog": "## Release Notes for 32.7.4\r\n\r\n[Windows Installer](https://github.com/jgraph/drawio-desktop/releases/download/v32.7.4/draw.io-32.7.4-windows-installer.exe)\r\n[Windows No Installer (zip)](https://github.com/jgraph/drawio-desktop/releases/download/v32.7.4/draw.io-32.7.4-windows.zip)\r\n[macOS - Universal](https://github.com/jgraph/drawio-desktop/releases/download/v32.7.4/draw.io-universal-32.7.4.dmg)\r\nLinux - [deb](https://github.com/jgraph/drawio-desktop/releases/download/v32.7.4/drawio-amd64-32.7.4.deb), [AppImage](https://github.com/jgraph/drawio-desktop/releases/download/v32.7.4/drawio-x86_64-3"
+    "version": "v32.8.0",
+    "date": "2026-12-03T10:50:03Z",
+    "url": "https://github.com/jgraph/drawio-desktop/releases/tag/v32.8.0",
+    "changelog": "## Release Notes for 32.8.0\r\n\r\n[Windows Installer](https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/draw.io-32.8.0-windows-installer.exe)\r\n[Windows No Installer (zip)](https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/draw.io-32.8.0-windows.zip)\r\n[macOS - Universal](https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/draw.io-universal-32.8.0.dmg)\r\nLinux - [deb](https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/drawio-amd64-32.8.0.deb), [AppImage](https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/drawio-x86_64-3"
   },
   "flameshot-org/flameshot": {
     "license": "GPL-3.0",
@@ -479,10 +479,10 @@
     "checkedOn": "2026-12-02"
   },
   "pop-os/pop": {
-    "version": "24.04 LTS",
+    "version": "26.04 LTS",
     "url": "https://system76.com/pop/download",
     "manual": true,
-    "checkedOn": "2026-11-10",
+    "checkedOn": "2026-12-07",
     "license": "Per-package licenses"
   },
   "projects.blender.org/blender/blender": {
@@ -502,10 +502,10 @@
   },
   "super-productivity/super-productivity": {
     "license": "MIT",
-    "version": "v20.2.0",
-    "date": "2026-11-28T19:56:28Z",
-    "url": "https://github.com/super-productivity/super-productivity/releases/tag/v20.2.0",
-    "changelog": "For all current downloads, package links, and platform-specific notes: [see the docs](https://super-productivity.com/docs/how-to/downloads-and-install/).\r\n\r\n### Tasks and planning\r\n\r\n- Restore an archived task from its details, with its edits intact.\r\n- Search now tells you when only completed tasks match. In the schedule, you can open the full task list from the day panel.\r\n- Future repeats keep moved subtasks and leave out removed ones. Reminders make clear which occurrence they apply to, and dismissing a reminder keeps your task draft.\r\n- The add bar, calendar and time estimate dialog respe"
+    "version": "v20.3.2",
+    "date": "2026-12-06T13:04:37Z",
+    "url": "https://github.com/super-productivity/super-productivity/releases/tag/v20.3.2",
+    "changelog": "For all current downloads, package links, and platform-specific notes: [see the docs](https://super-productivity.com/docs/how-to/downloads-and-install/).\r\n\r\n## Highlights\r\n\r\n- New **Task Dependencies & Gantt** plugin (#12239)\r\n- **iOS home screen widget**, ported from Android (#12212)\r\n- Paste images as attachments when creating tasks (#11546)\r\n- Group tasks by priority in the view customizer (#11008, #12204)\r\n- New devices sync a long history faster the first time (#12098)\r\n- Desktop: new setting to start on system startup (#5572, #10780)\r\n\r\n### Tasks\r\n\r\n- Set priority inline in the task cont"
   },
   "hargata/lubelog": {
     "license": "MIT",
@@ -555,11 +555,11 @@
     "checkedOn": "2026-11-11"
   },
   "opnsense/core": {
-    "version": "26.7.9",
-    "url": "https://github.com/opnsense/changelog/blob/master/community/26.7/26.7.9",
+    "version": "26.7.10",
+    "url": "https://github.com/opnsense/changelog/blob/master/community/26.7/26.7.10",
     "license": "BSD-2-Clause",
     "manual": true,
-    "checkedOn": "2026-11-11"
+    "checkedOn": "2026-12-07"
   },
   "pi-hole/pi-hole": {
     "version": "v6.6",
@@ -578,18 +578,18 @@
     "changelog": "\n  Features:\n  * The new authentication policy action `remember_device_idle_timeout` ends the recognition of a remembered device\n    that nobody used for the given time, for example `7d`. `remember_device_validity` also accepts a unit, for example\n    `8h` or `90m` (#6155)\n  * Administrators can list and revoke the remembered devices of a user on the user details page of the WebUI and with\n    the new endpoint `GET /clients/remembered_devices`. The new admin policy actions `remembered_device_list` and\n    `remembered_device_revoke` give these rights (#6155)\n  * The passkey registration request"
   },
   "VictoriaMetrics/VictoriaMetrics": {
-    "version": "v1.157.0",
-    "date": "2026-11-23T12:36:45Z",
-    "url": "https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.157.0",
+    "version": "v1.158.0",
+    "date": "2026-12-07T11:00:07Z",
+    "url": "https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.158.0",
     "license": "Apache-2.0",
-    "changelog": "## [v1.157.0](https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.157.0)\r\n\r\nReleased at 2026-11-20\r\n\r\n<a href=\"https://www.youtube.com/watch?v=aXYN9_WibIY\"><img src=\"https://img.youtube.com/vi/aXYN9_WibIY/maxresdefault.jpg\" alt=\"VictoriaMetrics v1.157.0: CPU Throttling Metric, vmagent Queue Paths &amp; More\" width=\"480\"></a>\r\n\r\n\u25b6\ufe0f [Watch the video overview on YouTube](https://www.youtube.com/watch?v=aXYN9_WibIY)\r\n\r\n**Update Note 1:** `vmctl` in [vm-native](https://docs.victoriametrics.com/victoriametrics/vmctl/victoriametrics/) mode: `--vm-native-filter-time-end` is now a requir"
+    "changelog": "\n## [v1.158.0](https://github.com/VictoriaMetrics/VictoriaMetrics/releases/tag/v1.158.0)\n\nReleased at 2026-12-04\n\n**Update Note 1:** [vmsingle](https://docs.victoriametrics.com/victoriametrics/single-server-victoriametrics/), `vmselect` and `vmstorage` in [VictoriaMetrics cluster](https://docs.victoriametrics.com/victoriametrics/cluster-victoriametrics/): state-changing HTTP endpoints such as `/api/v1/admin/tsdb/delete_series`, `/snapshot/create` and `/internal/force_merge` no longer accept `GET` requests. Use `POST` instead. See the `SECURITY` entry below for the full list of endpoints.\n\n**Up"
   },
   "AdguardTeam/AdGuardHome": {
-    "version": "v1.0.1",
-    "date": "2026-12-02T13:36:23Z",
-    "url": "https://github.com/AdguardTeam/AdGuardHome/releases/tag/v1.0.1",
+    "version": "v1.0.2",
+    "date": "2026-12-07T16:07:49Z",
+    "url": "https://github.com/AdguardTeam/AdGuardHome/releases/tag/v1.0.2",
     "license": "GPL-3.0",
-    "changelog": "It\u2019s not always the big issues: sometimes what you need is a few fixes and tweaks to pump up the overall stability \ud83d\udd29\r\n\r\n## Full changelog\r\n\r\nSee also the [v1.0.1 GitHub milestone][ms-v1.0.1].\r\n\r\n### Changed\r\n\r\n- Dark theme colors in the new web interface have been aligned with the design system, including dashboard charts, notifications, dropdowns, and tooltips.\r\n\r\n### Fixed\r\n\r\n- Interactive cards in the new web interface becoming unreachable when the pointer crossed the gap between a row and its card (#8779).\r\n\r\n- The query log search in the new web interface being reset to a lone quote by a"
+    "changelog": "Dealing with panic attacks is bad enough in real life.\u00a0 You certainly don\u2019t need any panic in your AdGuard Home, that\u2019s why we fixed an easily triggered panic vulnerability and added robust defenses against similar issues.\u00a0 No more panic, stay calm and filter traffic! \ud83d\ude45\u200d\u2640\ufe0f\r\n\r\n## Acknowledgements\r\n\r\nA special thanks to @DicksonWu654 for reporting the vulnerability, @olsh for the contribution, our community moderators team, as well as to everyone who filed and inspected issues, added translations, and helped us test this release!\r\n\r\n## Full changelog\r\n\r\nSee also the [v1.0.2 GitHub milestone][ms"
   },
   "percona/percona-server": {
     "version": "8.4.11-11 (8.4 series)",
@@ -616,13 +616,13 @@
     "changelog": "The official release page identifies 15.1 as the production release. Legacy releases have separate support windows. Base-system BSD-style terms do not replace the licenses of all imported components or installed packages."
   },
   "GrapheneOS/platform_manifest": {
-    "version": "2026110800",
-    "date": "2026-11-08",
+    "version": "2026120601",
+    "date": "2026-12-06",
     "url": "https://grapheneos.org/releases",
     "manual": true,
-    "checkedOn": "2026-11-12",
+    "checkedOn": "2026-12-07",
     "license": "Multiple (component-specific)",
-    "changelog": "Device/channel-specific snapshot: the official releases page lists 2026110800 as its newest changelog entry and keeps Pixel 7 in the supported-device table when checked. Channel timing can differ by device. This is not a universal release or a claim that your phone is supported.",
+    "changelog": "Device/channel-specific snapshot: the official releases page lists 2026120601 as its newest changelog entry and keeps Pixel 7 in the supported-device table when checked. Channel timing can differ by device. This is not a universal release or a claim that your phone is supported.",
     "manualOnly": true
   },
   "gitlab.com/CalyxOS/platform_manifest": {
@@ -646,12 +646,12 @@
     "manualOnly": true
   },
   "AlmaLinux": {
-    "version": "10.2 / 9.8",
+    "version": "10.3 / 9.9",
     "url": "https://wiki.almalinux.org/release-notes/",
     "license": "Per-package licenses",
     "manual": true,
-    "checkedOn": "2026-11-12",
-    "changelog": "Current supported branches per the official release notes: 10.2 (released May 26, 2026) and 9.8 (released May 26, 2026); 10.3 and 9.9 were in beta at check time. Each minor version reaches end of life when the next ships.",
+    "checkedOn": "2026-12-07",
+    "changelog": "Current supported branches per the official release announcement: 10.3 and 9.9, both released November 16, 2026 (almalinux.org/sw/blog/2026-11-16-almalinux_103_and_99_stable/). Each minor version reaches end of life when the next ships.",
     "manualOnly": true
   },
   "BlackArch/blackarch": {
@@ -722,20 +722,20 @@
     "changelog": "This release contains the following fixes:\r\n\r\n- Fix eviction scripts for office documents\r\n- Fix checkup page (#2455)\r\n\r\n## Upgrade notes\r\n\r\n\u26a0\ufe0f This release contains security fixes (highest CVSS 4.0 score: Medium). We advise administrators to update their instance.\r\n\r\nIf you are upgrading from a version older than `2026.10.1` please read the upgrade notes of all versions between yours and `2026.10.1` to avoid configuration issues.\r\n\r\nTo upgrade:\r\n\r\n1. Stop your server\r\n2. Get the latest code with git\r\n\r\n```bash\r\ngit fetch --depth 1 origin tag 2026.10.2\r\ngit checkout 2026.10.2\r\nnpm ci\r\nnpm run "
   },
   "ollama/ollama": {
-    "version": "v0.40.19",
-    "date": "2026-11-26T17:52:02Z",
-    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.19",
+    "version": "v0.40.21",
+    "date": "2026-12-04T03:20:31Z",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
     "license": "MIT",
     "checkedOn": "2026-11-12",
-    "changelog": "## What's Changed\r\n* inkling2: faster short histories, draft proposals and conv snapshots by @dhiltgen in https://github.com/ollama/ollama/pull/19881\r\n* mlxrunner: compact Engram history buffers by @pdevine in https://github.com/ollama/ollama/pull/19913\r\n* bump llama-server by @pdevine in https://github.com/ollama/ollama/pull/19917\r\n\r\n\r\n**Full Changelog**: https://github.com/ollama/ollama/compare/v0.40.18...v0.40.19-rc0"
+    "changelog": "## Qwen4-35B-A3B \r\n\r\nAlibaba's new Qwen4-35B-A3B is now available. \r\n\r\n<img width=\"5400\" height=\"3600\" alt=\"image\" src=\"https://github.com/user-attachments/assets/fe42b0b2-1f65-43e9-ab1e-0030bd3a13d6\" />\r\n\r\n## What's Changed\r\n* build: add sm120 to cuda woa preset by @sarahwu185 in https://github.com/ollama/ollama/pull/20138\r\n* llama.cpp: version bump b12973 by @dhiltgen in https://github.com/ollama/ollama/pull/20145\r\n* docs: document licenses field in show api by @mintlify[bot] in https://github.com/ollama/ollama/pull/20125\r\n\r\n## New Contributors\r\n* @mintlify[bot] made their first contribution"
   },
   "9001/copyparty": {
-    "version": "v1.20.28",
-    "date": "2026-11-24T01:12:50Z",
-    "url": "https://github.com/9001/copyparty/releases/tag/v1.20.28",
+    "version": "v1.20.29",
+    "date": "2026-12-04T23:25:51Z",
+    "url": "https://github.com/9001/copyparty/releases/tag/v1.20.29",
     "license": "MIT",
     "checkedOn": "2026-11-12",
-    "changelog": "<img src=\"https://github.com/9001/copyparty/raw/hovudstraum/docs/logo.svg\" width=\"250\" align=\"right\"/>\r\n\r\n* read-only demo server at https://a.ocv.me/pub/demo/\r\n* [docker image](https://github.com/9001/copyparty/tree/hovudstraum/scripts/docker) \u2571 [similar software](https://github.com/9001/copyparty/blob/hovudstraum/docs/versus.md) \u2571 [client testbed](https://cd.ocv.me/b/)\r\n\r\nthere is a [discord server](https://discord.gg/25J8CdTT6G) with an `@everyone` in case of future important updates, such as [vulnerabilities](https://github.com/9001/copyparty/security) (most recently 2026-11-24)\r\n\r\n## \ud83e\ude79 b"
+    "changelog": "<img src=\"https://github.com/9001/copyparty/raw/hovudstraum/docs/logo.svg\" width=\"250\" align=\"right\"/>\r\n\r\n* read-only demo server at https://a.ocv.me/pub/demo/\r\n* [docker image](https://github.com/9001/copyparty/tree/hovudstraum/scripts/docker) \u2571 [similar software](https://github.com/9001/copyparty/blob/hovudstraum/docs/versus.md) \u2571 [client testbed](https://cd.ocv.me/b/)\r\n\r\nthere is a [discord server](https://discord.gg/25J8CdTT6G) with an `@everyone` in case of future important updates, such as [vulnerabilities](https://github.com/9001/copyparty/security) (most recently 2026-11-24)\r\n\r\n## \ud83e\uddea n"
   },
   "warp-tech/warpgate": {
     "version": "v0.31.1",
@@ -746,12 +746,12 @@
     "changelog": "> [!NOTE]\r\n> Would you kindly spend 5 minutes to [give your feedback on your deployment and what you'd like to see in Warpgate](https://forms.cloud.microsoft/e/h43dfPej5K)? \r\n>\r\n> The GitOps support was the most asked for feature in the survey proposed by users just like you.\r\n\r\n> Backwards-incompatible and behavioral changes are marked \u26a0\ufe0f\r\n\r\n\r\n# Security fixes\r\n\r\n## `Moderate` GHSA-44c9-68w4-qf5j - Kubernetes proxy forwards client-supplied `X-Remote-*` request-header identities\r\n\r\n*Suggested action: upgrade if using Kubernetes targets with certificate authentication*\r\n\r\n*Requires: a Kubernete"
   },
   "mealie-recipes/mealie": {
-    "version": "v3.31.0",
-    "date": "2026-11-13T01:57:56Z",
-    "url": "https://github.com/mealie-recipes/mealie/releases/tag/v3.31.0",
+    "version": "v3.32.0",
+    "date": "2026-12-02T19:58:06Z",
+    "url": "https://github.com/mealie-recipes/mealie/releases/tag/v3.32.0",
     "license": "AGPL-3.0",
     "checkedOn": "2026-11-12",
-    "changelog": "# \ud83c\udf74\ud83c\udf74\ud83c\udf74\ud83c\udf74\ud83c\udf74\ud83c\udf74\r\n\r\n## \ud83c\udf89 Highlights\r\n\r\n- **Security fixes.** This release fixes a batch of security issues, mostly around data access between groups and households, private recipe visibility on public pages, password reset links, and oversized uploads. We recommend everyone update. Security advisories with details will follow shortly after the release.\r\n- **Export to PDF.** You can now export recipes and cookbooks as PDFs, right from the recipe menu or a cookbook page. (#9060)\r\n- **Days view in the meal planner.** A new view lets you plan day by day, next to the existing week view. (#9087)\r\n- *"
+    "changelog": "# \ud83c\udf74\ud83c\udf74\ud83c\udf74\ud83c\udf74\ud83c\udf74\ud83c\udf74\r\n\r\n## \ud83c\udf89 Highlights\r\n\r\n- The homepage filters have been redesigned. You can now select more filters than before, as well as more advanced filters using the query filter builder:\r\n<img width=\"991\" height=\"210\" alt=\"image\" src=\"https://github.com/user-attachments/assets/1c498941-f9f6-4fad-aa83-040ca306bffb\" />\r\n\r\n- The favorites page has been replaced by a favorites filter on the homepage; your old links still work, but they will redirect you to the homepage\r\n- You can now enable enriching non-AI-imported recipes with AI\r\n- When importing with AI, you can now import from a variety"
   },
   "karloscodes/formlander": {
     "version": "v3.10.2",
@@ -768,17 +768,17 @@
     "license": "GPL-3.0"
   },
   "frappe/erpnext": {
-    "version": "v16.55.0",
-    "date": "2026-11-12T13:55:43Z",
-    "url": "https://github.com/frappe/erpnext/releases/tag/v16.55.0",
-    "changelog": "## General\n\n<details>\n<summary>Bug Fixes (12)</summary>\n\n* Email, import, account-merging, and other processing actions can no longer be triggered by opening a link, and queued work starts only after the related document is saved. Cancelling a **Quotation** now clears its _Lost Reasons_. (https://github.com/frappe/erpnext/pull/64151)\n* When _Enable Stock Reservation_ is off in **Stock Settings**, **Work Order**, **Production Plan**, **Subcontracting Order**, and **Sales Order** ignore a previously selected _Reserve Stock_ option and do not create stock reservations on submission. (https://github.com/frappe/erpnext/pull/64142)\n* The setup wizard now sets _How Often Should Sales Data Be Updated in Company/Project?_ to Daily in **Selling Settings**, rather than updating sales totals with each transaction. (https://github.com/frappe/erpnext/pull/64202)\n* Corrects the Finnish appointment-time validation message so it displays without causing a formatting error. (https://github.com/frappe/erpnext/pull/64308)\n* Adds a common date-range check to reports, flagging when _From Date_ is later than _To Date_ instead of showing empty or misleading results. (https://github.com/frappe/erpnext/pull/64236)\n* During upgrades, **Workstation Operating Component** records leave the account blank when the company\u2019s default is not a valid expense account for that company, allowing the migration to con",
+    "version": "v16.62.0",
+    "date": "2026-12-02T14:26:27Z",
+    "url": "https://github.com/frappe/erpnext/releases/tag/v16.62.0",
+    "changelog": "## General\n\n<details>\n<summary>Bug Fixes (25)</summary>\n\n* Calculates amounts for zero-quantity return and debit note rows in the form using the same quantity rules as the server. (https://github.com/frappe/erpnext/pull/69381)\n* Uses the selected _Customer Address_ when matching tax rules on **Quotation**, so the tax template reflects the chosen billing address rather than the customer's default address. (https://github.com/frappe/erpnext/pull/69430)\n* Changing an item's _UOM_ in a transaction now removes discounts from pricing rules that do not apply to the selected unit. (https://github.com/",
     "license": "GPL-3.0"
   },
   "frappe/frappe-books": {
-    "version": "v16.2.2",
-    "date": "2026-11-24T09:57:21Z",
-    "url": "https://github.com/frappe/frappe-books/releases/tag/v16.2.2",
-    "changelog": "Bug fix release for Frappe Books on Frappe Framework version 16.\n\n- POS: fast taps on an item now add to one cart row and stop at the available stock. Before, fast taps could add duplicate rows of the same item and sell more than the stock (#21).\n- Get Started: Add Items, Add Customers and Add Suppliers now open their lists. Before, the list did not load and New did nothing (#16).\n\nUpdate:\n\n```\nbench update --apps frappe_books\n```\n",
+    "version": "v16.2.4",
+    "date": "2026-12-07T17:56:24Z",
+    "url": "https://github.com/frappe/frappe-books/releases/tag/v16.2.4",
+    "changelog": "Bug fix release for Frappe Books on Frappe Framework version 16.\n\n- Setup: Angola now has its chart of accounts, the Plano Geral de Contabilidade (#25).\n- Setup: the company currency must be a three-letter ISO 4217 code. Before, Frappe version 16 gave Angola the currency `KZ`, and Books could not show amounts in it (#24). The setup wizard no longer suggests `KZ`.\n\nOn a site already set up with `KZ`, rename the Currency `KZ` to `AOA` in Frappe's desk (Currency list \u2192 KZ \u2192 Rename).\n\nUpdate:\n\n```\nbench update --apps frappe_books\n```\n",
     "license": "AGPL-3.0"
   },
   "firefly-iii/firefly-iii": {
@@ -838,10 +838,10 @@
     "license": "GPL-3.0"
   },
   "balena-io/etcher": {
-    "version": "v2.1.9",
-    "date": "2026-10-22T19:24:32Z",
-    "url": "https://github.com/balena-io/etcher/releases/tag/v2.1.9",
-    "changelog": "d78b091e (patch: Update Electron to 44.9.1 and etcher-util to Node.js 24, 2026-10-22)\r\nbc583991 (patch: Build native addons with upstream node-gyp on Windows, 2026-10-22)\r\n65b08091 (patch: Move Intel macOS CI to macos-26-large, 2026-10-22)\r\n84bb0506 (Test Linux on a 32-core GitHub-hosted larger runner, 2026-10-22)\r\ncdff2a0c (patch: Build etcher-util on Node.js 24.22.1 for the eMudhra CA fix, 2026-10-22)\r\n20c3024e (patch: Check etcher-util starts on Linux CI, 2026-10-22)",
+    "version": "v2.1.12",
+    "date": "2026-12-07T13:48:05Z",
+    "url": "https://github.com/balena-io/etcher/releases/tag/v2.1.12",
+    "changelog": "Following the rebrand of Balena, this is the rebrand of Etcher.\r\nIt's back to it's original name, and has a new skin; but besides that, it's the same Etcher we know and love.\r\n\r\nae3b7aff (naming, 2026-12-02)\r\n906befdd (styling, 2026-12-02)\r\n24270071 (font, 2026-12-02)\r\n5ac94f57 (styling, 2026-12-03)\r\n357e75a8 (styling adjustments, 2026-12-03)\r\nc56672fd (patch fix naming, 2026-12-03)\r\n488bbe94 (dmg background, 2026-12-03)\r\n0fba0e0f (icons, 2026-12-03)\r\nef389d7e (patch fix naming for linux, 2026-12-04)\r\nc112b7bd (fix flash another button, 2026-12-07)\r\n124b6401 (Merge pull request #4696 from bale",
     "license": "Apache-2.0"
   },
   "mltframework/shotcut": {
@@ -882,10 +882,10 @@
   },
   "WebDecoy/FCaptcha": {
     "license": "MIT",
-    "version": "v1.53.0",
-    "date": "2026-11-26T18:37:44Z",
-    "url": "https://github.com/WebDecoy/FCaptcha/releases/tag/v1.53.0",
-    "changelog": "## Added\n\n- Published `@webdecoy/fcaptcha-nuxt`, the tested Nuxt 4 module, with an SSR fixture, browser-secret check, and package-content verification.\n- Added runnable Django 5.2 LTS and Laravel 13 form integrations with fail-closed server verification, hostname/action binding, and replay tests.\n- Added a tested Authentik 2026.8.7 Captcha Stage recipe, including the important FCaptcha score-direction and visitor-IP binding settings.\n- Added cryptographic Web Bot Auth verification to the Python server, bringing signed-agent handling into parity with Node.js and Go.\n\n## Fixed\n\n- Brought Go and "
+    "version": "v1.55.0",
+    "date": "2026-12-07T02:04:21Z",
+    "url": "https://github.com/WebDecoy/FCaptcha/releases/tag/v1.55.0",
+    "changelog": "Minor release for bounded, observe-only interaction telemetry and calibration tooling.\n\n- Adds `hidden-page-input-v1` across the browser client and Node.js, Go, and Python servers.\n- Adds `pointer-press-provenance-v1` with aggregate counts and ratios only; no coordinates, selectors, paths, or page content.\n- Adds the versioned human-control panel protocol and community schema for consented calibration, including dictation, IME, pen, paste, remote transport, reduced-motion, and background-tab labels.\n- Adds a reproducible 3-OS \u00d7 3-engine system-font-alias study and records the negative decision"
   },
   "noqt/Lumi-Eggcracker": {
     "license": "Apache-2.0",
@@ -902,17 +902,17 @@
   },
   "treseko/treseko-platform": {
     "license": "AGPL-3.0-or-later",
-    "version": "treseko-community-v1.0.7",
-    "date": "2026-10-18T18:32:41Z",
-    "url": "https://github.com/treseko/treseko-platform/releases/tag/treseko-community-v1.0.7",
-    "changelog": "## Treseko Community 1.0.7\r\n\r\nRelease of Treseko 1.0.7 with updates to the QA workflows, AI-assisted generation, MCP tools, suite management, reporting, installation, and security.\r\n\r\n### Highlights\r\n- Improves story and test case generation while preserving scope, clarifications, and acceptance criteria across retries.\r\n- Strengthens suite editing, execution recovery, reporting, and evidence traceability.\r\n- Expands the MCP catalog to 65 governed tools and improves public website exploration through MCP.\r\n- Improves the complete Compose installation update flow, including rollback, service ch"
+    "version": "treseko-community-v1.0.8",
+    "date": "2026-12-03T17:58:36Z",
+    "url": "https://github.com/treseko/treseko-platform/releases/tag/treseko-community-v1.0.8",
+    "changelog": "## Novedades de Treseko Community 1.0.8\r\n\r\nEsta versi\u00f3n incorpora la actualizaci\u00f3n remota verificada del Engine y los Workers, mejoras en automatizaci\u00f3n y trazas Playwright, y una ruta de actualizaci\u00f3n m\u00e1s segura para instalaciones compatibles.\r\n\r\n- Los Workers desactualizados reciben una actualizaci\u00f3n verificada antes de tomar nuevos trabajos, conservando su identidad y resultados pendientes.\r\n- El monitor de automatizaci\u00f3n muestra resultados, detalles del fallo y ubicaci\u00f3n en el script; las trazas Playwright se pueden consultar cuando est\u00e1n disponibles.\r\n- El Engine y el Worker pueden prepar"
   },
   "WebDecoy/node": {
     "license": "MIT",
-    "version": "v0.35.0",
-    "date": "2026-12-01T15:03:20Z",
-    "url": "https://github.com/WebDecoy/node/releases/tag/v0.35.0",
-    "changelog": "Bot registry regenerated: 440 agents, up from 403. New entries include Devin, Linkup-User, BLEXBot, SeekportBot, Marginalia, ZoominfoBot, CriteoBot, Taboolabot and the Algolia, Coveo and AddSearch site-search crawlers."
+    "version": "v0.38.0",
+    "date": "2026-12-07T02:04:50Z",
+    "url": "https://github.com/WebDecoy/node/releases/tag/v0.38.0",
+    "changelog": "\n### Added\n\n- Document the embedded CAPTCHA scoring-policy evidence boundary, explicit\n  compatibility pin, comparison-only rollout, token-decision caveat, and\n  rollback procedure. The default policy and all production decisions are\n  unchanged.\n- Add `hidden-page-input-v1`, a bounded observe-only browser and embedded\n  CAPTCHA observation for trusted input delivered while a page reports itself\n  hidden. It retains only counts and coarse action kinds, treats absence as\n  unknown, and cannot change scoring or recommendations.\n- Add bounded, observe-only pointer press provenance to the browser "
   },
   "whisper-web-online/whisper-web": {
     "license": "MIT"
@@ -921,40 +921,84 @@
     "license": "MIT"
   },
   "traccar/traccar": {
-    "license": "Apache-2.0"
+    "license": "Apache-2.0",
+    "version": "v6.18.1",
+    "date": "2026-12-03T13:47:26Z",
+    "url": "https://github.com/traccar/traccar/releases/tag/v6.18.1",
+    "changelog": ""
   },
   "teslamate-org/teslamate": {
-    "license": "AGPL-3.0-or-later"
+    "license": "AGPL-3.0-or-later",
+    "version": "v4.5.0",
+    "date": "2026-11-17T16:15:57Z",
+    "url": "https://github.com/teslamate-org/teslamate/releases/tag/v4.5.0",
+    "changelog": "TeslaMate now publishes the car's VIN over MQTT and shows it as the serial number in the Home Assistant device info, and we use the latest Grafana (13.3.1).\r\n\r\nGarbled data from Tesla's stream no longer makes MQTT and Home Assistant show wrong values, and TeslaMate then reconnects to the stream, so correct data arrives again sooner.\r\nEvery drive now gets its elevation, ascent and descent, also when the stream stopped sending positions.\r\nChanging the address language with many stored addresses no longer crashes the settings page, and Battery Health averages your last 10 charges instead of jumpi"
   },
   "grocy/grocy": {
-    "license": "MIT"
+    "license": "MIT",
+    "version": "v4.7.1",
+    "date": "2026-09-04T15:57:06Z",
+    "url": "https://github.com/grocy/grocy/releases/tag/v4.7.1",
+    "changelog": "### Stock\r\n\r\n- Fixed that certain fields were not copied when copying a product\r\n\r\n### Calendar\r\n\r\n- Fixed that the iCal export was broken (any shared `https://<Grocy>/api/calendar/ical?secret=xxx`-link always returned `401 Unauthorized`)\r\n\r\n### General\r\n\r\n- Optimized that table dropdown filters now search accent insensitive\r\n- Fixed that it wasn't possible to log in using passwords containing non-latin characters\r\n\r\n### API\r\n\r\n- New API endpoint `/stock/products/{productId}/copy` (to copy a product)\r\n- Fixed that API key authentication did not work when running Grocy in a subdirectory\r\n"
   },
   "node-red/node-red": {
-    "license": "Apache-2.0"
+    "license": "Apache-2.0",
+    "version": "5.0.10",
+    "date": "2026-11-17T10:58:39Z",
+    "url": "https://github.com/node-red/node-red/releases/tag/5.0.10",
+    "changelog": "## What's Changed\r\n* Fixed a bug where runtime-event banners could be garbled in some situations by @Autre31415 in https://github.com/node-red/node-red/pull/6034\r\n* Replace lodash.clonedeep with lodash by @knolleary in https://github.com/node-red/node-red/pull/6064\r\n* Validate lang parameter on locales requests by @knolleary in https://github.com/node-red/node-red/pull/6065\r\n* Validate comms packets are valid objects by @knolleary in https://github.com/node-red/node-red/pull/6066\r\n* Prevent prototype write access by @knolleary in https://github.com/node-red/node-red/pull/6067\r\n* Fix path valid"
   },
   "music-assistant/server": {
-    "license": "Apache-2.0"
+    "license": "Apache-2.0",
+    "version": "2.10.15",
+    "date": "2026-12-02T16:30:52Z",
+    "url": "https://github.com/music-assistant/server/releases/tag/2.10.15",
+    "changelog": "## \u26a0\ufe0f Important Notes\n\nThis is the last patch release of 2.10! Version 2.11 lands on December 16th, and we're throwing a release party at 21:00 CET. Keep an eye on the socials to join.\n\n---\n\n## \ud83d\udce6 Stable Release\n\n_Changes since [2.10.14](https://github.com/music-assistant/server/releases/tag/2.10.14)_\n\n### \ud83d\udc1b Bugfixes\n\n- Keep a WiiM seek from jumping ahead by the previous stream's position (by @GoatsAndMonkeys in #7271)\n- Give each self-titled album its own folder in Local files (by @OzGav in #8294)\n- Fix WebDAV setup failing for a share served at the server root (by @OzGav in #8295)\n- Turn Sm"
   },
   "blakeblackshear/frigate": {
-    "license": "MIT"
+    "license": "MIT",
+    "version": "v0.18.4",
+    "date": "2026-12-06T19:12:18Z",
+    "url": "https://github.com/blakeblackshear/frigate/releases/tag/v0.18.4",
+    "changelog": "## Security Fixes\r\n- Update nginx-vod-module to [v1.11.3](https://github.com/dio-az/nginx-vod-module/releases/tag/v1.11.3) by @hawkeye217 in https://github.com/blakeblackshear/frigate/pull/25182\r\n- [GHSA-mfpr-ww27-42p4](https://github.com/blakeblackshear/frigate/security/advisories/GHSA-mfpr-ww27-42p4): unauthenticated admin account creation possible when the API port is reachable (details delayed)\r\n\r\n## What's Changed\r\n* Add Frigate Decisions to third party extensions by @nat-e in https://github.com/blakeblackshear/frigate/pull/24888\r\n* Update link to go2rtc config site by @rlindner in https:"
   },
   "fr3ts0n/AndrOBD": {
-    "license": "GPL-3.0"
+    "license": "GPL-3.0",
+    "version": "V2.7.10",
+    "date": "2026-07-06T10:28:15Z",
+    "url": "https://github.com/fr3ts0n/AndrOBD/releases/tag/V2.7.10",
+    "changelog": "<!-- Release notes generated using configuration in .github/release.yml at V2.7.10 -->\r\n\r\n## What's Changed\r\n### \ud83c\udfd5 Features\r\n* chore: update deprecated CI actions and CI badge URL by @chrisdebian in https://github.com/fr3ts0n/AndrOBD/pull/321\r\n* fix: guard mBtWorkerThread null in BtCommService.write() by @chrisdebian in https://github.com/fr3ts0n/AndrOBD/pull/324\r\n* fix: remove static from WakeLock fields in ChartActivity and DashBoardActivity by @chrisdebian in https://github.com/fr3ts0n/AndrOBD/pull/325\r\n* fix: extend chart flat line for static sensor values by @chrisdebian in https://githu"
   },
   "rclone/rclone": {
-    "license": "MIT"
+    "license": "MIT",
+    "version": "v1.76.0",
+    "date": "2026-11-06T16:29:59Z",
+    "url": "https://github.com/rclone/rclone/releases/tag/v1.76.0",
+    "changelog": "This is the v1.76.0 release of rclone.\n\nFull details of the changes can be found in [the changelog](https://rclone.org/changelog/#v1-76-0-2026-11-06).\n"
   },
   "localsend/localsend": {
-    "license": "Apache-2.0"
+    "license": "Apache-2.0",
+    "version": "v1.19.0",
+    "date": "2026-11-24T15:18:46Z",
+    "url": "https://github.com/localsend/localsend/releases/tag/v1.19.0",
+    "changelog": "This release also added the rpm package for the first time (e.g. for Fedora users).\r\nPlease note a breaking change in the CLI when sending files.\r\n\r\n- feat: make sending checksums opt-in (@Tienisto)\r\n- feat: format timestamps using system date and time settings (@ShlomoCode)\r\n- feat: add keyboard shortcuts to accept or decline incoming transfers (@Tienisto)\r\n- feat: restore hashtag codes for connecting to devices (@Tienisto)\r\n- feat: show an HTTPS badge in the device list tile when encryption is enabled (@Tienisto)\r\n- feat: show inbound/outbound reachability per device to help diagnose firewal"
   },
   "magic-wormhole/magic-wormhole": {
     "license": "MIT"
   },
   "onionshare/onionshare": {
-    "license": "GPL-3.0"
+    "license": "GPL-3.0",
+    "version": "v2.7.3",
+    "date": "2026-11-23T00:41:27Z",
+    "url": "https://github.com/onionshare/onionshare/releases/tag/v2.7.3",
+    "changelog": "- Security (moderate): Reject file-based upload, when that mode is disabled, without needing to parse the entire body first. This only affected Receive Mode when it was in 'text only' upload mode, and the impact was capped at body sizes of 1GB. See [GHSA-c2xx-7wjr-f25x](https://github.com/onionshare/onionshare/security/advisories/GHSA-c2xx-7wjr-f25x)\r\n- Bug fix: Update Tails URL.\r\n- Bug fix: Transliterate non-ASCII filename characters in Receive mode so that they retain a proper file name.\r\n- Bug fix: Fix automatic Tor Controller port fallback loop.\r\n- i18n: Translation updates for Persian, Al"
   },
   "sigoden/dufs": {
-    "license": "MIT OR Apache-2.0"
+    "license": "MIT OR Apache-2.0",
+    "version": "v0.47.0",
+    "date": "2026-10-17T03:33:52Z",
+    "url": "https://github.com/sigoden/dufs/releases/tag/v0.47.0",
+    "changelog": "### Features\r\n\r\n- Conditionally include default IPv6 addr ([#721](https://github.com/sigoden/dufs/issues/721))\r\n- Webui better uploaders ([#749](https://github.com/sigoden/dufs/issues/749))\r\n- Support HEAD requests for embedded assets and health check ([#750](https://github.com/sigoden/dufs/issues/750))\r\n- Render placeholders in custom 404 page ([#752](https://github.com/sigoden/dufs/issues/752))\r\n- Preserve directory entries and metadata when zipping a directory ([#760](https://github.com/sigoden/dufs/issues/760))\r\n\r\n### Bug Fixes\r\n\r\n- Liblzma dynamic linking issues on MacOS ([#712](https://g"
   },
   "haiwen/seafile-server": {
     "license": "AGPL-3.0"
@@ -963,22 +1007,46 @@
     "license": "MIT"
   },
   "z99wE/soloknuckle": {
-    "license": "ISC"
+    "license": "ISC",
+    "version": "v1.3.6",
+    "date": "2026-12-02T15:51:17Z",
+    "url": "https://github.com/z99wE/soloknuckle/releases/tag/v1.3.6",
+    "changelog": "## Soloknuckle v1.3.6\r\n\r\nProduction hygiene CLI \u2014 pre-flight checks, secret scanning, agent firewall, MCP, and a rollback daemon.\r\n\r\nInstall:\r\n\\`curl -fsSL https://raw.githubusercontent.com/soch-ship-it/soloknuckle/main/install.sh | bash\\`\r\n\r\nOr via npm: \\`npm install -g soloknuckle\\`\r\n\r\nVerify the package on npm: https://www.npmjs.com/package/soloknuckle\r\n"
   },
   "Bulls1986/Inkiva": {
-    "license": "GPL-3.0"
+    "license": "GPL-3.0",
+    "version": "v0.8.0",
+    "date": "2026-12-07T05:54:51Z",
+    "url": "https://github.com/Bulls1986/Inkiva/releases/tag/v0.8.0",
+    "changelog": "## Highlights (v0.8.0)\n\nInkiva v0.8.0 delivers a major upgrade to writing, version recovery, PDF export, and desktop performance, backed by an Electron 45 runtime and full dependency security refresh.\n\n### What's new\n- **In-app update experience**: Non-blocking update card with download progress, one-click restart-to-install on Windows, macOS release guidance, and a compact status-bar update pill.\n- **Local History checkpoints & diff modal**: Document Info sidebar now pairs **Links** and **History** tabs with Named Checkpoints, version diff comparison, and explicitly confirmed one-click restor"
   },
   "aai-labs/agent-barn": {
-    "license": "Apache-2.0"
+    "license": "Apache-2.0",
+    "version": "v0.28.0",
+    "date": "2026-12-07T04:31:37Z",
+    "url": "https://github.com/aai-labs/agent-barn/releases/tag/v0.28.0",
+    "changelog": "## What's Changed\n* AF-498: link Slack users to Members per workspace by @ddlaurin in https://github.com/aai-labs/agent-barn/pull/433\n* AF-470: manage workflows through an Agent in Web Chat and Slack by @ddlaurin in https://github.com/aai-labs/agent-barn/pull/431\n* AF-487: send workflow approval requests to Slack by @ddlaurin in https://github.com/aai-labs/agent-barn/pull/432\n* feat(agents): let rebuild_running_agents take --agent-id by @kalibetre in https://github.com/aai-labs/agent-barn/pull/454\n* test(api): one Postgres and one Garage per test run, and no containers for unit-only runs by @k"
   },
   "coollabsio/coolify": {
-    "license": "Apache-2.0"
+    "license": "Apache-2.0",
+    "version": "v4.7.10",
+    "date": "2026-11-28T17:04:48Z",
+    "url": "https://github.com/coollabsio/coolify/releases/tag/v4.7.10",
+    "changelog": "## Security\r\n\r\n- Bound the DNS ports of the `Pi-hole` service template to `127.0.0.1` by default, so a new Pi-hole on a public server is not an open DNS resolver ([#12699](https://github.com/coollabsio/coolify/issues/12699))\r\n  - Set `PIHOLE_DNS_BIND_ADDRESS` to a LAN or VPN address to serve a network. The DHCP and NTP ports are not published by default\r\n- Limited the Git credentials of pull request preview deployments to the repository of the application\r\n- Updated the dependencies of the Coolify image\r\n  - `Laravel` from `12.72.0` to `12.74.0` ([GHSA-8h64-cpq2-9h2g](https://github.com/larave"
   },
   "n8n-io/nod": {
-    "license": "Apache-2.0"
+    "license": "Apache-2.0",
+    "version": "nod-v0.10.9",
+    "date": "2026-12-06T06:20:26Z",
+    "url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.10.9",
+    "changelog": "https://github.com/user-attachments/assets/208d0f39-36b8-4d7f-af4a-c5e6d8247a2b\n\n## \ud83d\uddc2\ufe0f Everything Nod makes, in one place\n\nThe new **Artifacts** screen keeps every page, document, slide deck, spreadsheet and image Nod shares with you. Search, sort and filter by type. When Nod shares an updated file, it saves a new version. Download pages as PDF and spreadsheets as CSV or Excel.\n\nNod also makes better-designed pages, such as specs, runbooks, weekly updates and meeting notes, with light and dark themes.\n\n## Also in this release\n\n- **Memory:** Nod remembers facts and preferences you mention with"
   },
   "nexu-io/open-design": {
-    "license": "Apache-2.0"
+    "license": "Apache-2.0",
+    "version": "open-design-v0.27.3",
+    "date": "2026-12-02T12:51:03Z",
+    "url": "https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.3",
+    "changelog": "### \ud83c\udf1f Codename: *More Cloud Models, Smoother Desktop*\n\nOpen Design 0.27.3 expands the Cloud image and video catalog, restores previews in the design library, and addresses desktop issues when signing in or quitting.\n\n## \ud83d\udd25 Highlights\n\n- **More Cloud image models in the picker.** The image picker shows all nine supported Cloud image models, including Seedream 5.5, Seedream 5.0 Flash, and GPT Image 2.6 Flare and Sunburst. The Agent also looks up the workspace's Cloud catalog when you request a model by name. [#9593](https://github.com/nexu-io/open-design/pull/9593) \u00b7 [#9645](https://github.com/"
   },
   "peteonrails/voxtype": {
     "version": "v1.3.2",

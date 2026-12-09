@@ -9,7 +9,7 @@ tags:
 - Local-first
 icon: theoremos.svg
 mark: TO
-repository: https://github.com/HuggingMath/theorem-os
+repository: https://github.com/HuggingMath/theorem-os-harness
 license: AGPL-3.0
 managedHosting: false
 screenshot:

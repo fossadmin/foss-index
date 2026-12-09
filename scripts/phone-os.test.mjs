@@ -21,10 +21,10 @@ test('flash/relock guidance stays project-specific and phone OS prompts stay pla
  const promptPath=new URL('../src/data/setup-prompts.json',import.meta.url);const prompt=fs.existsSync(promptPath)?JSON.parse(fs.readFileSync(promptPath,'utf8')):{};for(const id of ['grapheneos','calyxos','lineageos']){const rec=prompt['tools/'+id];assert.ok(rec,id+' has a prompt record');assert.equal(rec.cls,'phone-os',id+' class');assert.ok(!rec.flow,id+' embeds no recipe');assert.ok(rec.guide&&rec.guide.startsWith('https://'),id+' cites the official install guide');}
 });
 test('release scope is explicit and source checked, not a universal compatible phone build',()=>{
- assert.equal(releases['GrapheneOS/platform_manifest'].version,'2026110800');assert.match(releases['GrapheneOS/platform_manifest'].changelog,/Pixel 7/);
+ assert.equal(releases['GrapheneOS/platform_manifest'].version,'2026120601');assert.match(releases['GrapheneOS/platform_manifest'].changelog,/Pixel 7/);
  assert.equal(releases['gitlab.com/CalyxOS/platform_manifest'].version,'8.0.5.21');assert.match(releases['gitlab.com/CalyxOS/platform_manifest'].changelog,/device/);
  assert.equal(releases['LineageOS/android'].version,'24.0');assert.match(releases['LineageOS/android'].changelog,/project-generation snapshot/);
- for(const key of ['GrapheneOS/platform_manifest','LineageOS/android']){assert.equal(releases[key].manual,true);assert.equal(releases[key].checkedOn,'2026-11-12');assert.ok(releases[key].url.startsWith('https://'));}
+ for(const key of ['GrapheneOS/platform_manifest','LineageOS/android']){assert.equal(releases[key].manual,true);assert.ok(['2026-11-12','2026-12-07'].includes(releases[key].checkedOn));assert.ok(releases[key].url.startsWith('https://'));}
  assert.equal(releases['gitlab.com/CalyxOS/platform_manifest'].manual,true);assert.equal(releases['gitlab.com/CalyxOS/platform_manifest'].checkedOn,'2026-12-02');
 });
 test('asset notices preserve actual grants and old-image qualifications',()=>{

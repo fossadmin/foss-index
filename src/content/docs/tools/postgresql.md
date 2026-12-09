@@ -46,7 +46,9 @@ listing does not imply affiliation or endorsement.
 ## Quick start
 
 *Researched against upstream and official-image documentation on November 11,
-2026. We have not started a database or run these steps as part of this listing.*
+2026. The Docker and NixOS snippets were updated for PostgreSQL 19 on December 7,
+2026, against the official image's Dockerfile and nixpkgs. We have not started a
+database or run these steps as part of this listing.*
 
 ### Docker Compose
 
@@ -55,7 +57,7 @@ For a local learning database, create a folder with this `compose.yaml`:
 ```yaml
 services:
   postgres:
-    image: postgres:18
+    image: postgres:19
     environment:
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set a unique local database password}
       POSTGRES_DB: index_demo
@@ -77,9 +79,11 @@ docker compose exec postgres psql -U postgres -d index_demo
 ```
 
 At the `psql` prompt, try `SELECT current_database(), version();`, then `\q`
-to leave. Port 5432 is bound to loopback only. PostgreSQL 18's image stores data
-under `/var/lib/postgresql/18/docker`, so the volume above mounts its parent,
-`/var/lib/postgresql`. Older image examples use a different data path.
+to leave. Port 5432 is bound to loopback only. PostgreSQL 19's image stores data
+under `/var/lib/postgresql/19/docker`, so the volume above mounts its parent,
+`/var/lib/postgresql`. Older image examples use a different data path. A volume
+created by an older major version (for example 18) cannot be reused by the 19
+image as is; moving an existing database to 19 needs a planned upgrade.
 
 Changing `POSTGRES_PASSWORD` later does not reset the password in an initialized
 volume. Do not delete the volume to fix a login problem: that deletes your data.
@@ -108,7 +112,7 @@ For a new local test instance (not an existing database upgrade):
 ```nix
 services.postgresql = {
   enable = true;
-  package = pkgs.postgresql_18;
+  package = pkgs.postgresql_19;
   ensureDatabases = [ "index_demo" ];
 };
 ```
