@@ -767,3 +767,23 @@ The official writing-about page asks for advance contact for logos and other vis
 - Project: Dawarich (github.com/Freika/dawarich)
 - Source: public/icon-512.png in github.com/Freika/dawarich (AGPL-3.0); mark belongs to the project
 - Changes: none (PNG as shipped)
+
+## hex.png
+- Project: Hex (github.com/anomalyco/hex)
+- Source: .github/assets/hex-icon.png in github.com/anomalyco/hex (MIT); the mark belongs to the project, a code license does not grant rights in it
+- Changes: none (PNG as shipped)
+
+## tuxtalk.svg
+- Project: TuxTalk (github.com/ronb1964/TuxTalk)
+- Source: icons/OFFICIAL_ICON_DO_NOT_CHANGE.svg in the repository (MIT); the project marks it as its official icon
+- Changes: none (SVG as shipped)
+
+## myna.svg
+- Project: Myna (github.com/canonical/myna)
+- Source: client/data/icons/hicolor/scalable/apps/com.canonical.Myna.svg in the repository (AGPL-3.0-or-later); the name and mark belong to Canonical and the project, a code license does not grant rights in them
+- Changes: none (SVG as shipped)
+
+## vocalinux.svg
+- Project: Vocalinux (github.com/VocaHQ/vocalinux)
+- Source: resources/icons/scalable/vocalinux.svg in the repository (AGPL-3.0); the name and mark belong to the project
+- Changes: none (SVG as shipped)

@@ -989,5 +989,20 @@
   },
   "Freika/dawarich": {
     "license": "AGPL-3.0"
+  },
+  "anomalyco/hex": {
+    "license": "MIT"
+  },
+  "ronb1964/TuxTalk": {
+    "license": "MIT"
+  },
+  "canonical/myna": {
+    "license": "AGPL-3.0-or-later"
+  },
+  "VocaHQ/vocalinux": {
+    "license": "AGPL-3.0"
+  },
+  "wvhulle/bootvine": {
+    "license": "GPL-3.0-or-later"
   }
 }

@@ -1520,5 +1520,50 @@
         "stop": "Run docker compose down without -v in the folder with your compose file; the named volumes keep your data until you remove them"
       }
     }
+  },
+  "tools/hex": {
+    "purpose": "Local push-to-talk dictation that pastes transcribed speech at the cursor",
+    "checkedOn": "2026-12-09",
+    "methods": {
+      "Linux, macOS and Windows": {},
+      "NixOS": {}
+    },
+    "cls": "desktop"
+  },
+  "tools/tuxtalk": {
+    "purpose": "Offline push-to-talk dictation for Linux on Wayland and X11",
+    "checkedOn": "2026-12-09",
+    "methods": {
+      "Linux": {},
+      "NixOS": {}
+    },
+    "cls": "desktop"
+  },
+  "tools/myna": {
+    "purpose": "Offline speech-to-text for Ubuntu Desktop",
+    "checkedOn": "2026-12-09",
+    "methods": {
+      "Ubuntu": {},
+      "NixOS": {}
+    },
+    "cls": "desktop"
+  },
+  "tools/vocalinux": {
+    "purpose": "On-device voice dictation for Linux on X11 and Wayland",
+    "checkedOn": "2026-12-09",
+    "methods": {
+      "Linux": {},
+      "NixOS": {}
+    },
+    "cls": "desktop"
+  },
+  "tools/bootvine": {
+    "purpose": "Live tree of boot and shutdown jobs on the console for systemd and OpenRC",
+    "checkedOn": "2026-12-09",
+    "methods": {
+      "Linux": {},
+      "NixOS": {}
+    },
+    "cls": "desktop"
   }
 }
