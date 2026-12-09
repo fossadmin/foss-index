@@ -52,7 +52,7 @@ Save as `compose.yaml`:
 ```yaml
 services:
   trilium:
-    image: triliumnext/trilium:v0.107.0
+    image: triliumnext/trilium:v0.108.0
     ports:
       - "127.0.0.1:8080:8080"
     volumes:
@@ -73,7 +73,7 @@ an unwanted sync mismatch.
 ### Desktop app
 
 Download the appropriate app from the official [release
-page](https://github.com/TriliumNext/Trilium/releases/tag/v0.107.0).
+page](https://github.com/TriliumNext/Trilium/releases/tag/v0.108.0).
 You can use Trilium locally without deploying a server first. A server is
 useful when you want browser access or synchronization, not a prerequisite
 to trying the editor.

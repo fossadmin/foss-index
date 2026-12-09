@@ -29,7 +29,7 @@ test('security distros carry responsible-use and distro licenses are scoped',()=
  assert.match(read('src/content/docs/tools/qubes.md'),/built from many components/);
 });
 test('release records are site-scoped snapshots with the stated caveat',()=>{
- assert.equal(releases['AlmaLinux'].version,'10.2 / 9.8');
+ assert.equal(releases['AlmaLinux'].version,'10.3 / 9.9');
  assert.equal(releases['BlackArch/blackarch'].version,'2023.05.01');
  assert.equal(releases['BlackArch/blackarch'].manualOnly,true);
  assert.equal(releases['QubesOS'].version,'4.3.2');
@@ -38,7 +38,7 @@ test('release records are site-scoped snapshots with the stated caveat',()=>{
  assert.equal(releases['omacom/omarchy'].version,'v4.5.0');
  assert.match(releases['omacom/omarchy'].changelog,/GitHub release v4\.5\.0 matches the omarchy\.org ISO/);
  for(const key of ['AlmaLinux','BlackArch/blackarch','QubesOS','nest.parrot.sh','omacom/omarchy']){
-  assert.equal(releases[key].manual,true);assert.equal(releases[key].checkedOn,'2026-11-12');assert.ok(releases[key].url.startsWith('https://'));
+  assert.equal(releases[key].manual,true);assert.ok(['2026-11-12','2026-12-07'].includes(releases[key].checkedOn));assert.ok(releases[key].url.startsWith('https://'));
  }
  assert.equal(releases['gitlab.tails.boum.org/tails/tails'].manual,true);assert.equal(releases['gitlab.tails.boum.org/tails/tails'].checkedOn,'2026-12-02');
 });

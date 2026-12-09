@@ -74,4 +74,4 @@ is sensitive.
 - [Docker installation](https://www.traccar.org/docker/)
 - [Download](https://www.traccar.org/download/)
 - [Managed hosting versus self-hosting](https://www.traccar.org/managed-vs-self-hosted/)
-- [License](https://github.com/traccar/traccar/blob/master/LICENSE)
+- [License](https://github.com/traccar/traccar/blob/master/LICENSE.txt)

@@ -43,7 +43,7 @@ Install the GitHub CLI from [cli.github.com](https://cli.github.com/), then run 
 
 ### NixOS
 
-The GitHub CLI is packaged in nixpkgs (source: [pkgs/by-name/gh/github-cli/package.nix](https://github.com/NixOS/nixpkgs/blob/2786a2a72088ecf32aea5b3ec52099e6a7cff78f/pkgs/by-name/gh/github-cli/package.nix)):
+The GitHub CLI is packaged in nixpkgs (source: [pkgs/by-name/gh/gh/package.nix](https://github.com/NixOS/nixpkgs/blob/2786a2a72088ecf32aea5b3ec52099e6a7cff78f/pkgs/by-name/gh/gh/package.nix)):
 
 ```nix
 environment.systemPackages = [ pkgs.github-cli ];

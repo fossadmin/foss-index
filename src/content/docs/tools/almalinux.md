@@ -19,7 +19,7 @@ screenshot:
   sourceUrl: https://commons.wikimedia.org/wiki/File:AlmaLinux_9.3_GNOME_default_desktop_-_English.png
   license: "GPL"
   commons: true
-  captionNote: "AlmaLinux 9.3 default GNOME desktop from early 2024, not the current 10.2 or 9.8 releases or our install. Resized and recompressed to WebP."
+  captionNote: "AlmaLinux 9.3 default GNOME desktop from early 2024, not the current 10.3 or 9.9 releases or our install. Resized and recompressed to WebP."
 ---
 
 AlmaLinux OS is an open-source, community-owned enterprise Linux distribution
@@ -36,13 +36,13 @@ AlmaLinux resource or an endorsement.
 ## Quick start
 
 *Researched from AlmaLinux's download page and release notes on November 12,
-2026. We have not downloaded, booted or installed an operating system.*
+2026; release numbers updated December 7, 2026 from the 10.3 and 9.9 announcement. We have not downloaded, booted or installed an operating system.*
 
 ### Choose a release and image
 
 Use the [official download page](https://almalinux.org/get-almalinux/). Two
-branches are current: AlmaLinux OS 10 (10.2 at our check, active support to
-May 2030) and AlmaLinux OS 9 (9.8 at our check, security support to May
+branches are current: AlmaLinux OS 10 (10.3 as of December 7, 2026, active support to
+May 2030) and AlmaLinux OS 9 (9.9 as of December 7, 2026, security support to May
 2032). Each minor version reaches end of life when the next one ships, so
 plan updates within your branch. Images cover x86_64 (including x86_64_v2),
 aarch64, ppc64le and s390x, plus live media (GNOME, KDE, XFCE, MATE), cloud

@@ -37,7 +37,7 @@ installed extensions and scripts as code, not harmless formatting.
 
 ## Quick start
 
-*Checked against upstream docs on November 9, 2026.*
+*Checked against upstream docs on November 9, 2026. Updated December 7, 2026: SilverBullet 3.0 shipped on November 24 and the `latest` image tag now follows it. The compose file below matches the current Docker docs, which also still list a `:v2` tag for anyone who wants to stay on version 2.*
 
 Docker is an upstream-documented route. The NixOS module is maintained in
 nixpkgs and may package a different version.
@@ -87,7 +87,7 @@ alternative here when a rich hierarchical database is a better fit.
 
 ## Documentation
 
-- [Install](https://docs.silverbullet.md/Install)
-- [Current Docker instructions](https://github.com/silverbulletmd/silverbullet/blob/main/docs/Install/Docker.md)
+- [Install](https://docs.silverbullet.md/Administration/Install)
+- [Current Docker instructions](https://docs.silverbullet.md/Administration/Server/Docker)
 - [NixOS module source](https://github.com/NixOS/nixpkgs/blob/master/nixos/modules/services/web-apps/silverbullet.nix)
 - [Project source and documentation](https://github.com/silverbulletmd/silverbullet)
