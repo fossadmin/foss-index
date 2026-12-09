@@ -21,10 +21,10 @@
     "license": "MIT"
   },
   "grafana/grafana": {
-    "version": "v13.3.2",
-    "date": "2026-11-24T17:58:42Z",
-    "url": "https://github.com/grafana/grafana/releases/tag/v13.3.2",
-    "changelog": "[Download page](https://grafana.com/grafana/download/13.3.2)\n[What's new highlights](https://grafana.com/docs/grafana/latest/whatsnew/)\n\n### Security\n\n- Security: Fix CVE-2026-107561\n- Security: Fix CVE-2026-88960\n\n### Features and enhancements\n\n- **Provisioning:** Preserve existing folder identities when creating children [#137552](https://github.com/grafana/grafana/pull/137552), [@grafana-writer[bot]](https://github.com/grafana-writer[bot])",
+    "version": "v13.4.0",
+    "date": "2026-12-08T15:30:18Z",
+    "url": "https://github.com/grafana/grafana/releases/tag/v13.4.0",
+    "changelog": "[Download page](https://grafana.com/grafana/download/13.4.0)\n[What's new highlights](https://grafana.com/docs/grafana/latest/whatsnew/)\n\n### Security\n\n- Security: Fix CVE-2026-88965\n\n### Features and enhancements\n\n- **Alerting:** Ignore Threshold expression evaluators in rule fingerprint [#136385](https://github.com/grafana/grafana/pull/136385), [@yuri-tceretian](https://github.com/yuri-tceretian)\n- **AuthN:** Fetch tenant quota settings (Enterprise)\n- **BrowseDashboards:** Stop the request per selected search result [#139695](https://github.com/grafana/grafana/pull/139695), [@Clarity-89](http",
     "license": "AGPL-3.0"
   },
   "gethomepage/homepage": {
@@ -91,10 +91,10 @@
     "license": "GPL-3.0"
   },
   "syncthing/syncthing": {
-    "version": "v2.1.7",
-    "date": "2026-10-21T06:09:14Z",
-    "url": "https://github.com/syncthing/syncthing/releases/tag/v2.1.7",
-    "changelog": "## What's Changed\r\n\r\nBuilt with Go 1.27.3.\r\n\r\n### Fixes\r\n* fix: handle missing max-sequence file entries by @calmh in https://github.com/syncthing/syncthing/pull/10912\r\n* fix(sqlite): avoid early garbage collection of deleted recv-enc files by @calmh in https://github.com/syncthing/syncthing/pull/10916\r\n* fix(sqlite): do not generate unbounded prepared statements (ref #10913) by @calmh in https://github.com/syncthing/syncthing/pull/10915\r\n* fix(discover): skip unnecessary identical global announce updates; obey retry-after by @calmh in https://github.com/syncthing/syncthing/pull/10918\r\n* fix(p",
+    "version": "v2.2.0",
+    "date": "2026-12-08T10:17:33Z",
+    "url": "https://github.com/syncthing/syncthing/releases/tag/v2.2.0",
+    "changelog": "## Security\n\nv2.2.0 contains a fix for a security issue. In earlier versions of\nSyncthing a trusted peer device could craft requests to receive block data\nrecently sent to a different peer and folder, thereby bypassing folder\nseparation.\n\nThis release is also available as:\n\n* APT repository: https://apt.syncthing.net/\n\n* Docker image: `docker.io/syncthing/syncthing:2.2.0` or `ghcr.io/syncthing/syncthing:2.2.0`\n  (`{docker,ghcr}.io/syncthing/syncthing:2` to follow just the major version)\n\n## What's Changed\n### Fixes\n* fix: invalid files on remote devices are not \"available\" (fixes #10943) by @c",
     "license": "MPL-2.0"
   },
   "umami-software/umami": {
@@ -348,7 +348,7 @@
     "version": "26.11",
     "url": "https://nixos.org/download/",
     "manual": true,
-    "checkedOn": "2026-12-07",
+    "checkedOn": "2026-12-09",
     "license": "Per-package licenses"
   },
   "NikKurkov/sitewatcher": {
@@ -410,10 +410,10 @@
   },
   "Ultimaker/Cura": {
     "license": "LGPL-3.0",
-    "version": "5.14.0",
-    "date": "2026-11-05T13:48:23Z",
-    "url": "https://github.com/Ultimaker/Cura/releases/tag/5.14.0",
-    "changelog": "<H2>New features and improvements:</H2>\r\n\r\n**Paint-on-Support** You can now define custom support areas by manually by painting regions to enforce, avoid, or auto-generate supports using an interactive overhang angle slider. \r\n\r\n<img width=\"1280\" height=\"720\" alt=\"0\" src=\"https://github.com/user-attachments/assets/d6b78ce1-694d-429b-ac66-3377efbde150\" />\r\n\r\nYou can also **Paint Surface a surface** by selecting an entire contiguous faces or curved features in a single click to apply paint on support or **draw straight lines** for paint on support using Shift and Shift + Ctrl shortcuts.\r\n\r\n<img "
+    "version": "5.14.1",
+    "date": "2026-12-08T12:55:56Z",
+    "url": "https://github.com/Ultimaker/Cura/releases/tag/5.14.1",
+    "changelog": "<H2>Security Vulnerability</H2>\r\nThis release fixes a security vulnerability in how UltiMaker Cura opens project files (.3mf). Opening a specially crafted file from an untrusted source could cause code to run on your computer without your knowledge. This affects all Cura versions up to and including 5.14.0 so we strongly recommend all users update to 5.14.1.  We thank @erdemozyol for reporting this issue responsibly.\r\n\r\n<H2>New features and improvements:</H2>\r\n\r\n- Add a checkbox to easily disable the model checker, that currently checks if support needs to be enabled. \r\n\r\n<H2>Bug fixes:</H2>\r\n"
   },
   "prusa3d/PrusaSlicer": {
     "license": "AGPL-3.0",
@@ -445,10 +445,10 @@
   },
   "penpot/penpot": {
     "license": "MPL-2.0",
-    "version": "2.19.5",
-    "date": "2026-11-24T09:22:02Z",
-    "url": "https://github.com/penpot/penpot/releases/tag/2.19.5",
-    "changelog": "\n### :bug: Bugs fixed\n\n- Revert [#13165](https://github.com/penpot/penpot/issues/13165), because it causes more regression, the issue is already correctly fixed on the upcoming 2.20.0"
+    "version": "2.20.0",
+    "date": "2026-12-09T14:19:25Z",
+    "url": "https://github.com/penpot/penpot/releases/tag/2.20.0",
+    "changelog": "\n### :boom: Breaking changes & Deprecations\n\n#### Make the legacy-db file data backend read-only\n\nReading legacy file data keeps working; writing to the legacy-db location does not. `PENPOT_FILE_DATA_BACKEND=legacy-db` becomes read-only: `fdata/upsert!` rejects it with `:legacy-backend-read-only`, the legacy write paths into `file.data` and `file_change.data` are removed, and the default stays `db`.\n\nIf you upgrade with `PENPOT_FILE_DATA_BACKEND=legacy-db` still set nothing breaks: the backend reads `legacy-db` as `db` at startup and logs a warning, so saves keep working and file data lands in"
   },
   "hledgerorg/hledger": {
     "license": "GPL-3.0-or-later",
@@ -486,11 +486,11 @@
     "license": "Per-package licenses"
   },
   "projects.blender.org/blender/blender": {
-    "version": "5.3.0",
-    "date": "2026-11-09",
+    "version": "5.3.1",
+    "date": "2026-12-08",
     "url": "https://developer.blender.org/docs/release_notes/5.3/",
     "manual": true,
-    "checkedOn": "2026-11-10"
+    "checkedOn": "2026-12-09"
   },
   "codeberg.org/forgejo/forgejo": {
     "version": "v17.0.2",
@@ -524,12 +524,12 @@
     "checkedOn": "2026-11-10"
   },
   "hg.mozilla.org/comm-central/": {
-    "version": "161.0",
-    "url": "https://www.thunderbird.net/en-US/thunderbird/161.0/releasenotes/",
+    "version": "162.0",
+    "url": "https://www.thunderbird.net/en-US/thunderbird/162.0/releasenotes/",
     "license": "MPL-2.0",
     "manual": true,
-    "checkedOn": "2026-12-02",
-    "date": "2026-11-24"
+    "checkedOn": "2026-12-09",
+    "date": "2026-12-08"
   },
   "dbeaver/dbeaver": {
     "version": "26.3.0",
@@ -626,13 +626,13 @@
     "manualOnly": true
   },
   "gitlab.com/CalyxOS/platform_manifest": {
-    "version": "8.0.5.21",
-    "date": "2026-11-03",
+    "version": "8.0.5.50",
+    "date": "2026-11-27",
     "url": "https://calyxos.org/install/",
     "manual": true,
-    "checkedOn": "2026-12-02",
+    "checkedOn": "2026-12-09",
     "license": "Multiple (component-specific)",
-    "changelog": "The current official install matrix lists 8.0.5.20 dated November 3, 2026 on its displayed devices. Match the exact model/codename and current support tier before choosing an image; this is not support for every phone.",
+    "changelog": "The current official install matrix lists 8.0.5.50 dated November 27, 2026 on its displayed devices. Match the exact model/codename and current support tier before choosing an image; this is not support for every phone.",
     "manualOnly": true
   },
   "LineageOS/android": {
@@ -690,12 +690,13 @@
     "changelog": "Download page lists Parrot OS 7.4 (October 2026) for the Security/Home edition ISOs; per-release hash file and GPG-signed repository. Edition and VM images differ; this is the site-listed current release."
   },
   "omacom/omarchy": {
-    "version": "v4.5.0",
-    "url": "https://github.com/omacom/omarchy/releases/tag/v4.5.0",
+    "version": "v4.6.0",
+    "url": "https://github.com/omacom/omarchy/releases/tag/v4.6.0",
     "license": "MIT",
     "manual": true,
     "checkedOn": "2026-11-12",
-    "changelog": "GitHub release v4.5.0 matches the omarchy.org ISO download (x86 and ARM64, with SHA-256 checksums and signatures). The weekly checker can track this repository's GitHub releases normally."
+    "changelog": "Omarchy 4.6 brings open models home. Your coding agents can now run on a model that lives entirely on your own machine, or on another machine on your tailnet, set up right from the agents panel.\r\n\r\nFortnite is now compatible with Omarchy. A new bootloader makes Secure Boot possible. NVIDIA\u2019s RTX Spark laptops and the DGX Spark feel right at home. And there are new Omarchy apps for files, media, config, pictures, music, and games, all launched from a new dock on every workspace.\r\n\r\nThat\u2019s over 1,000 pull requests merged from more than 60 contributors, in just the four weeks since 4.5.0.\r\n\r\n[Rel",
+    "date": "2026-12-05T16:27:13Z"
   },
   "TechnitiumSoftware/DnsServer": {
     "version": "v15.6.2",
@@ -738,12 +739,12 @@
     "changelog": "<img src=\"https://github.com/9001/copyparty/raw/hovudstraum/docs/logo.svg\" width=\"250\" align=\"right\"/>\r\n\r\n* read-only demo server at https://a.ocv.me/pub/demo/\r\n* [docker image](https://github.com/9001/copyparty/tree/hovudstraum/scripts/docker) \u2571 [similar software](https://github.com/9001/copyparty/blob/hovudstraum/docs/versus.md) \u2571 [client testbed](https://cd.ocv.me/b/)\r\n\r\nthere is a [discord server](https://discord.gg/25J8CdTT6G) with an `@everyone` in case of future important updates, such as [vulnerabilities](https://github.com/9001/copyparty/security) (most recently 2026-11-24)\r\n\r\n## \ud83e\uddea n"
   },
   "warp-tech/warpgate": {
-    "version": "v0.31.1",
-    "date": "2026-12-01T17:13:34Z",
-    "url": "https://github.com/warp-tech/warpgate/releases/tag/v0.31.1",
+    "version": "v0.32.0",
+    "date": "2026-12-08T19:16:37Z",
+    "url": "https://github.com/warp-tech/warpgate/releases/tag/v0.32.0",
     "license": "Apache-2.0",
     "checkedOn": "2026-11-12",
-    "changelog": "> [!NOTE]\r\n> Would you kindly spend 5 minutes to [give your feedback on your deployment and what you'd like to see in Warpgate](https://forms.cloud.microsoft/e/h43dfPej5K)? \r\n>\r\n> The GitOps support was the most asked for feature in the survey proposed by users just like you.\r\n\r\n> Backwards-incompatible and behavioral changes are marked \u26a0\ufe0f\r\n\r\n\r\n# Security fixes\r\n\r\n## `Moderate` GHSA-44c9-68w4-qf5j - Kubernetes proxy forwards client-supplied `X-Remote-*` request-header identities\r\n\r\n*Suggested action: upgrade if using Kubernetes targets with certificate authentication*\r\n\r\n*Requires: a Kubernete"
+    "changelog": "> Backwards-incompatible and behavioral changes are marked \u26a0\ufe0f\r\n\r\n# Major new features\r\n\r\n## Post-quantum cryptography\r\n\r\nThis release adds per-target and global post-quantum crypto policies that let you gradually adopt and enforce PQ key exchange algorithms per protocol and direction.\r\n\r\n<img width=\"600\" height=\"602\" alt=\"Screenshot 2026-12-08 at 17 12 55\" src=\"https://github.com/user-attachments/assets/366d5a0a-4fa6-46ed-9322-75542d748438\" />\r\n\r\nIt's located under `Config` > `Cryptography` > `Post-quantum only` and individual toggles let you enforce PQ crypto in each protocol/direction combin"
   },
   "mealie-recipes/mealie": {
     "version": "v3.32.0",
@@ -768,17 +769,17 @@
     "license": "GPL-3.0"
   },
   "frappe/erpnext": {
-    "version": "v16.62.0",
-    "date": "2026-12-02T14:26:27Z",
-    "url": "https://github.com/frappe/erpnext/releases/tag/v16.62.0",
-    "changelog": "## General\n\n<details>\n<summary>Bug Fixes (25)</summary>\n\n* Calculates amounts for zero-quantity return and debit note rows in the form using the same quantity rules as the server. (https://github.com/frappe/erpnext/pull/69381)\n* Uses the selected _Customer Address_ when matching tax rules on **Quotation**, so the tax template reflects the chosen billing address rather than the customer's default address. (https://github.com/frappe/erpnext/pull/69430)\n* Changing an item's _UOM_ in a transaction now removes discounts from pricing rules that do not apply to the selected unit. (https://github.com/",
+    "version": "v16.63.0",
+    "date": "2026-12-09T13:11:24Z",
+    "url": "https://github.com/frappe/erpnext/releases/tag/v16.63.0",
+    "changelog": "## Breaking Changes\n* Custom API rows in **Financial Report Template** now run only methods registered by an installed app; the report stops and identifies the row if its method isn\u2019t registered. (https://github.com/frappe/erpnext/pull/70229)\n\n## General\n\n<details>\n<summary>Features (1)</summary>\n\n* Adds a _Complete Work Order Based On_ setting in **Manufacturing Settings** to choose whether process loss counts toward completing a **Work Order**. When set to Manufactured Qty, the lost quantity can be made again in the same **Work Order** before it is marked complete. (https://github.com/frappe",
     "license": "GPL-3.0"
   },
   "frappe/frappe-books": {
-    "version": "v16.2.4",
-    "date": "2026-12-07T17:56:24Z",
-    "url": "https://github.com/frappe/frappe-books/releases/tag/v16.2.4",
-    "changelog": "Bug fix release for Frappe Books on Frappe Framework version 16.\n\n- Setup: Angola now has its chart of accounts, the Plano Geral de Contabilidade (#25).\n- Setup: the company currency must be a three-letter ISO 4217 code. Before, Frappe version 16 gave Angola the currency `KZ`, and Books could not show amounts in it (#24). The setup wizard no longer suggests `KZ`.\n\nOn a site already set up with `KZ`, rename the Currency `KZ` to `AOA` in Frappe's desk (Currency list \u2192 KZ \u2192 Rename).\n\nUpdate:\n\n```\nbench update --apps frappe_books\n```\n",
+    "version": "v16.2.5",
+    "date": "2026-12-08T17:37:49Z",
+    "url": "https://github.com/frappe/frappe-books/releases/tag/v16.2.5",
+    "changelog": "Bug fix release for Frappe Books on Frappe Framework version 16.\n\n### Printing\n- Purchase receipts, stock movements and journal entries now have print formats, so they can be printed and saved as PDF. A patch sets them as the default formats on existing sites.\n- A payment receipt that settles several invoices prints the tax of each invoice. Before, if the payment realised tax for one invoice, the receipt left out the tax of the other invoices on the same tax account.\n\n### Stock\n- A POS sale checks its stock as the system. Before, a cashier whose user permissions left out the POS location could",
     "license": "AGPL-3.0"
   },
   "firefly-iii/firefly-iii": {
@@ -789,10 +790,10 @@
     "license": "AGPL-3.0-or-later"
   },
   "mautic/mautic": {
-    "version": "7.2.3",
-    "date": "2026-11-25T17:03:45Z",
-    "url": "https://github.com/mautic/mautic/releases/tag/7.2.3",
-    "changelog": "<!-- Release notes generated using configuration in .github/release.yml at 7.2.3 -->\r\n# Announcing Mautic 7.2.3 Gloas Edition\r\n## What's Changed\r\n### \ud83d\udc1b Bugs\r\n#### :computer: API\r\n* Public pages whose URL only starts with \"/api\", such as /api-keys, no longer return a 401 error by @adiux in https://github.com/mautic/mautic/pull/18058\r\n* Deleting API credentials no longer triggers a PHP deprecation warning by @matbcvo in https://github.com/mautic/mautic/pull/18085\r\n* Custom form fields added by plugins can now be saved through the API by @adiux in https://github.com/mautic/mautic/pull/18163\r\n###",
+    "version": "7.2.4",
+    "date": "2026-12-09T15:50:44Z",
+    "url": "https://github.com/mautic/mautic/releases/tag/7.2.4",
+    "changelog": "# Announcing Mautic 7.2.4\r\n## What's Changed\r\n### \ud83d\udc1b Bugs\r\n* Fix explicit path roots when local_root is configured by @adiux in https://github.com/mautic/mautic/pull/17954\r\n* Fix duplicated Point Groups toolbar on list refresh by @adiux in https://github.com/mautic/mautic/pull/18461\r\n\r\n### \ud83d\udce6 Dependencies\r\n* Update Symfony 7.4 components to 7.4.24 and Twig to 3.31.1, which resolves the Symfony and Twig advisories reported by `composer audit`, by @patrykgruszka in https://github.com/mautic/mautic/pull/18394\r\n\r\n\r\n**Full Changelog**: https://github.com/mautic/mautic/compare/7.2.3...7.2.4\r\n\r\nSHA1(",
     "license": "GPL-3.0-or-later"
   },
   "NatronGitHub/Natron": {
@@ -909,10 +910,10 @@
   },
   "WebDecoy/node": {
     "license": "MIT",
-    "version": "v0.38.0",
-    "date": "2026-12-07T02:04:50Z",
-    "url": "https://github.com/WebDecoy/node/releases/tag/v0.38.0",
-    "changelog": "\n### Added\n\n- Document the embedded CAPTCHA scoring-policy evidence boundary, explicit\n  compatibility pin, comparison-only rollout, token-decision caveat, and\n  rollback procedure. The default policy and all production decisions are\n  unchanged.\n- Add `hidden-page-input-v1`, a bounded observe-only browser and embedded\n  CAPTCHA observation for trusted input delivered while a page reports itself\n  hidden. It retains only counts and coarse action kinds, treats absence as\n  unknown, and cannot change scoring or recommendations.\n- Add bounded, observe-only pointer press provenance to the browser "
+    "version": "v0.39.0",
+    "date": "2026-12-08T23:09:12Z",
+    "url": "https://github.com/WebDecoy/node/releases/tag/v0.39.0",
+    "changelog": "\n### Added\n\n- `detectBot()` and the `webBotAuth()` rule verify Personal Agent Protocol\n  (Poppy) sessions alongside Web Bot Auth. A verified session reports\n  `protocol: 'poppy'` (or `'both'`) and `delegated: true`; a forged session from\n  a trusted agent is `impersonation`. Trusted agents come from the new\n  `poppyAgents` option, defaulting to `DEFAULT_POPPY_AGENTS` (Meta's Muse).\n- The Vercel clearance gate honours verified Poppy agents.\n\n### Changed\n\n- `DEFAULT_SIGNED_AGENT_DIRECTORIES` now lists the same 12 signers WebDecoy's\n  edge validators trust (adds Meta Muse, Meta WebIndexer, ExaSea"
   },
   "whisper-web-online/whisper-web": {
     "license": "MIT"
@@ -1022,10 +1023,10 @@
   },
   "aai-labs/agent-barn": {
     "license": "Apache-2.0",
-    "version": "v0.28.0",
-    "date": "2026-12-07T04:31:37Z",
-    "url": "https://github.com/aai-labs/agent-barn/releases/tag/v0.28.0",
-    "changelog": "## What's Changed\n* AF-498: link Slack users to Members per workspace by @ddlaurin in https://github.com/aai-labs/agent-barn/pull/433\n* AF-470: manage workflows through an Agent in Web Chat and Slack by @ddlaurin in https://github.com/aai-labs/agent-barn/pull/431\n* AF-487: send workflow approval requests to Slack by @ddlaurin in https://github.com/aai-labs/agent-barn/pull/432\n* feat(agents): let rebuild_running_agents take --agent-id by @kalibetre in https://github.com/aai-labs/agent-barn/pull/454\n* test(api): one Postgres and one Garage per test run, and no containers for unit-only runs by @k"
+    "version": "v0.29.0",
+    "date": "2026-12-09T16:32:46Z",
+    "url": "https://github.com/aai-labs/agent-barn/releases/tag/v0.29.0",
+    "changelog": "## What's Changed\n* Offer only models for playbooks that can answer in JSON by @dominykas-aai-labs in https://github.com/aai-labs/agent-barn/pull/461\n* fix(resource-usage): make opened usage panels follow the page's time filter by @kalibetre in https://github.com/aai-labs/agent-barn/pull/462\n* fix(resource-usage): keep opened Usage rows open when the period changes by @kalibetre in https://github.com/aai-labs/agent-barn/pull/463\n* AF-493: raise OpenClaw's bootstrap file limits and warn when AGENTS.md is cut by @ddlaurin in https://github.com/aai-labs/agent-barn/pull/426\n* fix(resource-usage): "
   },
   "coollabsio/coolify": {
     "license": "Apache-2.0",
@@ -1036,17 +1037,17 @@
   },
   "n8n-io/nod": {
     "license": "Apache-2.0",
-    "version": "nod-v0.10.9",
-    "date": "2026-12-06T06:20:26Z",
-    "url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.10.9",
-    "changelog": "https://github.com/user-attachments/assets/208d0f39-36b8-4d7f-af4a-c5e6d8247a2b\n\n## \ud83d\uddc2\ufe0f Everything Nod makes, in one place\n\nThe new **Artifacts** screen keeps every page, document, slide deck, spreadsheet and image Nod shares with you. Search, sort and filter by type. When Nod shares an updated file, it saves a new version. Download pages as PDF and spreadsheets as CSV or Excel.\n\nNod also makes better-designed pages, such as specs, runbooks, weekly updates and meeting notes, with light and dark themes.\n\n## Also in this release\n\n- **Memory:** Nod remembers facts and preferences you mention with"
+    "version": "nod-v0.10.11",
+    "date": "2026-12-09T14:25:45Z",
+    "url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.10.11",
+    "changelog": "https://github.com/user-attachments/assets/094c8404-ab60-4293-a420-9811178bdc70\n\n## \ud83d\udcc5 Clearer schedule approvals and run costs\n\nWhen Nod suggests a schedule, the approval now reads in plain language instead of raw settings. Approving saves the schedule for reading and drafting. Actions like sending or booking still need your own instruction or standing rule.\n\nSchedule confirmations now appear as a short message instead of a card. Recurring schedules also show the expected cost of one run beside the monthly estimate.\n\n## \ud83d\udee0\ufe0f Clearer error notices in chat\n\nWhen a schedule misses a run or a mode"
   },
   "nexu-io/open-design": {
     "license": "Apache-2.0",
-    "version": "open-design-v0.27.3",
-    "date": "2026-12-02T12:51:03Z",
-    "url": "https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.3",
-    "changelog": "### \ud83c\udf1f Codename: *More Cloud Models, Smoother Desktop*\n\nOpen Design 0.27.3 expands the Cloud image and video catalog, restores previews in the design library, and addresses desktop issues when signing in or quitting.\n\n## \ud83d\udd25 Highlights\n\n- **More Cloud image models in the picker.** The image picker shows all nine supported Cloud image models, including Seedream 5.5, Seedream 5.0 Flash, and GPT Image 2.6 Flare and Sunburst. The Agent also looks up the workspace's Cloud catalog when you request a model by name. [#9593](https://github.com/nexu-io/open-design/pull/9593) \u00b7 [#9645](https://github.com/"
+    "version": "open-design-v0.27.4",
+    "date": "2026-12-09T12:30:01Z",
+    "url": "https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.4",
+    "changelog": "## Summary\n- channel: stable\n- version: 0.27.4\n- R2 metadata: https://releases.open-design.ai/stable/latest/metadata.json\n- E2E report: https://releases.open-design.ai/stable/versions/0.27.4/report.zip\n- mac signed/notarized: true\n- mac x64 signed/notarized: true\n- windows signed: false\n- branch: release/v0.27.4\n- commit: ed27ee546ea8a3a99e8842dbf118c4ecce8073e1\n\nSee [CHANGELOG.md](https://github.com/nexu-io/open-design/blob/open-design-v0.27.4/CHANGELOG.md) for the full release notes.\n\nThis stable release ships mac arm64/x64 DMG and ZIP assets, Windows x64 NSIS installer assets, checksums, up"
   },
   "peteonrails/voxtype": {
     "version": "v1.3.2",
@@ -1056,7 +1057,11 @@
     "license": "MIT"
   },
   "Freika/dawarich": {
-    "license": "AGPL-3.0"
+    "license": "AGPL-3.0",
+    "version": "1.24.0",
+    "date": "2026-11-28T14:43:07Z",
+    "url": "https://github.com/Freika/dawarich/releases/tag/1.24.0",
+    "changelog": "### \u26a0\ufe0f Upgrade notes\r\n\r\n- Self-hosted: a background job re-checks imports without speed data, so countries you only flew over drop out of stats, trips and digests. It doesn't start with `SKIP_POINT_DIMENSION_BACKFILL=1` or if the upgrade log shows \"Could not enqueue BackfillMissingVelocitiesJob\"; start it later with `DataMigrations::BackfillMissingVelocitiesJob.perform_later`.\r\n- Self-hosted: a second job links points stored under a country name in another language, such as \"Deutschland\", to their country. It reads the points table twice, so it is slow on a large history. `SKIP_POINT_DIMENSION"
   },
   "anomalyco/hex": {
     "license": "MIT"

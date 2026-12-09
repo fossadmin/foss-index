@@ -52,8 +52,8 @@ test('release records are present with the stated check date',()=>{
  assert.equal(releases['cryptpad/cryptpad'].version,'2026.10.2');
  assert.equal(releases['ollama/ollama'].version,'v0.40.21');
  assert.equal(releases['9001/copyparty'].version,'v1.20.29');
- assert.equal(releases['warp-tech/warpgate'].version,'v0.31.1');
- assert.match(releases['warp-tech/warpgate'].changelog,/GitOps/);
+ assert.equal(releases['warp-tech/warpgate'].version,'v0.32.0');
+ assert.match(releases['warp-tech/warpgate'].changelog,/Post-quantum/);
  for(const key of ['TechnitiumSoftware/DnsServer','AnalogJ/scrutiny','cryptpad/cryptpad','ollama/ollama','9001/copyparty','warp-tech/warpgate']){
   assert.equal(releases[key].checkedOn,'2026-11-12');assert.ok(releases[key].url.startsWith('https://'));
  }
