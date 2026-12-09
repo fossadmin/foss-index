@@ -1,6 +1,6 @@
 ---
 title: Warpgate
-description: Self-hosted smart bastion for SSH, HTTPS, MySQL and PostgreSQL - record sessions and stop handing out target credentials.
+description: Self-hosted smart bastion for SSH, HTTPS, MySQL and PostgreSQL that records sessions and stops handing out target credentials.
 added: 2026-11-12
 category: Security
 tags:

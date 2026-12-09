@@ -22,10 +22,10 @@ test('flash/relock guidance stays project-specific and phone OS prompts stay pla
 });
 test('release scope is explicit and source checked, not a universal compatible phone build',()=>{
  assert.equal(releases['GrapheneOS/platform_manifest'].version,'2026120601');assert.match(releases['GrapheneOS/platform_manifest'].changelog,/Pixel 7/);
- assert.equal(releases['gitlab.com/CalyxOS/platform_manifest'].version,'8.0.5.21');assert.match(releases['gitlab.com/CalyxOS/platform_manifest'].changelog,/device/);
+ assert.equal(releases['gitlab.com/CalyxOS/platform_manifest'].version,'8.0.5.50');assert.match(releases['gitlab.com/CalyxOS/platform_manifest'].changelog,/device/);
  assert.equal(releases['LineageOS/android'].version,'24.0');assert.match(releases['LineageOS/android'].changelog,/project-generation snapshot/);
  for(const key of ['GrapheneOS/platform_manifest','LineageOS/android']){assert.equal(releases[key].manual,true);assert.ok(['2026-11-12','2026-12-07'].includes(releases[key].checkedOn));assert.ok(releases[key].url.startsWith('https://'));}
- assert.equal(releases['gitlab.com/CalyxOS/platform_manifest'].manual,true);assert.equal(releases['gitlab.com/CalyxOS/platform_manifest'].checkedOn,'2026-12-02');
+ assert.equal(releases['gitlab.com/CalyxOS/platform_manifest'].manual,true);assert.equal(releases['gitlab.com/CalyxOS/platform_manifest'].checkedOn,'2026-12-09');
 });
 test('asset notices preserve actual grants and old-image qualifications',()=>{
  const n=read('public/screenshots/NOTICE.md');

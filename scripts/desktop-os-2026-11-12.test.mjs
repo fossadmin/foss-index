@@ -35,8 +35,8 @@ test('release records are site-scoped snapshots with the stated caveat',()=>{
  assert.equal(releases['QubesOS'].version,'4.3.2');
  assert.equal(releases['gitlab.tails.boum.org/tails/tails'].version,'7.18');
  assert.equal(releases['nest.parrot.sh'].version,'7.4');
- assert.equal(releases['omacom/omarchy'].version,'v4.5.0');
- assert.match(releases['omacom/omarchy'].changelog,/GitHub release v4\.5\.0 matches the omarchy\.org ISO/);
+ assert.equal(releases['omacom/omarchy'].version,'v4.6.0');
+ assert.match(releases['omacom/omarchy'].changelog,/Omarchy 4\.6/);
  for(const key of ['AlmaLinux','BlackArch/blackarch','QubesOS','nest.parrot.sh','omacom/omarchy']){
   assert.equal(releases[key].manual,true);assert.ok(['2026-11-12','2026-12-07'].includes(releases[key].checkedOn));assert.ok(releases[key].url.startsWith('https://'));
  }
