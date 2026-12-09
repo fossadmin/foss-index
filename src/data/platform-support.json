@@ -3191,5 +3191,70 @@
       }
     ],
     "note": "These are ways to use a Dawarich server. The server runs in Docker (the docs also cover Synology and UGREEN NAS). We did not check the phone apps in their stores or what they cost."
+  },
+  "tools/hex": {
+    "checkedOn": "2026-12-09",
+    "platforms": [
+      {
+        "name": "Linux",
+        "kind": "Desktop app and CLI, x86_64 and ARM64 (X11 and wlroots Wayland; portals on GNOME and KDE)",
+        "url": "https://github.com/anomalyco/hex/blob/dev/docs/linux.md"
+      },
+      {
+        "name": "macOS",
+        "kind": "Apple silicon DMG or Homebrew cask",
+        "url": "https://github.com/anomalyco/hex#downloads"
+      },
+      {
+        "name": "Windows",
+        "kind": "x64 and ARM64 installers",
+        "url": "https://github.com/anomalyco/hex#downloads"
+      }
+    ],
+    "note": "Per the README downloads table and the Linux and Nix guides. The repository also contains iOS and Android keyboard apps; we did not check how they are distributed or whether they are supported. The Nix flake is Linux only."
+  },
+  "tools/tuxtalk": {
+    "checkedOn": "2026-12-09",
+    "platforms": [
+      {
+        "name": "Linux",
+        "kind": "Desktop app (Wayland and X11), x86_64 packages",
+        "url": "https://github.com/ronb1964/TuxTalk#installation"
+      }
+    ],
+    "note": "Linux only per the README. Packages: AUR, .deb, .rpm and an AppImage. The Flatpak is not published. We found no NixOS package. Runs offline; the optional corrections model is a large separate download. The code is written by an AI per the README."
+  },
+  "tools/myna": {
+    "checkedOn": "2026-12-09",
+    "platforms": [
+      {
+        "name": "Linux",
+        "kind": "Ubuntu desktop app from a PPA (GNOME on Wayland 24.04+, Xubuntu 24.04, Kubuntu 26.04+)",
+        "url": "https://github.com/canonical/myna#desktops"
+      }
+    ],
+    "note": "Ubuntu only per the README desktop table. Technology preview with breaking changes expected. Offline; models run in confined snaps. Types through IBus only. No NixOS route."
+  },
+  "tools/vocalinux": {
+    "checkedOn": "2026-12-09",
+    "platforms": [
+      {
+        "name": "Linux",
+        "kind": "Desktop app (X11 and Wayland); Ubuntu 24.04+, Debian 12+, Fedora 42+, Arch, openSUSE Tumbleweed",
+        "url": "https://github.com/VocaHQ/vocalinux#install"
+      }
+    ],
+    "note": "Linux only per the README. Routes: installer script, AUR, AppImage, .deb, .rpm, Flatpak (project remote, not Flathub), Snap (edge), PyPI and a Nix flake with a NixOS module. Optional remote engines are not on-device and are off by default."
+  },
+  "tools/bootvine": {
+    "checkedOn": "2026-12-09",
+    "platforms": [
+      {
+        "name": "Linux",
+        "kind": "systemd (246+, with a systemd initrd) or OpenRC; console tool",
+        "url": "https://codeberg.org/wvhulle/bootvine"
+      }
+    ],
+    "note": "Linux only. Arch package, from-source build, and a flake with a NixOS module. nixpkgs has a package and module on nixos-unstable; we did not find the module in release-25.11. Runs in the boot sequence, so keep an older boot entry."
   }
 }

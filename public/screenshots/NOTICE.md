@@ -813,3 +813,32 @@ Pi-hole's screenshot still needs a supported replacement or permission. The Comm
 - Source: https://github.com/Freika/dawarich/blob/master/screenshots/map.png
 - Repository license: AGPL-3.0. The project's own screenshot from its repository. It shows an older version of the interface (1.8.0 in the corner); the current release is 1.24.0. Not our install.
 - Changes: resized to at most 1280 px wide where larger, recompressed to WebP only, no cropping or compositing.
+
+## hex.webp
+- Project: Hex
+- Source: https://github.com/anomalyco/hex/blob/dev/docs/images/output.png
+- Repository license: MIT. The project's own screenshot of its Output settings, from the README. It shows the project's development build ("Version 0.0.0" in the corner), not an install of ours.
+- Changes: resized to 1280 px wide, recompressed to WebP only, no cropping or compositing.
+
+## tuxtalk.webp
+- Project: TuxTalk
+- Source: https://github.com/ronb1964/TuxTalk/blob/main/screenshots/dictating.png
+- Repository license: MIT. The project's own screenshot from its README.
+- Changes: recompressed to WebP only (and resized if over 1280 px wide), no cropping or compositing.
+
+## myna.webp
+- Project: Myna
+- Source: our own capture of https://github.com/canonical/myna on December 9, 2026
+- Why: the project publishes no screenshot we could use. The captures of its snap and Ubuntu blog pages carried cookie banners.
+- Changes: none beyond WebP conversion.
+
+## vocalinux.webp
+- Project: Vocalinux
+- Source: our own capture of https://vocalinux.com on December 9, 2026
+- Changes: none beyond WebP conversion.
+
+## bootvine.webp
+- Project: bootvine
+- Source: frame 200 of the project's own boot.gif demo recording (recordings branch of https://codeberg.org/wvhulle/bootvine)
+- Repository license: GPL-3.0-or-later. A replay of the project's scripted demo, not our boot.
+- Changes: one frame extracted and converted to WebP.

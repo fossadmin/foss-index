@@ -1941,5 +1941,80 @@
     "note": "how to contribute to Dawarich."
    }
   ]
+ },
+ "tools/hex": {
+  "checkedOn": "December 9, 2026",
+  "routes": [
+   {
+    "label": "Open an issue",
+    "href": "https://github.com/anomalyco/hex/issues/new/choose",
+    "note": "The README says Hex takes no pull requests and asks for issues with diagnoses, logs or diff snippets instead."
+   },
+   {
+    "label": "Documentation",
+    "href": "https://github.com/anomalyco/hex/blob/dev/docs/README.md",
+    "note": "The project's guides and engineering references."
+   }
+  ]
+ },
+ "tools/tuxtalk": {
+  "checkedOn": "December 9, 2026",
+  "routes": [
+   {
+    "label": "Open or follow an issue",
+    "href": "https://github.com/ronb1964/TuxTalk/issues",
+    "note": "The project's issue tracker."
+   },
+   {
+    "label": "Development setup",
+    "href": "https://github.com/ronb1964/TuxTalk/blob/main/DEV_SETUP.md",
+    "note": "How to work on TuxTalk instead of just using it."
+   }
+  ]
+ },
+ "tools/myna": {
+  "checkedOn": "December 9, 2026",
+  "routes": [
+   {
+    "label": "Open or follow an issue",
+    "href": "https://github.com/canonical/myna/issues",
+    "note": "The project's issue tracker."
+   },
+   {
+    "label": "Read the repository's Develop section",
+    "href": "https://github.com/canonical/myna#develop",
+    "note": "How the code is laid out and how to run the development loop."
+   }
+  ]
+ },
+ "tools/vocalinux": {
+  "checkedOn": "December 9, 2026",
+  "routes": [
+   {
+    "label": "Open or follow an issue",
+    "href": "https://github.com/VocaHQ/vocalinux/issues",
+    "note": "The project's issue tracker."
+   },
+   {
+    "label": "Contributing guide",
+    "href": "https://github.com/VocaHQ/vocalinux/blob/main/CONTRIBUTING.md",
+    "note": "How the project takes code and documentation changes."
+   }
+  ]
+ },
+ "tools/bootvine": {
+  "checkedOn": "December 9, 2026",
+  "routes": [
+   {
+    "label": "Open or follow an issue",
+    "href": "https://codeberg.org/wvhulle/bootvine/issues",
+    "note": "The project's issue tracker on Codeberg."
+   },
+   {
+    "label": "Development guide",
+    "href": "https://codeberg.org/wvhulle/bootvine/src/branch/main/docs/development.md",
+    "note": "How to build and work on bootvine."
+   }
+  ]
  }
 }

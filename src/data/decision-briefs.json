@@ -3618,5 +3618,100 @@
   ],
   "checkedOn": "December 7, 2026",
   "installSource": "https://dawarich.app/docs/intro"
+ },
+ "tools/hex": {
+  "heading": "Hold a key, speak, and the text is pasted where you are typing.",
+  "qas": [
+   {
+    "q": "Which package?",
+    "a": "macOS: the DMG or brew install --cask anomalyco/tap/hex. Windows: the x64 or ARM64 installer. Linux: .deb, .rpm, AUR (hex-bin), an executable or the install script. NixOS: the project's flake (github:anomalyco/hex)."
+   },
+   {
+    "q": "Where does my work live?",
+    "a": "The README says the speech model runs on your device and nothing leaves your machine after the first model download. History keeps dictations on the device for 7 days by default. An optional rewrite step uses OpenCode if you set it up."
+   },
+   {
+    "q": "Will it run on my machine?",
+    "a": "macOS on Apple silicon, Windows x64 or ARM64, Linux x86_64 or ARM64. The x86_64 Linux build needs AVX2, and the window needs a Vulkan driver. The repository is new (July 2026) and updates daily."
+   }
+  ],
+  "checkedOn": "December 9, 2026",
+  "installSource": "https://github.com/anomalyco/hex#downloads"
+ },
+ "tools/tuxtalk": {
+  "heading": "Hold a key, talk, and the words appear where your cursor is.",
+  "qas": [
+   {
+    "q": "Which package?",
+    "a": "Arch: yay -S tuxtalk-appimage. Debian, Ubuntu and Mint: the .deb from releases. Fedora and openSUSE: the .rpm. Any distribution: the AppImage. No Flatpak and no NixOS package that we found."
+   },
+   {
+    "q": "Where does my work live?",
+    "a": "The README says it runs offline and nothing you say leaves the computer. First run asks for your admin password once to set up a hotkey helper service. The optional corrections model is about 2.7 GB."
+   },
+   {
+    "q": "Will it run on my machine?",
+    "a": "Linux on Wayland or X11 with a working microphone. The README lists GNOME, KDE, COSMIC, Sway and Hyprland. A graphics card is optional. The code is written by Claude, an AI, per the README, and the project is young (August 2025)."
+   }
+  ],
+  "checkedOn": "December 9, 2026",
+  "installSource": "https://github.com/ronb1964/TuxTalk#installation"
+ },
+ "tools/myna": {
+  "heading": "Offline speech-to-text for Ubuntu, from Canonical.",
+  "qas": [
+   {
+    "q": "Which package?",
+    "a": "sudo add-apt-repository ppa:canonical-desktop-team/myna, then sudo apt install myna-config, then open Myna Settings. Ubuntu only. No NixOS route."
+   },
+   {
+    "q": "Where does my work live?",
+    "a": "The README says nothing leaves the machine: speech models run in confined snaps on your own computer. Myna Settings installs the models."
+   },
+   {
+    "q": "Will it run on my machine?",
+    "a": "Ubuntu GNOME on Wayland (24.04 and later), Xubuntu 24.04, or Kubuntu 26.04 and later, on amd64. It is a technology preview and the README warns of breaking changes before a stable release."
+   }
+  ],
+  "checkedOn": "December 9, 2026",
+  "installSource": "https://github.com/canonical/myna#install"
+ },
+ "tools/vocalinux": {
+  "heading": "Voice dictation for Linux that types into any app.",
+  "qas": [
+   {
+    "q": "Which package?",
+    "a": "The installer script, AUR (yay -S vocalinux), AppImage, .deb, .rpm, Flatpak from the project's remote, Snap (edge) or PyPI. NixOS: the project's flake and NixOS module."
+   },
+   {
+    "q": "Where does my work live?",
+    "a": "The README says speech-to-text stays on your machine after the model download. Optional remote and gateway engines are not on-device and are off unless you set them up. No account is needed."
+   },
+   {
+    "q": "Will it run on my machine?",
+    "a": "Linux on X11 or Wayland: Ubuntu 24.04+, Debian 12+, Fedora 42+, Arch or openSUSE Tumbleweed. The publisher, VocaHQ, has other products; the Linux app is AGPL-3.0."
+   }
+  ],
+  "checkedOn": "December 9, 2026",
+  "installSource": "https://github.com/VocaHQ/vocalinux#install"
+ },
+ "tools/bootvine": {
+  "heading": "A live tree of boot jobs on the console instead of scrolling text.",
+  "qas": [
+   {
+    "q": "Which package?",
+    "a": "Arch: sudo pacman -S bootvine, then enable the two services. Other systemd distributions: build from source with Rust. NixOS: the project's flake and module."
+   },
+   {
+    "q": "Where does my work live?",
+    "a": "Nothing is stored or sent. It reads the service manager's state and draws it on the console. It can answer disk-encryption passphrase prompts in place."
+   },
+   {
+    "q": "Will it run on my machine?",
+    "a": "Linux with systemd 246 or later (with a systemd initrd to show the early boot) or OpenRC. It is young (October 2026), and it runs very early in boot, so keep a way back."
+   }
+  ],
+  "checkedOn": "December 9, 2026",
+  "installSource": "https://codeberg.org/wvhulle/bootvine"
  }
 }
