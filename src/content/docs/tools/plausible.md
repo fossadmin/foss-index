@@ -47,7 +47,7 @@ in nixpkgs.
 The Community Edition repo ships the compose file and ClickHouse config:
 
 ```bash
-git clone -b v3.2.1 --single-branch https://github.com/plausible/community-edition plausible-ce
+git clone -b v3.2.2 --single-branch https://github.com/plausible/community-edition plausible-ce
 cd plausible-ce
 echo "BASE_URL=https://analytics.example.com" > .env
 echo "SECRET_KEY_BASE=$(openssl rand -base64 48)" >> .env
