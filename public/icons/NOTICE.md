@@ -787,3 +787,18 @@ The official writing-about page asks for advance contact for logos and other vis
 - Project: Vocalinux (github.com/VocaHQ/vocalinux)
 - Source: resources/icons/scalable/vocalinux.svg in the repository (AGPL-3.0); the name and mark belong to the project
 - Changes: none (SVG as shipped)
+
+## grimmory.svg
+- Project: Grimmory (github.com/grimmory-tools/grimmory)
+- Source: frontend/public/icons/icon.svg in the repository (AGPL-3.0); the name and mark belong to the project
+- Changes: none (SVG as shipped)
+
+## brush.svg
+- Project: brush (github.com/reubeno/brush)
+- Source: docs/extras/brand/brush-mark-b.svg in the repository (MIT); the mark belongs to the project
+- Changes: none (SVG as shipped)
+
+## spug.png
+- Project: Spug (github.com/openspug/spug)
+- Source: spug_web/public/logo.png in the repository (AGPL-3.0); the name and logo belong to the project
+- Changes: none (PNG as shipped)

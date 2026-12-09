@@ -842,3 +842,21 @@ Pi-hole's screenshot still needs a supported replacement or permission. The Comm
 - Source: frame 200 of the project's own boot.gif demo recording (recordings branch of https://codeberg.org/wvhulle/bootvine)
 - Repository license: GPL-3.0-or-later. A replay of the project's scripted demo, not our boot.
 - Changes: one frame extracted and converted to WebP.
+
+## grimmory.webp
+- Project: Grimmory
+- Source: our own capture of https://github.com/grimmory-tools/grimmory on December 9, 2026
+- Why: the project publishes no app screenshot (its README has the demo image commented out)
+- Changes: none beyond WebP conversion.
+
+## brush.webp
+- Project: brush
+- Source: our own capture of https://brush.sh on December 9, 2026
+- Why: the project's terminal demo is a video on GitHub, not a downloadable image
+- Changes: none beyond WebP conversion.
+
+## spug.webp
+- Project: Spug
+- Source: https://github.com/openspug/spug/blob/4.0/docs/img/4.0/en/dashboard.jpg
+- Repository license: AGPL-3.0. The project's own English screenshot of the dashboard, from its README.
+- Changes: resized to 1280 px wide and converted to WebP, no cropping or compositing.
