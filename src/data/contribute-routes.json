@@ -2016,5 +2016,50 @@
     "note": "How to build and work on bootvine."
    }
   ]
+ },
+ "tools/grimmory": {
+  "checkedOn": "December 9, 2026",
+  "routes": [
+   {
+    "label": "Open an issue first",
+    "href": "https://github.com/grimmory-tools/grimmory/issues",
+    "note": "The README says to open an issue and get maintainer approval before any pull request."
+   },
+   {
+    "label": "Contributing guide",
+    "href": "https://github.com/grimmory-tools/grimmory/blob/develop/CONTRIBUTING.md",
+    "note": "Contribution workflow, pull request policy and release rules."
+   }
+  ]
+ },
+ "tools/brush": {
+  "checkedOn": "December 9, 2026",
+  "routes": [
+   {
+    "label": "File a compatibility bug",
+    "href": "https://github.com/reubeno/brush/issues/new?template=compatibility-bug.yml",
+    "note": "A script or command that behaves differently from Bash is the most useful report, per the README."
+   },
+   {
+    "label": "Contributing guide",
+    "href": "https://github.com/reubeno/brush/blob/main/CONTRIBUTING.md",
+    "note": "Workflow for code and documentation changes."
+   }
+  ]
+ },
+ "tools/spug": {
+  "checkedOn": "December 9, 2026",
+  "routes": [
+   {
+    "label": "Open or follow an issue",
+    "href": "https://github.com/openspug/spug/issues",
+    "note": "The project's issue tracker. English or Chinese are both welcome per the README."
+   },
+   {
+    "label": "Report a vulnerability privately",
+    "href": "https://github.com/openspug/spug/blob/4.0/SECURITY.md",
+    "note": "The security policy asks for private reports, not public issues."
+   }
+  ]
  }
 }

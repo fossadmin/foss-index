@@ -1565,5 +1565,37 @@
       "NixOS": {}
     },
     "cls": "desktop"
+  },
+  "tools/grimmory": {
+    "purpose": "Self-hosted library for ebooks, comics and audiobooks with a browser reader",
+    "checkedOn": "2026-12-09",
+    "methods": {
+      "Docker Compose": {
+        "stop": "Run docker compose down without -v in the folder with your compose file; your books, ./data and ./mariadb folders stay on disk"
+      },
+      "NixOS": {}
+    },
+    "cls": "server"
+  },
+  "tools/brush": {
+    "purpose": "Bash-compatible shell written in Rust with history suggestions and syntax highlighting",
+    "checkedOn": "2026-12-09",
+    "methods": {
+      "Linux and macOS": {},
+      "NixOS": {}
+    },
+    "cls": "desktop"
+  },
+  "tools/spug": {
+    "purpose": "Agent-free web panel to manage servers over SSH: batch commands, terminal, deploys, schedules and monitoring",
+    "checkedOn": "2026-12-09",
+    "methods": {
+      "Docker Compose": {
+        "stop": "Run docker compose down without -v in the folder with your compose file; the spug-data and spug-db volumes keep your data until you remove them"
+      },
+      "NixOS": {}
+    },
+    "cls": "server",
+    "exposure": "web panel on port 80 that holds SSH credentials and can run commands on every host; put it behind HTTPS and keep it off the open internet"
   }
 }

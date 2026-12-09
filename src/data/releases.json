@@ -1004,5 +1004,14 @@
   },
   "wvhulle/bootvine": {
     "license": "GPL-3.0-or-later"
+  },
+  "grimmory-tools/grimmory": {
+    "license": "AGPL-3.0"
+  },
+  "reubeno/brush": {
+    "license": "MIT"
+  },
+  "openspug/spug": {
+    "license": "AGPL-3.0"
   }
 }

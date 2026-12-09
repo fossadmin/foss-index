@@ -3713,5 +3713,62 @@
   ],
   "checkedOn": "December 9, 2026",
   "installSource": "https://codeberg.org/wvhulle/bootvine"
+ },
+ "tools/grimmory": {
+  "heading": "A library server for your own ebooks, comics and audiobooks.",
+  "qas": [
+   {
+    "q": "What does it run on?",
+    "a": "Docker Compose with two containers (the app and MariaDB) on a server, with port 6060. A Helm chart and a Podman Quadlet example are in the repository. nixos-unstable has a package and module."
+   },
+   {
+    "q": "Where is my data?",
+    "a": "Books, the database and settings live on your server. It looks up covers and metadata from Google Books, Open Library and Amazon, so those services receive requests for the books you import. It is built on parts of BookLore, per its NOTICE file."
+   },
+   {
+    "q": "What will I maintain?",
+    "a": "The two containers, backups, updates and HTTPS. Change the placeholder database passwords in the example before you start it. AGPL-3.0, created March 2026, active this week."
+   }
+  ],
+  "checkedOn": "December 9, 2026",
+  "installSource": "https://github.com/grimmory-tools/grimmory#quick-start"
+ },
+ "tools/brush": {
+  "heading": "A Bash-compatible shell in Rust, with suggestions and highlighting.",
+  "qas": [
+   {
+    "q": "Which package?",
+    "a": "Install script from brush.sh, Homebrew (brew install brush), Arch (pacman -S brush), Fedora via Terra, or cargo. NixOS: pkgs.brush."
+   },
+   {
+    "q": "Where does my work live?",
+    "a": "It is a local shell. It reads your .bashrc and the same startup files Bash does, and keeps its own settings in ~/.brushrc and a TOML config file."
+   },
+   {
+    "q": "Will it run on my machine?",
+    "a": "Linux (x86_64, aarch64) and macOS on Apple silicon are supported; Windows is a preview. It is not complete: some Bash features are missing, so keep Bash as your login shell while you test it."
+   }
+  ],
+  "checkedOn": "December 9, 2026",
+  "installSource": "https://brush.sh/getting-started/install/"
+ },
+ "tools/spug": {
+  "heading": "Manage a small fleet of servers over SSH from a web panel, with no agent.",
+  "qas": [
+   {
+    "q": "What does it run on?",
+    "a": "Docker Compose with two containers (Spug and MariaDB) on a server with Docker 20.10.10 or later, amd64 or arm64. No nixpkgs package that we found."
+   },
+   {
+    "q": "Where is my data?",
+    "a": "On your server, in two Docker volumes. It stores SSH credentials and can run commands on every host you add, so treat it as highly sensitive. Alerts can go through the maintainers' Push Assistant (push.spug.cc) only if you set it up."
+   },
+   {
+    "q": "What will I maintain?",
+    "a": "The two containers, backups, updates and HTTPS. Change the default database password (spug.cc) in the example. AGPL-3.0, created 2018, latest release v4.1.2 in November 2026."
+   }
+  ],
+  "checkedOn": "December 9, 2026",
+  "installSource": "https://github.com/openspug/spug/tree/4.0#quick-start"
  }
 }

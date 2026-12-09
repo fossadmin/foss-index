@@ -3256,5 +3256,90 @@
       }
     ],
     "note": "Linux only. Arch package, from-source build, and a flake with a NixOS module. nixpkgs has a package and module on nixos-unstable; we did not find the module in release-25.11. Runs in the boot sequence, so keep an older boot entry."
+  },
+  "tools/grimmory": {
+    "checkedOn": "2026-12-09",
+    "server": {
+      "label": "a Grimmory server",
+      "platforms": [
+        {
+          "name": "Linux",
+          "kind": "Docker Compose (also a Helm chart and a Podman Quadlet example)",
+          "url": "https://github.com/grimmory-tools/grimmory#quick-start"
+        },
+        {
+          "name": "macOS",
+          "kind": "Docker Compose",
+          "url": "https://github.com/grimmory-tools/grimmory#quick-start"
+        },
+        {
+          "name": "Windows",
+          "kind": "Docker Compose",
+          "url": "https://github.com/grimmory-tools/grimmory#quick-start"
+        }
+      ]
+    },
+    "clients": [
+      {
+        "name": "Web",
+        "kind": "Browser app and reader served by your own server",
+        "url": "https://github.com/grimmory-tools/grimmory#features"
+      }
+    ],
+    "note": "The server runs in Docker with a MariaDB container. Kobo, OPDS apps and KOReader can sync with it; those are separate apps we did not check. We did not check for a native phone app.",
+    "details": "A nixpkgs package and services.grimmory module exist on nixos-unstable, not in release-25.11 as far as we found."
+  },
+  "tools/brush": {
+    "checkedOn": "2026-12-09",
+    "platforms": [
+      {
+        "name": "Linux",
+        "kind": "Command-line shell, x86_64 and aarch64 (glibc and musl)",
+        "url": "https://github.com/reubeno/brush#platforms"
+      },
+      {
+        "name": "macOS",
+        "kind": "Command-line shell, Apple silicon",
+        "url": "https://github.com/reubeno/brush#platforms"
+      },
+      {
+        "name": "Windows",
+        "kind": "Preview, x86_64 and aarch64",
+        "url": "https://github.com/reubeno/brush#platforms"
+      }
+    ],
+    "note": "Supported on Linux and macOS (Apple silicon) per the README platform table. Windows is a preview. The README lists missing Bash features (select, wait -n, disown and some traps)."
+  },
+  "tools/spug": {
+    "checkedOn": "2026-12-09",
+    "server": {
+      "label": "a Spug server",
+      "platforms": [
+        {
+          "name": "Linux",
+          "kind": "Docker Compose, amd64 and arm64",
+          "url": "https://github.com/openspug/spug/tree/4.0#quick-start"
+        },
+        {
+          "name": "macOS",
+          "kind": "Docker Compose",
+          "url": "https://github.com/openspug/spug/tree/4.0#quick-start"
+        },
+        {
+          "name": "Windows",
+          "kind": "Docker Compose",
+          "url": "https://github.com/openspug/spug/tree/4.0#quick-start"
+        }
+      ]
+    },
+    "clients": [
+      {
+        "name": "Web",
+        "kind": "Browser app served by the server",
+        "url": "https://github.com/openspug/spug/tree/4.0#features"
+      }
+    ],
+    "note": "The server runs in Docker with a MariaDB container and manages hosts over SSH without an agent. We did not check for any phone app.",
+    "details": "The compose file needs SYS_ADMIN and /dev/fuse for the file-distribution feature; the file says to remove them if unused. We found no nixpkgs package."
   }
 }
