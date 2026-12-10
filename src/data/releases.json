@@ -63,10 +63,10 @@
     "license": "BSD-3-Clause / AGPL-3.0"
   },
   "nextcloud/server": {
-    "version": "v35.0.3",
-    "date": "2026-11-12T13:14:08Z",
-    "url": "https://github.com/nextcloud/server/releases/tag/v35.0.3",
-    "changelog": "https://github.com/nextcloud-releases/server/releases/tag/v35.0.3",
+    "version": "v35.0.4",
+    "date": "2026-12-10T14:07:22Z",
+    "url": "https://github.com/nextcloud/server/releases/tag/v35.0.4",
+    "changelog": "https://github.com/nextcloud-releases/server/releases/tag/v35.0.4",
     "license": "AGPL-3.0"
   },
   "paperless-ngx/paperless-ngx": {
@@ -417,10 +417,10 @@
   },
   "prusa3d/PrusaSlicer": {
     "license": "AGPL-3.0",
-    "version": "version_2.9.7",
-    "date": "2026-11-02T16:34:50Z",
-    "url": "https://github.com/prusa3d/PrusaSlicer/releases/tag/version_2.9.7",
-    "changelog": "# ![PrusaSlicer](https://github.com/prusa3d/PrusaSlicer/raw/master/resources/icons/PrusaSlicer_128px.png) \r\n\r\nThis is final release of PrusaSlicer 2.9.7. This is a small maintenance release fixing several security vulnerabilities.\r\n\r\n## Changes with respect to [2.9.6](https://github.com/prusa3d/PrusaSlicer/releases/tag/version_2.9.6).\r\n\r\n- Fixed an out-of-bounds write when loading a 3MF with a negative bed index. \r\n- Fixed a stack buffer overflow in the `digits()` / `zdigits()` placeholder functions.\r\n- Fixed several issues in the downloader from Printables.\r\n- Fixed couple of potencionally ex"
+    "version": "version_2.9.8",
+    "date": "2026-12-10T15:10:29Z",
+    "url": "https://github.com/prusa3d/PrusaSlicer/releases/tag/version_2.9.8",
+    "changelog": "# ![PrusaSlicer](https://github.com/prusa3d/PrusaSlicer/raw/master/resources/icons/PrusaSlicer_128px.png) \r\n\r\nThis is final release of PrusaSlicer 2.9.8. This is a small maintenance release fixing several security vulnerabilities, a crash of all native message dialogs on macOS 27 and missing G-code preview with recent NVIDIA drivers.\r\n\r\n## Changes with respect to [2.9.7](https://github.com/prusa3d/PrusaSlicer/releases/tag/version_2.9.7).\r\n\r\n- macOS specific: On macOS 27, PrusaSlicer crashed (or froze) whenever a native message dialog was shown and the language used a decimal comma (German, Fre"
   },
   "mixxxdj/mixxx": {
     "license": "GPL-2.0-or-later",
@@ -690,13 +690,13 @@
     "changelog": "Download page lists Parrot OS 7.4 (October 2026) for the Security/Home edition ISOs; per-release hash file and GPG-signed repository. Edition and VM images differ; this is the site-listed current release."
   },
   "omacom/omarchy": {
-    "version": "v4.6.0",
-    "url": "https://github.com/omacom/omarchy/releases/tag/v4.6.0",
+    "version": "v4.6.1",
+    "url": "https://github.com/omacom/omarchy/releases/tag/v4.6.1",
     "license": "MIT",
     "manual": true,
     "checkedOn": "2026-11-12",
-    "changelog": "Omarchy 4.6 brings open models home. Your coding agents can now run on a model that lives entirely on your own machine, or on another machine on your tailnet, set up right from the agents panel.\r\n\r\nFortnite is now compatible with Omarchy. A new bootloader makes Secure Boot possible. NVIDIA\u2019s RTX Spark laptops and the DGX Spark feel right at home. And there are new Omarchy apps for files, media, config, pictures, music, and games, all launched from a new dock on every workspace.\r\n\r\nThat\u2019s over 1,000 pull requests merged from more than 60 contributors, in just the four weeks since 4.5.0.\r\n\r\n[Rel",
-    "date": "2026-12-05T16:27:13Z"
+    "changelog": "This patch release brings a wave of fixes and polish following Omarchy 4.6.0, along with `linux-omarchy` 7.3.6-17 on x86_64, reproducible release ISOs, and updated NVIDIA, Hyprland, and Chromium fixes.\n\nYou can upgrade existing machines with `Update > Omarchy`.\n\nInstall on new machines with the ISO:\n\n**x86_64:**\n\n- Download: [https://iso.omarchy.org/omarchy-4.6.1-x86.iso](https://iso.omarchy.org/omarchy-4.6.1-x86.iso)\n- SHA256: `9421056d1963885737e2748ccd8e4c64776a04c335588c8dd70c97b621d4a594`\n\n**aarch64:**\n\n- Download: [https://iso.omarchy.org/omarchy-4.6.1-aarch64.iso](https://iso.omarchy.or",
+    "date": "2026-12-10T00:47:25Z"
   },
   "TechnitiumSoftware/DnsServer": {
     "version": "v15.6.2",
@@ -790,10 +790,10 @@
     "license": "AGPL-3.0-or-later"
   },
   "mautic/mautic": {
-    "version": "7.2.4",
-    "date": "2026-12-09T15:50:44Z",
-    "url": "https://github.com/mautic/mautic/releases/tag/7.2.4",
-    "changelog": "# Announcing Mautic 7.2.4\r\n## What's Changed\r\n### \ud83d\udc1b Bugs\r\n* Fix explicit path roots when local_root is configured by @adiux in https://github.com/mautic/mautic/pull/17954\r\n* Fix duplicated Point Groups toolbar on list refresh by @adiux in https://github.com/mautic/mautic/pull/18461\r\n\r\n### \ud83d\udce6 Dependencies\r\n* Update Symfony 7.4 components to 7.4.24 and Twig to 3.31.1, which resolves the Symfony and Twig advisories reported by `composer audit`, by @patrykgruszka in https://github.com/mautic/mautic/pull/18394\r\n\r\n\r\n**Full Changelog**: https://github.com/mautic/mautic/compare/7.2.3...7.2.4\r\n\r\nSHA1(",
+    "version": "7.3.0",
+    "date": "2026-12-10T10:19:13Z",
+    "url": "https://github.com/mautic/mautic/releases/tag/7.3.0",
+    "changelog": "<!-- Release notes generated using configuration in .github/release.yml at 7.3.0 -->\r\n# Announcing Mautic 7.3.0 Hydra Edition\r\n## What's Changed\r\n### \u2728 Features and enhancements\r\n#### \ud83d\udc41\ufe0f\u200d\ud83d\udde8\ufe0f Accessibility\r\n* Yes/No fields use an accessible toggle switch by @andersonjeccel in https://github.com/mautic/mautic/pull/18372\r\n#### :computer: API\r\n* Assign many contacts to a company at once through the API, with the changes logged by @hluchas in https://github.com/mautic/mautic/pull/16512\r\n* New API for Projects by @aarohiprasad in https://github.com/mautic/mautic/pull/15569\r\n* Filter the contact tim",
     "license": "GPL-3.0-or-later"
   },
   "NatronGitHub/Natron": {
@@ -972,10 +972,10 @@
   },
   "rclone/rclone": {
     "license": "MIT",
-    "version": "v1.76.0",
-    "date": "2026-11-06T16:29:59Z",
-    "url": "https://github.com/rclone/rclone/releases/tag/v1.76.0",
-    "changelog": "This is the v1.76.0 release of rclone.\n\nFull details of the changes can be found in [the changelog](https://rclone.org/changelog/#v1-76-0-2026-11-06).\n"
+    "version": "v1.76.1",
+    "date": "2026-12-09T20:24:19Z",
+    "url": "https://github.com/rclone/rclone/releases/tag/v1.76.1",
+    "changelog": "This is the v1.76.1 release of rclone.\n\nFull details of the changes can be found in [the changelog](https://rclone.org/changelog/#v1-76-1-2026-12-09).\n"
   },
   "localsend/localsend": {
     "license": "Apache-2.0",
@@ -1016,10 +1016,10 @@
   },
   "Bulls1986/Inkiva": {
     "license": "GPL-3.0",
-    "version": "v0.8.0",
-    "date": "2026-12-07T05:54:51Z",
-    "url": "https://github.com/Bulls1986/Inkiva/releases/tag/v0.8.0",
-    "changelog": "## Highlights (v0.8.0)\n\nInkiva v0.8.0 delivers a major upgrade to writing, version recovery, PDF export, and desktop performance, backed by an Electron 45 runtime and full dependency security refresh.\n\n### What's new\n- **In-app update experience**: Non-blocking update card with download progress, one-click restart-to-install on Windows, macOS release guidance, and a compact status-bar update pill.\n- **Local History checkpoints & diff modal**: Document Info sidebar now pairs **Links** and **History** tabs with Named Checkpoints, version diff comparison, and explicitly confirmed one-click restor"
+    "version": "v0.9.0",
+    "date": "2026-12-10T04:30:34Z",
+    "url": "https://github.com/Bulls1986/Inkiva/releases/tag/v0.9.0",
+    "changelog": "## Verifying downloads\nAll artifacts are listed with their SHA-256 in `SHA256SUMS.txt`. Verify with:\n```\nsha256sum -c SHA256SUMS.txt --ignore-missing\n```\n\n## macOS installation note\nmacOS builds are unsigned and not notarized (no Developer ID). Gatekeeper may block opening them. Only install if you trust this release. In Finder, Control-click the app and choose Open, then confirm the prompt; do not disable Gatekeeper globally.\n\n\n## What's Changed\n* fix(perf): stabilize fast-gate memory isolation and manual save probe (#234, #232) by @openbotgit[bot] in https://github.com/Bulls1986/Inkiva/pull/"
   },
   "aai-labs/agent-barn": {
     "license": "Apache-2.0",
@@ -1037,10 +1037,10 @@
   },
   "n8n-io/nod": {
     "license": "Apache-2.0",
-    "version": "nod-v0.10.11",
-    "date": "2026-12-09T14:25:45Z",
-    "url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.10.11",
-    "changelog": "https://github.com/user-attachments/assets/094c8404-ab60-4293-a420-9811178bdc70\n\n## \ud83d\udcc5 Clearer schedule approvals and run costs\n\nWhen Nod suggests a schedule, the approval now reads in plain language instead of raw settings. Approving saves the schedule for reading and drafting. Actions like sending or booking still need your own instruction or standing rule.\n\nSchedule confirmations now appear as a short message instead of a card. Recurring schedules also show the expected cost of one run beside the monthly estimate.\n\n## \ud83d\udee0\ufe0f Clearer error notices in chat\n\nWhen a schedule misses a run or a mode"
+    "version": "nod-v0.10.13",
+    "date": "2026-12-10T15:38:28Z",
+    "url": "https://github.com/n8n-io/nod/releases/tag/nod-v0.10.13",
+    "changelog": "## Fixed in this release\n\n- **Bot chats and Skills in the desktop app:** In 0.10.12, opening a bot's chat or **Settings \u2192 Skills** showed \"This page needs an updated desktop app or a fresh connection.\" Both pages now open.\n\n## Get 0.10.13\n\n[Mac \u00b7 Apple silicon](https://github.com/n8n-io/nod/releases/download/nod-v0.10.13/nod-arm64.dmg) \u00b7 [Mac \u00b7 Intel](https://github.com/n8n-io/nod/releases/download/nod-v0.10.13/nod-x64.dmg) \u00b7 [Windows](https://github.com/n8n-io/nod/releases/download/nod-v0.10.13/nod-Setup-x64.exe) \u00b7 [Linux preview](https://nod.n8n.io/docs/get-started/install-desktop/#linux)\n\n<"
   },
   "nexu-io/open-design": {
     "license": "Apache-2.0",
