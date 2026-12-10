@@ -23,7 +23,7 @@ screenshot:
   sourceUrl: https://commons.wikimedia.org/wiki/File:Parrot_OS_5.0.1-Electro_Ara-04-05-2022.png
   license: "GPL"
   commons: true
-  captionNote: "Parrot OS 5.0.1 live session, captured in 2022. Historical screenshot, not the current 7.4 release or our install. Resized and recompressed to WebP."
+  captionNote: "Parrot OS 5.0.1 live session, captured in 2022. Historical screenshot, not the current 7.5 release or our install. Resized and recompressed to WebP."
 ---
 
 Parrot OS is a Debian-based Linux distribution from the Parrot Project. The

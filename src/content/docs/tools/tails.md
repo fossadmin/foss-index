@@ -45,7 +45,7 @@ not downloaded, written or booted an operating system.*
 ### Download and verify
 
 Follow the [official install page](https://tails.net/install/) and download
-the USB image (version 7.17 at our check). Verify the download with the
+the USB image (version 7.19 at our check). Verify the download with the
 project's browser verification or the documented GnuPG method - verification
 matters more for a privacy tool, not less.
 

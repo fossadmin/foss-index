@@ -220,10 +220,10 @@
   },
   "beancount/fava": {
     "license": "MIT",
-    "version": "v1.30.16",
-    "url": "https://pypi.org/project/fava/1.30.16/",
+    "version": "v1.31",
+    "url": "https://pypi.org/project/fava/1.31/",
     "manual": true,
-    "checkedOn": "2026-11-10"
+    "checkedOn": "2026-12-10"
   },
   "beancount/beancount": {
     "license": "GPL-2.0",
@@ -234,12 +234,11 @@
   },
   "KDE/krita": {
     "license": "GPL-3.0",
-    "version": "6.0.4.1",
-    "url": "https://github.com/KDE/krita/releases/tag/v6.0.4.1",
+    "version": "6.0.5",
+    "url": "https://download.kde.org/stable/krita/6.0.5/",
     "manual": true,
-    "checkedOn": "2026-11-10",
-    "date": "2026-10-01T10:04:55Z",
-    "changelog": "p An critical bigfix release to fix a regression in making br impossible to change an ICC profile attached to a display /p"
+    "checkedOn": "2026-12-10",
+    "date": "2026-11-25T00:00:00Z"
   },
   "KDE/kdenlive": {
     "license": "GPL-3.0",
@@ -493,12 +492,12 @@
     "checkedOn": "2026-12-09"
   },
   "codeberg.org/forgejo/forgejo": {
-    "version": "v17.0.2",
-    "date": "2026-10-26",
-    "url": "https://codeberg.org/forgejo/forgejo/releases/tag/v17.0.2",
+    "version": "v17.0.3",
+    "date": "2026-12-10",
+    "url": "https://codeberg.org/forgejo/forgejo/releases/tag/v17.0.3",
     "manual": true,
-    "checkedOn": "2026-12-02",
-    "changelog": "Current stable v17.0.2; v15.0.12 LTS also current."
+    "checkedOn": "2026-12-10",
+    "changelog": "Current stable v17.0.3; v15.0.13 LTS also current."
   },
   "super-productivity/super-productivity": {
     "license": "MIT",
@@ -555,11 +554,11 @@
     "checkedOn": "2026-11-11"
   },
   "opnsense/core": {
-    "version": "26.7.10",
-    "url": "https://github.com/opnsense/changelog/blob/master/community/26.7/26.7.10",
+    "version": "26.7.11",
+    "url": "https://github.com/opnsense/changelog/blob/master/community/26.7/26.7.11",
     "license": "BSD-2-Clause",
     "manual": true,
-    "checkedOn": "2026-12-07"
+    "checkedOn": "2026-12-10"
   },
   "pi-hole/pi-hole": {
     "version": "v6.6",
@@ -673,21 +672,20 @@
     "manualOnly": true
   },
   "gitlab.tails.boum.org/tails/tails": {
-    "version": "7.18",
-    "date": "2026-11-11",
+    "version": "7.19",
     "url": "https://tails.net/install/",
     "license": "Per-package licenses",
     "manual": true,
-    "checkedOn": "2026-12-02",
-    "changelog": "Install page lists Tails 7.17 released November 11, 2026. USB image; verify with the project's browser verification or documented GnuPG method."
+    "checkedOn": "2026-12-10",
+    "changelog": "Install page lists Tails 7.19. USB image; verify with the project's browser verification or documented GnuPG method."
   },
   "nest.parrot.sh": {
-    "version": "7.4",
+    "version": "7.5",
     "url": "https://www.parrotsec.org/download/",
     "license": "Per-package licenses",
     "manual": true,
-    "checkedOn": "2026-11-12",
-    "changelog": "Download page lists Parrot OS 7.4 (October 2026) for the Security/Home edition ISOs; per-release hash file and GPG-signed repository. Edition and VM images differ; this is the site-listed current release."
+    "checkedOn": "2026-12-10",
+    "changelog": "The official download mirror (download.parrot.sh) lists Parrot OS 7.5 ISOs dated December 2026 for the Security/Home editions; per-release hash file and GPG-signed repository. Edition and VM images differ; this is the site-listed current release."
   },
   "omacom/omarchy": {
     "version": "v4.6.1",
@@ -854,11 +852,11 @@
   },
   "Ardour/ardour": {
     "license": "GPL-2.0",
-    "version": "9.10",
-    "date": "2026-11-09",
-    "url": "https://ardour.org/",
+    "version": "9.11",
+    "date": "2026-12-03",
+    "url": "https://ardour.org/whatsnew.html",
     "manual": true,
-    "checkedOn": "2026-11-22"
+    "checkedOn": "2026-12-10"
   },
   "MGM-FALCON/quelllm-mcp": {
     "version": "v1.1.0",
