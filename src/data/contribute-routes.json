@@ -2061,5 +2061,20 @@
     "note": "The security policy asks for private reports, not public issues."
    }
   ]
+ },
+ "tools/telemetry-tracker": {
+  "checkedOn": "December 9, 2026",
+  "routes": [
+   {
+    "label": "Contributing guide",
+    "href": "https://github.com/Telemetry-Tracker/telemetry-tracker/blob/HEAD/CONTRIBUTING.md",
+    "note": "Workflow for pull requests, which target the develop branch."
+   },
+   {
+    "label": "Open an issue",
+    "href": "https://github.com/Telemetry-Tracker/telemetry-tracker/issues",
+    "note": "Bug reports and feature requests."
+   }
+  ]
  }
 }

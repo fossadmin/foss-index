@@ -3770,5 +3770,24 @@
   ],
   "checkedOn": "December 9, 2026",
   "installSource": "https://github.com/openspug/spug/tree/4.0#quick-start"
+ },
+ "tools/telemetry-tracker": {
+  "heading": "Errors, events and sessions from your apps, on your own server.",
+  "qas": [
+   {
+    "q": "What does it run on?",
+    "a": "Docker Compose with three containers (Postgres, the API and the dashboard). The images are built locally from source, which took about four minutes cold in the project's own test. Ports 3000 and 3001 bind to localhost by default."
+   },
+   {
+    "q": "Where is my data?",
+    "a": "Errors and events go to the Postgres database on your server. Per the project, the stack makes no outbound calls unless you configure email, Stripe, Sentry, Google Analytics or webhooks. We did not test this. The paid hosted service at telemetry-tracker.com is separate."
+   },
+   {
+    "q": "What will I maintain?",
+    "a": "The three containers, three secrets in a .env file, backups, updates by rebuilding, and a TLS proxy. MIT code, but the name and logo are trademarks of Tacko. A young project (created March 2026) with heavy AI-agent contributions."
+   }
+  ],
+  "checkedOn": "December 9, 2026",
+  "installSource": "https://github.com/Telemetry-Tracker/telemetry-tracker/blob/HEAD/DEPLOYMENT.md"
  }
 }

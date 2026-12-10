@@ -1597,5 +1597,15 @@
     },
     "cls": "server",
     "exposure": "web panel on port 80 that holds SSH credentials and can run commands on every host; put it behind HTTPS and keep it off the open internet"
+  },
+  "tools/telemetry-tracker": {
+    "purpose": "Self-hosted error tracking and event analytics with a dashboard",
+    "checkedOn": "2026-12-09",
+    "methods": {
+      "Docker Compose": {
+        "stop": "Run docker compose down without -v in the selfhost folder; your Postgres data stays in its volume"
+      }
+    },
+    "cls": "server"
   }
 }
