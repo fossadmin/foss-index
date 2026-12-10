@@ -41,7 +41,7 @@ booted or installed an operating system.*
 
 ### Get the image
 
-Use the [official site](https://omarchy.org/): the current release (4.6.0 at
+Use the [official site](https://omarchy.org/): the current release (4.6.1 at
 our check) is offered as x86 and ARM64 ISOs with SHA-256 checksums and
 signatures, alongside an installer that puts Omarchy next to macOS on Apple
 Silicon Macs. ARM64 support is preliminary and limited to the specific
