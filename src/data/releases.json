@@ -1086,5 +1086,8 @@
   },
   "openspug/spug": {
     "license": "AGPL-3.0"
+  },
+  "Telemetry-Tracker/telemetry-tracker": {
+    "license": "MIT"
   }
 }

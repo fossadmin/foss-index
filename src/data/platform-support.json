@@ -3341,5 +3341,37 @@
     ],
     "note": "The server runs in Docker with a MariaDB container and manages hosts over SSH without an agent. We did not check for any phone app.",
     "details": "The compose file needs SYS_ADMIN and /dev/fuse for the file-distribution feature; the file says to remove them if unused. We found no nixpkgs package."
+  },
+  "tools/telemetry-tracker": {
+    "checkedOn": "2026-12-09",
+    "server": {
+      "label": "a Telemetry Tracker server",
+      "platforms": [
+        {
+          "name": "Linux",
+          "kind": "Docker Compose (images built locally from source)",
+          "url": "https://github.com/Telemetry-Tracker/telemetry-tracker/blob/HEAD/DEPLOYMENT.md"
+        },
+        {
+          "name": "macOS",
+          "kind": "Docker Compose",
+          "url": "https://github.com/Telemetry-Tracker/telemetry-tracker/blob/HEAD/DEPLOYMENT.md"
+        },
+        {
+          "name": "Windows",
+          "kind": "Docker Compose",
+          "url": "https://github.com/Telemetry-Tracker/telemetry-tracker/blob/HEAD/DEPLOYMENT.md"
+        }
+      ]
+    },
+    "clients": [
+      {
+        "name": "Web",
+        "kind": "Dashboard served by your own server",
+        "url": "https://github.com/Telemetry-Tracker/telemetry-tracker#features"
+      }
+    ],
+    "note": "The server runs three containers (Postgres, API, dashboard). Your apps send data with the project's SDKs for JavaScript, Node, Next.js and React Native, which are separate npm packages we did not check.",
+    "details": "There is also a paid hosted service at telemetry-tracker.com. The project publishes no prebuilt Docker images, so the first start builds them."
   }
 }

@@ -802,3 +802,8 @@ The official writing-about page asks for advance contact for logos and other vis
 - Project: Spug (github.com/openspug/spug)
 - Source: spug_web/public/logo.png in the repository (AGPL-3.0); the name and logo belong to the project
 - Changes: none (PNG as shipped)
+
+## telemetry-tracker.svg
+- Project: Telemetry Tracker (github.com/Telemetry-Tracker/telemetry-tracker)
+- Source: apps/dashboard/public/icon.svg in the repository (MIT code license); the name and logo are trademarks of Tacko, per the project's TRADEMARK.md
+- Changes: none (SVG as shipped)

@@ -860,3 +860,8 @@ Pi-hole's screenshot still needs a supported replacement or permission. The Comm
 - Source: https://github.com/openspug/spug/blob/4.0/docs/img/4.0/en/dashboard.jpg
 - Repository license: AGPL-3.0. The project's own English screenshot of the dashboard, from its README.
 - Changes: resized to 1280 px wide and converted to WebP, no cropping or compositing.
+
+## telemetry-tracker.webp
+- Project: Telemetry Tracker
+- Source: apps/dashboard/public/screenshot-dashboard-light.png in the repository (MIT code license), the project's own marketing screenshot
+- Changes: none beyond WebP conversion.
