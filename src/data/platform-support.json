@@ -1320,7 +1320,7 @@
         {
           "name": "Linux",
           "kind": "Deno or Docker",
-          "url": "https://docs.silverbullet.md/Install"
+          "url": "https://docs.silverbullet.md/Administration/Install"
         }
       ]
     },
