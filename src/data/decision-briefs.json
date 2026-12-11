@@ -2334,7 +2334,7 @@
    }
   ],
   "checkedOn": "November 12, 2026",
-  "installSource": "https://docs.silverbullet.md/Install"
+  "installSource": "https://docs.silverbullet.md/Administration/Install"
  },
  "tools/sitewatcher": {
   "heading": "Watch your sites from a server you control.",
