@@ -137,6 +137,11 @@ your browser. Records are kept for 6 months on Umami's hosted service
 (US region) and are used only as aggregate counts. Nothing is
 sold, and no per-person data is shared.
 
+The [Hardware and services](/hardware-and-services/) page links to outside
+vendors, some with affiliate links. We don't count those clicks. After you
+click, that vendor's own cookies and trackers apply, and we don't control
+them.
+
 ## Source code and license
 
 The site source is public on [GitHub](https://github.com/fossadmin/foss-index).
