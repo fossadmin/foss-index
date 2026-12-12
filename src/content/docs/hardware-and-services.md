@@ -5,7 +5,7 @@ description: Commercial services we use or recommend. Some links earn us a commi
 
 None of these listings are sponsored, and nobody asked or paid to be listed.
 Everything here is something we use ourselves or recommend and set up for
-others. Some links are affiliate links, so if you sign up through one we may
+others. Some links are marked ‘affiliate link.’ If you sign up through one we may
 earn a small commission or credit at no extra cost to you.
 
 ## What this page is, and is not
@@ -23,123 +23,93 @@ the catalog.
 
 ## Virtual servers
 
-### Hetzner
+### [Hetzner](https://www.hetzner.com/cloud/)
 
 A German hosting company. Cloud servers are billed monthly. It is a
 commercial service, not open source.
 
-[Hetzner](https://www.hetzner.com/cloud/)
-
-### RackNerd
+<h3 id="racknerd"><a href="https://my.racknerd.com/aff.php?aff=22662">RackNerd</a> (affiliate link)</h3>
 
 Low-priced virtual server plans, which suit self-hosted tools that don't
 need much. It is a commercial service, not open source.
 
-[RackNerd](https://my.racknerd.com/aff.php?aff=22662) (affiliate link)
-
 ## Domain registration
 
-### 1984 Hosting
+### [1984 Hosting](https://www.1984.hosting/)
 
 An Icelandic hosting company that also registers and transfers domains.
 According to the company, it was founded by free software and civil rights
 enthusiasts and runs on renewable energy. It is a commercial service.
 
-[1984 Hosting](https://www.1984.hosting/)
-
-### Njalla
+### [Njalla](https://njal.la/)
 
 A privacy-focused registrar. Njalla says it buys the domain itself and
 holds it on your behalf, so the registration does not carry your name.
 That also means it is the legal owner, so read its terms first. It does
 not compete on price.
 
-[Njalla](https://njal.la/)
-
-### Porkbun
+### [Porkbun](https://porkbun.com/)
 
 A mainstream registrar. It is a commercial service, not open source.
 
-[Porkbun](https://porkbun.com/)
-
 ## Email hosting
 
-### Mailbox.org
+### [Mailbox.org](https://mailbox.org/en/)
 
 A paid email service with its data centre in Germany. It is a commercial
 service.
 
-[Mailbox.org](https://mailbox.org/en/)
-
-### Purelymail
+### [Purelymail](https://purelymail.com/)
 
 Bring your own domain and users. Pricing is based on usage rather than per
 mailbox, so it is cheap for several addresses. It is a commercial hosted
 service, not open source.
 
-[Purelymail](https://purelymail.com/)
-
-### Tuta
+### [Tuta](https://tuta.com/)
 
 End-to-end encrypted email, calendar and contacts. The Tuta client code is
 open source under GPL-3.0. The service is paid and commercial.
 
-[Tuta](https://tuta.com/)
-
 ## Phone service
 
-### Mint Mobile
+<h3 id="mint-mobile"><a href="https://my.mintmobile.com/refer/ofATd00">Mint Mobile</a> (affiliate link)</h3>
 
 Prepaid mobile plans sold online, paid upfront for 3, 6 or 12 months. It
 is a commercial service.
 
-[Mint Mobile](https://my.mintmobile.com/refer/ofATd00) (affiliate link)
-
-### Telnyx
+### [Telnyx](https://telnyx.com/)
 
 A communications platform with a voice API, SIP and messaging, aimed at
 developers and businesses. It is a commercial service, not open source.
 
-[Telnyx](https://telnyx.com/)
-
-### VoIP.ms
+<h3 id="voipms"><a href="https://voip.ms/en/invite/NTg5MTI0">VoIP.ms</a> (affiliate link)</h3>
 
 Pay-as-you-go calling, texting and faxing with no contracts, and numbers
 in many countries. It is a commercial service, not open source.
 
-[VoIP.ms](https://voip.ms/en/invite/NTg5MTI0) (affiliate link)
-
 ## VPN
 
-### IVPN
+### [IVPN](https://www.ivpn.net/)
 
 The IVPN apps and website are open source, and the desktop app is under
 GPL-3.0. The service itself is paid and commercial.
 
-[IVPN](https://www.ivpn.net/)
-
-### Mullvad
+### [Mullvad](https://mullvad.net/)
 
 Mullvad's VPN app is open source under GPL-3.0. The VPN service itself is
 a paid commercial service.
 
-[Mullvad](https://mullvad.net/)
-
 ## Bitcoin buying
 
-### River
+### [River](https://river.com/)
 
 A US bitcoin buying service with recurring buys. According to River, it
 publishes proof of reserves. It is a commercial service, not open source.
 
-[River](https://river.com/)
-
-### Strike
+### [Strike](https://strike.me/)
 
 A bitcoin buying app that supports one-time buys, target orders and
 recurring purchases. It is a commercial service, not open source.
-
-[Strike](https://strike.me/)
 
 ## How we pick, and how we get paid
 
