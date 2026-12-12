@@ -37,7 +37,7 @@ const links = [
   { label: 'Polar', url: funding.polar }, { label: 'Liberapay', url: funding.liberapay }, ...(funding.custom ?? []),
 ].filter(l => l.url);
 ---
-<CatalogLayout title={data.title} description={data.description} active={data.category ? browseSlugForCategory(data.category) : ''} serifBody={['about', 'funding', 'submit', 'sponsor', 'support'].includes(entry.id)}>
+<CatalogLayout title={data.title} description={data.description} active={data.category ? browseSlugForCategory(data.category) : ''} serifBody={['about', 'funding', 'submit', 'sponsor', 'support', 'hardware-and-services'].includes(entry.id)}>
   <article class="detail">
     <a class="back-link" href={import.meta.env.BASE_URL}>← All tools</a>
     <header class="detail-heading">

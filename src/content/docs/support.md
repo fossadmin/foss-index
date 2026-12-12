@@ -3,7 +3,7 @@ title: Support FOSS Index
 description: Voluntary support that keeps the directory itself running. Support through GitHub Sponsors or Liberapay. Bitcoin donations are coming soon.
 ---
 
-FOSS Index is free, has no ads, and does not sell anything about you.
+FOSS Index is free, has no ads in the directory, and does not sell anything about you. A separate [Hardware and services](/hardware-and-services/) page carries disclosed affiliate links; the directory itself never does.
 Keeping it accurate takes ongoing work: checking licenses, reviewing
 tools, maintaining the site. Voluntary support covers that work and the
 hosting.
@@ -33,6 +33,13 @@ their own fees. One-time gifts are not properly supported there.
 Through BTCPay Server, a self-hosted, open-source payment processor with
 no platform fees. It gets a live link on this page when it opens. Bitcoin
 payments are recorded on a public ledger and are not anonymous.
+
+### Another way to help: use our links
+
+Some links on our [Hardware and services](/hardware-and-services/) page are
+affiliate links. If you were going to buy from one of those vendors anyway,
+using our link may earn us a commission or credit, at no extra cost to you. The page
+says which links these are. Nothing there changes the directory.
 
 ## What you see, what we see
 

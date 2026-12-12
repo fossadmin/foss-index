@@ -1,13 +1,14 @@
 ---
 title: Sponsor the index
-description: A clearly labeled sponsorship placement, kept separate from the listings. Not open yet; inquiries welcome.
+description: Sponsorship isn't open yet, but inquiries are welcome.
 ---
 
 ## The shape of it
 
-One sponsored placement at a time, always marked Sponsored, kept
-separate from the directory's listings. Sponsorship never buys a
-listing, a review or a category position: those stay editorial and free.
+When sponsorship opens, up to three sponsors can appear at a time in the
+spots currently used for Featured tools. Each spot will be clearly marked
+Sponsored. Sponsorship never buys a listing, a review or a position in a
+category.
 
 Money for the directory is planned to run through [Open
 Collective](https://opencollective.com/) with a public ledger, and a
