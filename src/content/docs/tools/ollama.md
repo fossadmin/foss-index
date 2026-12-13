@@ -30,6 +30,8 @@ quantized weights and GPU use, and is the backend many local-AI frontends
 expect. The models you download carry their own licenses - the MIT license
 covers the Ollama tool, not each model's weights or terms.
 
+Local inference does not require an Ollama account. Ollama also offers cloud models and web search. If you want a local-only setup, see the [official instructions for disabling cloud features](https://docs.ollama.com/faq). Model downloads still need a source.
+
 Ollama is the name and mark of the project. This is an independent listing,
 not an official Ollama resource or an endorsement.
 

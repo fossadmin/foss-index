@@ -2109,7 +2109,7 @@
       }
     ],
     "compatibilityUrl": "https://ollama.com/download",
-    "note": "Native installers for the three desktop platforms plus a Docker image; serves a local API on port 11434 with no browser UI of its own. Match model size to your RAM/VRAM before pulling."
+    "note": "Native installers for the three desktop platforms plus a Docker image. The local API defaults to port 11434. Match model size to your RAM or VRAM before pulling."
   },
   "tools/copyparty": {
     "checkedOn": "2026-11-12",

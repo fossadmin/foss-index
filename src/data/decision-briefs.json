@@ -2045,7 +2045,7 @@
    },
    {
     "q": "Where is my data?",
-    "a": "Models and chats stay on your machine. A local API on port 11434 serves them to other apps; many local-AI frontends expect exactly this backend."
+    "a": "Local inference runs on your machine, and a local API on port 11434 serves it to other apps. Cloud models and web search are optional; disable cloud features if you want local-only inference."
    },
    {
     "q": "What will I maintain?",

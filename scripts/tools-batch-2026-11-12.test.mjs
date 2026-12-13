@@ -50,7 +50,7 @@ test('release records are present with the stated check date',()=>{
  assert.equal(releases['TechnitiumSoftware/DnsServer'].version,'v15.6.2');
  assert.equal(releases['AnalogJ/scrutiny'].version,'v0.10.0');
  assert.equal(releases['cryptpad/cryptpad'].version,'2026.10.2');
- assert.equal(releases['ollama/ollama'].version,'v0.40.21');
+ assert.equal(releases['ollama/ollama'].version,'v0.40.22');
  assert.equal(releases['9001/copyparty'].version,'v1.20.29');
  assert.equal(releases['warp-tech/warpgate'].version,'v0.32.0');
  assert.match(releases['warp-tech/warpgate'].changelog,/Post-quantum/);
