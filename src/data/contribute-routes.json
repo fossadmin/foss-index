@@ -2076,5 +2076,45 @@
     "note": "Bug reports and feature requests."
    }
   ]
+ },
+ "tools/opencode": {
+  "checkedOn": "December 12, 2026",
+  "routes": [
+   {
+    "label": "Report an issue",
+    "href": "https://github.com/anomalyco/opencode/issues",
+    "note": "Official issue tracker. Remove keys and private project data from any report."
+   }
+  ]
+ },
+ "tools/pi-coding-agent": {
+  "checkedOn": "December 12, 2026",
+  "routes": [
+   {
+    "label": "Report an issue",
+    "href": "https://github.com/earendil-works/pi/issues",
+    "note": "Official issue tracker. Remove keys and private project data from any report."
+   }
+  ]
+ },
+ "tools/hermes-agent": {
+  "checkedOn": "December 12, 2026",
+  "routes": [
+   {
+    "label": "Report an issue",
+    "href": "https://github.com/NousResearch/hermes-agent/issues",
+    "note": "Official issue tracker. Remove keys and private project data from any report."
+   }
+  ]
+ },
+ "tools/llama-cpp": {
+  "checkedOn": "December 13, 2026",
+  "routes": [
+   {
+    "label": "Report an issue",
+    "href": "https://github.com/ggml-org/llama.cpp/issues",
+    "note": "Official issue tracker."
+   }
+  ]
  }
 }

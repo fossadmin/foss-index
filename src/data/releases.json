@@ -1091,5 +1091,29 @@
     "date": "2026-12-11T08:20:58Z",
     "url": "https://github.com/Telemetry-Tracker/telemetry-tracker/releases/tag/v1.22.42",
     "changelog": "This release adds app and event selection for custom alerts and updates the Next.js instrumentation troubleshooting guide."
+  },
+  "anomalyco/opencode": {
+    "version": "v2.5.1",
+    "date": "2026-12-09T20:39:51Z",
+    "url": "https://github.com/anomalyco/opencode/releases/tag/v2.5.1",
+    "license": "MIT"
+  },
+  "earendil-works/pi": {
+    "version": "v1.10.0",
+    "date": "2026-12-11T22:48:19Z",
+    "url": "https://github.com/earendil-works/pi/releases/tag/v1.10.0",
+    "license": "MIT"
+  },
+  "NousResearch/hermes-agent": {
+    "version": "v1.0.2",
+    "date": "2026-12-11T08:05:57Z",
+    "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.2",
+    "license": "MIT"
+  },
+  "ggml-org/llama.cpp": {
+    "version": "v1.1.1",
+    "date": "2026-12-04T08:21:49Z",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1",
+    "license": "MIT"
   }
 }
