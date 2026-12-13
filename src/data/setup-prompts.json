@@ -1607,5 +1607,45 @@
       }
     },
     "cls": "server"
+  },
+  "tools/opencode": {
+    "purpose": "An AI coding agent for reading and working on projects from a terminal or desktop app, with your choice of model provider.",
+    "checkedOn": "2026-12-12",
+    "methods": {
+      "Official downloads": {
+        "verify": "Use a disposable project with no secrets and a model you intentionally configured. Do not connect a hosted provider without approval."
+      }
+    },
+    "cls": "desktop"
+  },
+  "tools/pi-coding-agent": {
+    "purpose": "A terminal coding agent with extensions and selectable local or hosted models.",
+    "checkedOn": "2026-12-12",
+    "methods": {
+      "Release download or npm": {
+        "verify": "Use a disposable project with no secrets and a model you intentionally configured. Do not connect a hosted provider without approval."
+      }
+    },
+    "cls": "desktop"
+  },
+  "tools/hermes-agent": {
+    "purpose": "A self-managed AI assistant with a terminal interface, local-model connections and optional messaging integrations.",
+    "checkedOn": "2026-12-12",
+    "methods": {
+      "Official installer": {
+        "verify": "Use a disposable project with no secrets and a model you intentionally configured. Do not connect a hosted provider without approval."
+      }
+    },
+    "cls": "desktop"
+  },
+  "tools/llama-cpp": {
+    "purpose": "Run a compatible GGUF model locally.",
+    "checkedOn": "2026-12-13",
+    "methods": {
+      "Prebuilt packages": {
+        "verify": "Use a small GGUF file with known provenance and keep the optional local server bound to localhost."
+      }
+    },
+    "cls": "desktop"
   }
 }

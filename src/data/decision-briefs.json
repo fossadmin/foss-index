@@ -3789,5 +3789,81 @@
   ],
   "checkedOn": "December 9, 2026",
   "installSource": "https://github.com/Telemetry-Tracker/telemetry-tracker/blob/HEAD/DEPLOYMENT.md"
+ },
+ "tools/opencode": {
+  "heading": "Ask about a codebase from a terminal or desktop app using a model you choose.",
+  "qas": [
+   {
+    "q": "Which package?",
+    "a": "Download the CLI archive for your operating system from the official release page, or use the official desktop download. Put the CLI on your PATH and start opencode in a small test project."
+   },
+   {
+    "q": "Do I need a hosted model?",
+    "a": "OpenCode needs a compatible model. Local inference can avoid sending prompts to a hosted model; that is not a promise that the entire app makes no network requests."
+   },
+   {
+    "q": "How should I try it?",
+    "a": "For a local model, start Ollama first and select an available model in OpenCode. Before you point it at real work, review its permissions and try a read-only explanation task in a disposable checkout. Review diffs before using any suggested edit."
+   }
+  ],
+  "checkedOn": "December 12, 2026",
+  "installSource": "https://opencode.ai/docs/"
+ },
+ "tools/pi-coding-agent": {
+  "heading": "Work on a project from a terminal and add only the extensions you need.",
+  "qas": [
+   {
+    "q": "Which package?",
+    "a": "Use the official release archive for your operating system. Alternatively, with Node.js 22.19 or newer, upstream documents npm install -g --ignore-scripts @earendil-works/pi-coding-agent. Start pi in a small test project."
+   },
+   {
+    "q": "Do I need a hosted model?",
+    "a": "A compatible model is required. Hosted models may charge and receive project context. A local endpoint keeps model calls on the chosen infrastructure, but optional extensions may make their own requests."
+   },
+   {
+    "q": "How should I try it?",
+    "a": "Choose a model with /model. For a local compatible endpoint, follow the models guide; use /login only for a provider you intend to connect. Start in a disposable checkout without secrets and review any proposed changes before keeping them."
+   }
+  ],
+  "checkedOn": "December 12, 2026",
+  "installSource": "https://github.com/earendil-works/pi/tree/main/packages/coding-agent"
+ },
+ "tools/hermes-agent": {
+  "heading": "Run a personal assistant on your own machine and choose which models and tools it can use.",
+  "qas": [
+   {
+    "q": "Which package?",
+    "a": "Follow the official installer guide for your operating system. On Linux or macOS, download and inspect the source installer before running it. On Windows follow the official Windows section. Start hermes after setup, and use hermes model to choose the provider and model you intend to use."
+   },
+   {
+    "q": "Do I need a hosted model?",
+    "a": "A compatible model is required. The core can run with a local endpoint; optional gateway or hosted provider connections are separate. This listing does not treat messaging services as native clients."
+   },
+   {
+    "q": "How should I try it?",
+    "a": "Use a dedicated non-admin account or a test environment without secrets. Start with terminal chat and no messaging gateway, scheduled jobs or shell access enabled. Review the enabled tools in hermes tools before giving it access to real work."
+   }
+  ],
+  "checkedOn": "December 12, 2026",
+  "installSource": "https://hermesagent.com/docs/getting-started/installation"
+ },
+ "tools/llama-cpp": {
+  "heading": "Run a GGUF model on hardware you control.",
+  "qas": [
+   {
+    "q": "Which package?",
+    "a": "Choose a prebuilt package for your OS and hardware. The install guide covers Windows, macOS and Linux."
+   },
+   {
+    "q": "Does it need a hosted model?",
+    "a": "A compatible local GGUF file can run without a publisher account or hosted model endpoint. Weights have their own license."
+   },
+   {
+    "q": "How should I try it?",
+    "a": "Start with a small GGUF file you trust and keep the optional local server bound to localhost."
+   }
+  ],
+  "checkedOn": "December 13, 2026",
+  "installSource": "https://github.com/ggml-org/llama.cpp/blob/v1.1.1/docs/install.md"
  }
 }

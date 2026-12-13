@@ -3373,5 +3373,89 @@
     ],
     "note": "The server runs three containers (Postgres, API, dashboard). Your apps send data with the project's SDKs for JavaScript, Node, Next.js and React Native, which are separate npm packages we did not check.",
     "details": "There is also a paid hosted service at telemetry-tracker.com. The project publishes no prebuilt Docker images, so the first start builds them."
+  },
+  "tools/opencode": {
+    "checkedOn": "2026-12-12",
+    "platforms": [
+      {
+        "name": "Linux",
+        "kind": "CLI and desktop packages",
+        "url": "https://github.com/anomalyco/opencode/releases/tag/v2.5.1"
+      },
+      {
+        "name": "macOS",
+        "kind": "CLI and desktop packages",
+        "url": "https://github.com/anomalyco/opencode/releases/tag/v2.5.1"
+      },
+      {
+        "name": "Windows",
+        "kind": "CLI and desktop packages",
+        "url": "https://github.com/anomalyco/opencode/releases/tag/v2.5.1"
+      }
+    ],
+    "note": "OpenCode needs a compatible model. Local inference can avoid sending prompts to a hosted model; that is not a promise that the entire app makes no network requests."
+  },
+  "tools/pi-coding-agent": {
+    "checkedOn": "2026-12-12",
+    "platforms": [
+      {
+        "name": "Linux",
+        "kind": "Terminal CLI, x64 or ARM64",
+        "url": "https://github.com/earendil-works/pi/releases/tag/v1.10.0"
+      },
+      {
+        "name": "macOS",
+        "kind": "Terminal CLI, Intel or Apple silicon",
+        "url": "https://github.com/earendil-works/pi/releases/tag/v1.10.0"
+      },
+      {
+        "name": "Windows",
+        "kind": "Terminal CLI, x64 or ARM64",
+        "url": "https://github.com/earendil-works/pi/releases/tag/v1.10.0"
+      }
+    ],
+    "note": "A compatible model is required. Hosted models may charge and receive project context. A local endpoint keeps model calls on the chosen infrastructure, but optional extensions may make their own requests."
+  },
+  "tools/hermes-agent": {
+    "checkedOn": "2026-12-12",
+    "platforms": [
+      {
+        "name": "Linux",
+        "kind": "Source installer and CLI",
+        "url": "https://hermesagent.com/docs/getting-started/installation"
+      },
+      {
+        "name": "macOS",
+        "kind": "Source installer and CLI; desktop has separate requirements",
+        "url": "https://hermesagent.com/docs/getting-started/installation"
+      },
+      {
+        "name": "Windows",
+        "kind": "Official Windows setup; desktop has separate requirements",
+        "url": "https://hermesagent.com/docs/getting-started/installation"
+      }
+    ],
+    "note": "A compatible model is required. The core can run with a local endpoint; optional gateway or hosted provider connections are separate. This listing does not treat messaging services as native clients."
+  },
+  "tools/llama-cpp": {
+    "checkedOn": "2026-12-13",
+    "platforms": [
+      {
+        "name": "Linux",
+        "kind": "Prebuilt packages",
+        "url": "https://github.com/ggml-org/llama.cpp/blob/v1.1.1/docs/install.md"
+      },
+      {
+        "name": "macOS",
+        "kind": "Prebuilt packages",
+        "url": "https://github.com/ggml-org/llama.cpp/blob/v1.1.1/docs/install.md"
+      },
+      {
+        "name": "Windows",
+        "kind": "Prebuilt packages",
+        "url": "https://github.com/ggml-org/llama.cpp/blob/v1.1.1/docs/install.md"
+      }
+    ],
+    "note": "Choose a CPU or supported GPU build and a GGUF model that fits your RAM or VRAM."
   }
 }
