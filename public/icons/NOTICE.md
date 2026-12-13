@@ -807,3 +807,48 @@ The official writing-about page asks for advance contact for logos and other vis
 - Project: Telemetry Tracker (github.com/Telemetry-Tracker/telemetry-tracker)
 - Source: apps/dashboard/public/icon.svg in the repository (MIT code license); the name and logo are trademarks of Tacko, per the project's TRADEMARK.md
 - Changes: none (SVG as shipped)
+
+## bleachbit.svg
+- Project: BleachBit
+- Project reference: https://github.com/bleachbit/bleachbit
+- Original icon source and asset-specific reuse terms are not recorded here. The project reference is not the original asset link.
+
+## codex-quota-overlay.svg
+- Project: Codex Quota Overlay
+- Project reference: https://github.com/cpys/codex-quota-overlay
+- Original icon source and asset-specific reuse terms are not recorded here. The project reference is not the original asset link.
+
+## fcaptcha.svg
+- Project: FCaptcha
+- Project reference: https://github.com/WebDecoy/FCaptcha
+- Original icon source and asset-specific reuse terms are not recorded here. The project reference is not the original asset link.
+
+## lumi-eggcracker.svg
+- Project: Lumi Eggcracker
+- Project reference: https://github.com/noqt/Lumi-Eggcracker
+- Original icon source and asset-specific reuse terms are not recorded here. The project reference is not the original asset link.
+
+## malguard-core.svg
+- Project: MalGuard Core
+- Project reference: https://github.com/MalGuard/malguard-core
+- Original icon source and asset-specific reuse terms are not recorded here. The project reference is not the original asset link.
+
+## theoremos.svg
+- Project: TheoremOS
+- Project reference: https://github.com/HuggingMath/theorem-os-harness
+- Original icon source and asset-specific reuse terms are not recorded here. The project reference is not the original asset link.
+
+## treseko-community.svg
+- Project: Treseko Community
+- Project reference: https://github.com/treseko/treseko-platform
+- Original icon source and asset-specific reuse terms are not recorded here. The project reference is not the original asset link.
+
+## webdecoy-node.svg
+- Project: WebDecoy Node SDK
+- Project reference: https://github.com/WebDecoy/node
+- Original icon source and asset-specific reuse terms are not recorded here. The project reference is not the original asset link.
+
+## whisper-web.svg
+- Project: Whisper Web
+- Project reference: https://github.com/whisper-web-online/whisper-web
+- Original icon source and asset-specific reuse terms are not recorded here. The project reference is not the original asset link.

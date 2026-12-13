@@ -865,3 +865,60 @@ Pi-hole's screenshot still needs a supported replacement or permission. The Comm
 - Project: Telemetry Tracker
 - Source: apps/dashboard/public/screenshot-dashboard-light.png in the repository (MIT code license), the project's own marketing screenshot
 - Changes: none beyond WebP conversion.
+
+## bleachbit.webp
+- Project: BleachBit
+- Credit: BleachBit project.
+- Source: https://docs.bleachbit.org/images/bleachbit_5_1_1_main_window_windows_11.png
+- License recorded in the listing: GPL-3.0.
+- Version shown: 5.1.1.
+
+## codex-quota-overlay.webp
+- Project: Codex Quota Overlay
+- Credit: Codex Quota Overlay.
+- Source: https://github.com/cpys/codex-quota-overlay/blob/337bab9af5c813175e8f7f6508a675a1a4f78b19/docs/images/preview.png
+- License recorded in the listing: MIT.
+
+## fcaptcha.webp
+- Project: FCaptcha
+- Credit: FOSS Index capture.
+- Project reference: https://github.com/WebDecoy/FCaptcha
+- Capture details are in the listing caption.
+- Version shown: v1.53.0.
+
+## lumi-eggcracker.webp
+- Project: Lumi Eggcracker
+- Credit: FOSS Index capture.
+- Source: https://noqt.no-qt.chatgpt.site/products/eggcracker/demo#outcome-heading
+- Version shown: 1.0.10.
+
+## malguard-core.webp
+- Project: MalGuard Core
+- Credit: FOSS Index capture.
+- Source: https://malguard.site/tools.html
+
+## theoremos.webp
+- Project: TheoremOS
+- Credit: FOSS Index capture.
+- Source: https://app.theoremos.top/practice.html?lang=en
+- Version shown: 0.1.0.
+
+## treseko-community.webp
+- Project: Treseko Community
+- Credit: Treseko.
+- Source: https://github.com/treseko/treseko-platform/blob/d754425f4555db6bea9a6e67b76e91b604e97e49/screenshots/dashboard.png
+- License recorded in the listing: AGPL-3.0-or-later.
+
+## webdecoy-node.webp
+- Project: WebDecoy Node SDK
+- Credit: FOSS Index capture.
+- Project reference: https://github.com/WebDecoy/node
+- Capture details are in the listing caption.
+- Version shown: v0.34.0.
+
+## whisper-web.webp
+- Project: Whisper Web
+- Credit: FOSS Index capture.
+- Project reference: https://github.com/whisper-web-online/whisper-web
+- Capture details are in the listing caption.
+- Version shown: 0.1.0.

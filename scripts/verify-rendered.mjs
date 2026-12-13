@@ -26,6 +26,8 @@ const frontmatter = slug => {
 };
 
 const fails = [];
+const creditsHtml = read('dist/credits/index.html');
+const creditIds = new Set([...creditsHtml.matchAll(/id="(tool-[^"]+)"/g)].map(match => match[1]));
 const catById = {};
 for (const id of Object.keys(support)) catById[id] = frontmatter(id.replace('tools/', '')).category;
 for (const id of Object.keys(support)) {
@@ -34,6 +36,12 @@ for (const id of Object.keys(support)) {
  if (!fs.existsSync(new URL('../'+path, import.meta.url))) { fails.push(slug+': page missing from dist'); continue; }
  const html = read(path);
  const rec = support[id], fm = frontmatter(slug), at = s => html.indexOf(s);
+
+ // Every detail-page credit link must have a service heading on the credits page.
+ for (const link of html.matchAll(/href="[^"#]*credits\/#(tool-[^"]+)"/g)) {
+  if (!creditIds.has(link[1])) fails.push(slug+': image-credit destination missing: '+link[1]);
+ }
+
 
  // Release block: present exactly when the release data has a version
  const repoKey = fm.repository.replace(/^https?:\/\//, '').replace(/^github\.com\//, '');
