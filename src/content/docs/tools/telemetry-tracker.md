@@ -51,8 +51,9 @@ the hosted API unless you set `baseApiUrl`.
 **How it is written.** The repository's contributor list includes coding-agent
 accounts (cursoragent and cursor[bot]) next to the main maintainer, and the
 contributing guide describes AI code review with Cursor Bugbot. Treat it as a
-young project: the repository was created in March 2026, the latest release is
-v1.22.41 (December 5, 2026), it has about 35 stars and many open issues.
+young project: the repository was created in March 2026, the release recorded here is
+[v1.22.42](https://github.com/Telemetry-Tracker/telemetry-tracker/releases/tag/v1.22.42)
+(December 11, 2026).
 
 ## Quick start
 

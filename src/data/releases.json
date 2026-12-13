@@ -1086,6 +1086,10 @@
     "license": "AGPL-3.0"
   },
   "Telemetry-Tracker/telemetry-tracker": {
-    "license": "MIT"
+    "license": "MIT",
+    "version": "v1.22.42",
+    "date": "2026-12-11T08:20:58Z",
+    "url": "https://github.com/Telemetry-Tracker/telemetry-tracker/releases/tag/v1.22.42",
+    "changelog": "This release adds app and event selection for custom alerts and updates the Next.js instrumentation troubleshooting guide."
   }
 }
