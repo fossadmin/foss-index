@@ -3457,5 +3457,26 @@
       }
     ],
     "note": "Choose a CPU or supported GPU build and a GGUF model that fits your RAM or VRAM."
+  },
+  "tools/pagekin": {
+    "checkedOn": "2026-12-13",
+    "platforms": [
+      {
+        "name": "Linux",
+        "kind": "Ubuntu 24.04 x64 preview",
+        "url": "https://github.com/EthanYoQ/Pagekin/releases/tag/v1.5.6"
+      },
+      {
+        "name": "macOS",
+        "kind": "Intel and Apple Silicon",
+        "url": "https://github.com/EthanYoQ/Pagekin/releases/tag/v1.5.6"
+      },
+      {
+        "name": "Windows",
+        "kind": "x64",
+        "url": "https://github.com/EthanYoQ/Pagekin/releases/tag/v1.5.6"
+      }
+    ],
+    "note": "Use the official package. Linux x64 is an Ubuntu 24.04 preview. Windows is unsigned; macOS uses ad hoc signing without notarization."
   }
 }

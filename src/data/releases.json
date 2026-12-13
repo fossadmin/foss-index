@@ -1115,5 +1115,10 @@
     "date": "2026-12-04T08:21:49Z",
     "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1",
     "license": "MIT"
+  },
+  "EthanYoQ/Pagekin": {
+    "version": "v1.5.6",
+    "url": "https://github.com/EthanYoQ/Pagekin/releases/tag/v1.5.6",
+    "license": "GPL-3.0"
   }
 }

@@ -2116,5 +2116,15 @@
     "note": "Official issue tracker."
    }
   ]
+ },
+ "tools/pagekin": {
+  "checkedOn": "December 13, 2026",
+  "routes": [
+   {
+    "label": "Report an issue",
+    "href": "https://github.com/EthanYoQ/Pagekin/issues",
+    "note": "Use a synthetic example instead of attaching a real manuscript."
+   }
+  ]
  }
 }

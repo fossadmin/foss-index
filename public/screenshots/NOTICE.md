@@ -922,3 +922,8 @@ Pi-hole's screenshot still needs a supported replacement or permission. The Comm
 - Project reference: https://github.com/whisper-web-online/whisper-web
 - Capture details are in the listing caption.
 - Version shown: 0.1.0.
+
+## pagekin.webp
+- Project: Pagekin
+- Source: FOSS Index capture of the official v1.5.6 Linux preview, with a synthetic book and no model connected.
+- Changes: recompressed to WebP.
