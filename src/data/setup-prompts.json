@@ -1647,5 +1647,15 @@
       }
     },
     "cls": "desktop"
+  },
+  "tools/pagekin": {
+    "purpose": "Set up a scratch book locally.",
+    "checkedOn": "2026-12-13",
+    "methods": {
+      "Desktop downloads": {
+        "verify": "Create a scratch book without connecting an account or model."
+      }
+    },
+    "cls": "desktop"
   }
 }

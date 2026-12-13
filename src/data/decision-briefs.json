@@ -3865,5 +3865,24 @@
   ],
   "checkedOn": "December 13, 2026",
   "installSource": "https://github.com/ggml-org/llama.cpp/blob/v1.1.1/docs/install.md"
+ },
+ "tools/pagekin": {
+  "heading": "Set up a book and track its plan in a desktop workspace.",
+  "qas": [
+   {
+    "q": "Which package?",
+    "a": "Use the official package. Linux x64 is an Ubuntu 24.04 preview. Windows is unsigned; macOS uses ad hoc signing without notarization."
+   },
+   {
+    "q": "What works without a model?",
+    "a": "We created a scratch book and verified a local save with no account, model or network access. AI-assisted work was not tested."
+   },
+   {
+    "q": "What happens if I connect a hosted model?",
+    "a": "Your chosen provider may receive manuscript context and charge for use. A compatible local model is a separate option."
+   }
+  ],
+  "checkedOn": "December 13, 2026",
+  "installSource": "https://github.com/EthanYoQ/Pagekin/releases/tag/v1.5.6"
  }
 }
