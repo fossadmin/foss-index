@@ -1,19 +1,15 @@
 {
-  "week": "2026-W49",
+  "week": "2026-W50",
   "picks": [
-    "tools/obs-studio",
-    "tools/syncthing"
+    "tools/paperless-ngx",
+    "tools/kopia"
   ],
-  "random": "tools/beancount",
+  "random": "tools/penpot",
   "draw": "Deterministic weekly draw: sha256('foss-index-featured:'+week) over eligible listing ids (all tools minus that week's picks), first 8 hex digits modulo count, sorted id list. Re-run each week, excluding recent features.",
   "previous": [
-    "tools/immich",
-    "tools/vaultwarden",
-    "tools/fava"
+    "tools/obs-studio",
+    "tools/syncthing",
+    "tools/beancount"
   ],
-  "next": [
-    "tools/paperless-ngx",
-    "tools/kopia",
-    "tools/penpot"
-  ]
+  "next": []
 }
