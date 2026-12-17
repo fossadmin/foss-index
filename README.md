@@ -107,6 +107,9 @@ Copy any file in `src/content/docs/tools/`, fill in the frontmatter, then run
 typographic identifier, not an official logo). Category pages and counts come
 from the frontmatter, and missing metadata fails the build.
 
+Projects must be **at least 90 days old** before you suggest them. We look for a
+public history of releases or commits.
+
 To suggest a tool, open the [Submit a tool issue form](https://github.com/fossadmin/foss-index/issues/new?template=submit-a-tool.yml). The [Submit page](https://fossindex.org/submit/) lists what to include and [what we list, and what we pass on](https://fossindex.org/submit/#what-we-list-and-what-we-pass-on).
 
 Listed projects can show a badge: see the [listing badge page](https://fossindex.org/badge/).
