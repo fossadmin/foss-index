@@ -111,6 +111,13 @@ publishes proof of reserves. It is a commercial service, not open source.
 A bitcoin buying app that supports one-time buys, target orders and
 recurring purchases. It is a commercial service, not open source.
 
+## Training and certifications
+
+<h3 id="linux-foundation"><a href="https://www.awin1.com/cread.php?awinmid=85919&amp;awinaffid=3171678">The Linux Foundation</a> (affiliate link)</h3>
+
+Courses and certification exams for Linux system administration,
+Kubernetes and other open-source technologies.
+
 ## How we pick, and how we get paid
 
 - We list options on merit. Within each group, entries are in alphabetical order.
