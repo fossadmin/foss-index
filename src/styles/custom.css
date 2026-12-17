@@ -878,6 +878,20 @@ html.js .qs-jump {
   letter-spacing: -0.035em;
   margin: 32px 0 16px;
 }
+.prose .submission-age-notice {
+  background: var(--tint);
+  border-inline-start: 4px solid var(--mark);
+  border-radius: 4px;
+  padding: 18px 22px;
+}
+.prose .submission-age-notice h2 {
+  font: 600 clamp(20px, 4vw, 26px)/1.2 Inter, system-ui, sans-serif;
+  letter-spacing: 0.015em;
+  margin: 0;
+}
+.prose .submission-age-notice p {
+  margin: 6px 0 0;
+}
 .prose h3 {
   margin-top: 24px;
 }
