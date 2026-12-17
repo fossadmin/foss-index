@@ -3,6 +3,11 @@ title: Submit a tool
 description: Suggest an open-source tool for the index. A person reviews every submission before anything is listed.
 ---
 
+<section class="submission-age-notice" aria-labelledby="submission-age-heading">
+  <h2 id="submission-age-heading">90 DAYS MINIMUM</h2>
+  <p><strong>Do not submit a project until it is at least 90 days old.</strong> We look for a public history of releases or commits.</p>
+</section>
+
 Know a tool that belongs here? Suggestions are welcome. The index is
 hand-curated on purpose, so nothing is listed automatically: a
 person reviews each submission first. We aim to review suggestions
@@ -13,10 +18,6 @@ weekly. Inclusion isn't guaranteed.
 We list open-source tools that people can actually use and trust. Here is
 what we look for:
 
-- **It is not brand new.** We don't list projects that are brand new. A
-  project should be at least 90 days old, with some public history of
-  releases or commits, before we consider it. If yours is younger, we're
-  happy to look again later.
 - **It is still being worked on.** We list projects that were updated in the
   last 6 months, with a commit or a release.
 - **It works on its own.** A tool for a closed product, such as a plugin
