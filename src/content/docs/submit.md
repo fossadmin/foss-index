@@ -8,10 +8,7 @@ description: Suggest an open-source tool for the index. A person reviews every s
   <p><strong>Do not submit a project until it is at least 90 days old.</strong> We look for a public history of releases or commits.</p>
 </section>
 
-Suggest an established open-source tool you actually use, not your own
-project. If you want to promote your own project, see our
-[sponsorship plans](/sponsor/). Sponsorship isn't open yet and can't buy
-a listing.
+Suggest an established open-source tool you actually use. If it's your own project, it clears the same bar as everything else.
 
 The index is hand-curated on purpose, so nothing is listed automatically: a
 person reviews each submission first. We aim to review suggestions

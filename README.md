@@ -107,9 +107,7 @@ Copy any file in `src/content/docs/tools/`, fill in the frontmatter, then run
 typographic identifier, not an official logo). Category pages and counts come
 from the frontmatter, and missing metadata fails the build.
 
-Suggest an established open-source tool you actually use, not your own project.
-If you want to promote your own project, see our [sponsorship plans](https://fossindex.org/sponsor/).
-Sponsorship isn't open yet and can't buy a listing.
+Suggest an established open-source tool you actually use. If it's your own project, it clears the same bar as everything else.
 
 Projects must be **at least 90 days old** before you suggest them. We look for a
 public history of releases or commits.
