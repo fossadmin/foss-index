@@ -1120,5 +1120,110 @@
     "version": "v1.5.6",
     "url": "https://github.com/EthanYoQ/Pagekin/releases/tag/v1.5.6",
     "license": "GPL-3.0"
+  },
+  "rpscripts/fivem-fxmanifest-lint": {
+    "version": "v2.0.0",
+    "date": "2026-08-29T06:52:59Z",
+    "url": "https://github.com/rpScripts/fivem-fxmanifest-lint/releases/tag/v2.0.0",
+    "changelog": "Versioned rule IDs, JSON output and dependency-free Python 3.10+ support. See the release notes for the full changes.",
+    "license": "MIT"
+  },
+  "integry/propr": {
+    "version": "v0.9.4",
+    "date": "2026-12-02T00:43:33Z",
+    "url": "https://github.com/integry/propr/releases/tag/v0.9.4",
+    "changelog": "",
+    "license": "Apache-2.0"
+  },
+  "nks-hub/webdev-console": {
+    "version": "v0.5.11",
+    "date": "2026-11-24T13:46:33Z",
+    "url": "https://github.com/nks-hub/webdev-console/releases/tag/v0.5.11",
+    "changelog": "",
+    "license": "MIT"
+  },
+  "nks-hub/netwatch": {
+    "version": "v1.0.0",
+    "date": "2026-06-07T23:18:44Z",
+    "url": "https://github.com/nks-hub/netwatch/releases/tag/v1.0.0",
+    "changelog": "",
+    "license": "MIT"
+  },
+  "bitmatchapp/bitmatch": {
+    "version": "v0.3.2",
+    "date": "2026-12-14T19:26:38Z",
+    "url": "https://github.com/BitmatchApp/Bitmatch/releases/tag/v0.3.2",
+    "changelog": "On Mac, the Dock keeps a warning visible when a different card with the same name verifies. Ejecting a verified card retains a record of what was checked without granting fresh erase clearance. History preserves the original checksum warning if an automatic re-copy stops.",
+    "license": "MIT"
+  },
+  "qinojs/cms": {
+    "version": "v0.8.0",
+    "date": "2026-12-16T19:49:18Z",
+    "url": "https://github.com/qinojs/qino/releases/tag/v0.8.0",
+    "changelog": "Qino CMS ships in the Qino core package. The v0.8.0 release links to the full change list from v0.7.10.",
+    "license": "MIT"
+  },
+  "canonry/canonry": {
+    "version": "v7.200.0",
+    "date": "2026-12-19T21:55:27Z",
+    "url": "https://github.com/Canonry/canonry/releases/tag/v7.200.0",
+    "changelog": "",
+    "license": "MIT"
+  },
+  "agit8or1/clientst0r": {
+    "version": "v3.17.913",
+    "date": "2026-12-20T20:32:29Z",
+    "url": "https://github.com/agit8or1/clientst0r/releases/tag/v3.17.913",
+    "changelog": "",
+    "license": "MIT"
+  },
+  "agit8or1/st0r": {
+    "version": "v3.2.162",
+    "date": "2026-12-18T22:36:16Z",
+    "url": "https://github.com/agit8or1/St0r/releases/tag/v3.2.162",
+    "changelog": "",
+    "license": "MIT"
+  },
+  "yambn/buildlume": {
+    "version": "v1.10.0",
+    "date": "2026-12-16T07:18:15Z",
+    "url": "https://github.com/YamBN/Buildlume/releases/tag/v1.10.0",
+    "changelog": "",
+    "license": "MIT"
+  },
+  "rajudandigam/agent-inspect": {
+    "version": "6.31.52",
+    "date": "2026-12-18T22:53:58.437Z",
+    "url": "https://www.npmjs.com/package/agent-inspect/v/6.31.52",
+    "changelog": "",
+    "license": "MIT"
+  },
+  "agit8or1/opnmgr": {
+    "version": "v3.81.3",
+    "date": "2026-11-12T03:48:58Z",
+    "url": "https://github.com/agit8or1/OPNMGR/releases/tag/v3.81.3",
+    "changelog": "Security hardening for firewall input, agent updates, login and enrollment. Agent v1.8.2 is unchanged. Existing installs should review the host-side changes in the upstream upgrade notes.",
+    "license": "MIT"
+  },
+  "agit8or1/rem0te": {
+    "version": "v0.191.2",
+    "date": "2026-12-11T17:04:21Z",
+    "url": "https://github.com/agit8or1/rem0te/releases/tag/v0.191.2",
+    "changelog": "Documentation-only release: the README, comparison and demo gallery were updated. No changes to the API, console, agents or signer.",
+    "license": "MIT"
+  },
+  "edgedepthhq/edgedepth-terminal": {
+    "version": "v0.6.0",
+    "date": "2026-12-19T01:02:02Z",
+    "url": "https://github.com/edgedepthhq/edgedepth-terminal/releases/tag/v0.6.0",
+    "changelog": "Replay candles now follow the playhead and use the trades seen so far. Live charts request missed candles after a reconnect or switch back from replay, subject to feed coverage. Existing packs and feeds remain usable.",
+    "license": "AGPL-3.0"
+  },
+  "orbi-build/orbi": {
+    "version": "v0.7.93",
+    "date": "2026-12-18T12:32:01Z",
+    "url": "https://github.com/orbi-build/orbi/releases/tag/v0.7.93",
+    "changelog": "Fixes a setup traceback when input ends at the suggestion prompt.",
+    "license": "AGPL-3.0"
   }
 }

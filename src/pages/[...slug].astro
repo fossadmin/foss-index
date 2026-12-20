@@ -76,7 +76,7 @@ const links = [
       ? <>Rendered terminal output of {shot.credit}{shot.version ? ` ${shot.version}` : ''}, not a literal screen capture. {shot.captionNote}</>
       : shot.own
       ? <>Our own screenshot of {shot.credit}{shot.version ? ` ${shot.version}` : ''}. {shot.captionNote ?? "Empty default state, not a production setup."}</>
-      : <>Official screenshot from <a href={shot.sourceUrl}>{shot.credit} ↗</a>{shot.license ? <> ({shot.license})</> : null}. {shot.captionNote ?? 'Demo data.'}</>)}{data.icon && <> The tool icon is the project's own mark.</>} {preview && <>{preview.note} </>}<a href={serviceCreditHref}>Image credits</a>.</figcaption></figure>}
+      : <>Official screenshot from <a href={shot.sourceUrl}>{shot.credit} ↗</a>{shot.license ? <> ({shot.license})</> : null}. {shot.captionNote ?? 'Demo data.'}</>)}{data.icon && (data.iconOriginal ? <> The icon is an original FOSS Index illustration.</> : <> The tool icon is the project's own mark.</>)} {preview && <>{preview.note} </>}<a href={serviceCreditHref}>Image credits</a>.</figcaption></figure>}
     {!shot && data.icon && <p class="privacy-note"><a href={serviceCreditHref}>Image credits</a></p>}
     <div class="prose"><QuickStartPairing><Fragment slot="brief">{brief && <DecisionBrief {...brief} />}</Fragment><Content />{setupPromptList.map(p => <SetupPrompt {...p} />)}</QuickStartPairing></div>
     {tool && data.guides && data.guides.length > 0 && <section class="related-guides" aria-labelledby="guides-heading">

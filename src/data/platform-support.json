@@ -3478,5 +3478,299 @@
       }
     ],
     "note": "Use the official package. Linux x64 is an Ubuntu 24.04 preview. Windows is unsigned; macOS uses ad hoc signing without notarization."
+  },
+  "tools/fivem-fxmanifest-lint": {
+    "checkedOn": "2026-12-19",
+    "platforms": [
+      {
+        "name": "Linux",
+        "kind": "Python CLI (3.10+)",
+        "url": "https://github.com/rpScripts/fivem-fxmanifest-lint/releases/tag/v2.0.0"
+      }
+    ],
+    "note": "Tested on Linux. The upstream distribution is Python source, not an OS-specific installer. We did not test macOS or Windows."
+  },
+  "tools/agent-inspect": {
+    "checkedOn": "2026-12-19",
+    "platforms": [
+      {
+        "name": "Linux",
+        "kind": "Node.js CLI (20+)",
+        "url": "https://www.npmjs.com/package/agent-inspect/v/6.31.52"
+      }
+    ],
+    "note": "Published as a Node.js package. We verified the example on Linux with Node.js 22; not tested on macOS or Windows."
+  },
+  "tools/propr": {
+    "checkedOn": "2026-12-20",
+    "server": {
+      "label": "a self-hosted ProPR server",
+      "platforms": [
+        {
+          "name": "Linux",
+          "kind": "x86-64 Docker host",
+          "url": "https://docs.propr.dev/docs/operations/deployment"
+        }
+      ]
+    },
+    "clients": [
+      {
+        "name": "Web",
+        "kind": "Browser dashboard",
+        "url": "https://docs.propr.dev/docs/tutorials/setup-local"
+      }
+    ],
+    "note": "GitHub is required. Scope covers the stable self-hosted stack, not desktop previews or hosted relay services."
+  },
+  "tools/nks-webdev-console": {
+    "checkedOn": "2026-12-20",
+    "platforms": [
+      {
+        "name": "Linux",
+        "kind": "x86-64 AppImage",
+        "url": "https://github.com/nks-hub/webdev-console/releases/tag/v0.5.11"
+      },
+      {
+        "name": "macOS",
+        "kind": "Apple silicon DMG or ZIP",
+        "url": "https://github.com/nks-hub/webdev-console/releases/tag/v0.5.11"
+      },
+      {
+        "name": "Windows",
+        "kind": "x64 installer or portable app",
+        "url": "https://github.com/nks-hub/webdev-console/releases/tag/v0.5.11"
+      }
+    ],
+    "note": "The daemon is included in desktop packages. Optional runtime binaries are installed separately."
+  },
+  "tools/netwatch": {
+    "checkedOn": "2026-12-20",
+    "platforms": [
+      {
+        "name": "Windows",
+        "kind": "Portable console executable; Windows 10 or 11",
+        "url": "https://github.com/nks-hub/netwatch/releases/tag/v1.0.0"
+      }
+    ],
+    "note": "Windows network diagnostics only; no macOS or Linux release."
+  },
+  "tools/bitmatch": {
+    "checkedOn": "2026-12-20",
+    "platforms": [
+      {
+        "name": "macOS",
+        "kind": "Native app, Apple Silicon and Intel, macOS 15.5 or newer",
+        "url": "https://github.com/BitmatchApp/Bitmatch/blob/v0.3.2/README.md"
+      }
+    ],
+    "note": "Install the Mac app from the project release or its Homebrew tap."
+  },
+  "tools/qino-cms": {
+    "checkedOn": "2026-12-20",
+    "server": {
+      "label": "a self-hosted Qino CMS server",
+      "platforms": [
+        {
+          "name": "Linux",
+          "kind": "Node.js 26 and SQLite (starter)",
+          "url": "https://docs.qino.schwups.ch/en/docs/cms-starter/"
+        }
+      ]
+    },
+    "clients": [
+      {
+        "name": "Web",
+        "kind": "Browser-based editing and administration",
+        "url": "https://docs.qino.schwups.ch/en/docs/cms-starter/"
+      }
+    ],
+    "note": "The starter uses SQLite by default. The project also documents Bun and Deno routes."
+  },
+  "tools/canonry": {
+    "checkedOn": "2026-12-20",
+    "note": "Browser dashboard plus the cnry CLI. Install with a supported Node.js release and keep the database on a machine you control.",
+    "server": {
+      "label": "a self-hosted Canonry service",
+      "platforms": [
+        {
+          "name": "Linux",
+          "kind": "Node.js and SQLite; upstream CI on Ubuntu",
+          "url": "https://docs.canonry.ai/deployment/"
+        }
+      ]
+    },
+    "clients": [
+      {
+        "name": "Web",
+        "kind": "Browser interface",
+        "url": "https://docs.canonry.ai/deployment/"
+      }
+    ]
+  },
+  "tools/clientst0r": {
+    "checkedOn": "2026-12-20",
+    "note": "Use the browser interface for tickets and documentation. Integrations are separate from the core service desk.",
+    "server": {
+      "label": "a self-hosted Clientst0r server",
+      "platforms": [
+        {
+          "name": "Linux",
+          "kind": "Docker Compose; native Ubuntu or Debian also documented",
+          "url": "https://github.com/agit8or1/clientst0r/blob/v3.17.913/docs/docker.md"
+        }
+      ]
+    },
+    "clients": [
+      {
+        "name": "Web",
+        "kind": "Browser interface",
+        "url": "https://github.com/agit8or1/clientst0r/blob/v3.17.913/docs/docker.md"
+      }
+    ]
+  },
+  "tools/st0r": {
+    "checkedOn": "2026-12-20",
+    "note": "UrBackup supplies the backup engine; St0r supplies the management interface. Upstream documents UrBackup 2.5.x, tested with 2.5.38.",
+    "server": {
+      "label": "a St0r service on the same host as UrBackup Server",
+      "platforms": [
+        {
+          "name": "Linux",
+          "kind": "Ubuntu or Debian, on the UrBackup host",
+          "url": "https://github.com/agit8or1/St0r/blob/v3.2.162/docs/installation.md"
+        }
+      ]
+    },
+    "clients": [
+      {
+        "name": "Web",
+        "kind": "Browser interface",
+        "url": "https://github.com/agit8or1/St0r/blob/v3.2.162/docs/installation.md"
+      }
+    ]
+  },
+  "tools/buildlume": {
+    "checkedOn": "2026-12-20",
+    "note": "Requires full Xcode, not only command-line tools. iCloud Drive is optional; local output is supported.",
+    "platforms": [
+      {
+        "name": "macOS",
+        "kind": "macOS 13 or newer with full Xcode",
+        "url": "https://github.com/YamBN/Buildlume/tree/v1.10.0#readme"
+      }
+    ]
+  },
+  "tools/opnmanager": {
+    "checkedOn": "2026-12-20",
+    "server": {
+      "label": "a self-hosted OPNManager server",
+      "platforms": [
+        {
+          "name": "Linux",
+          "kind": "Ubuntu 22.04 LTS or newer",
+          "url": "https://github.com/agit8or1/OPNMGR/blob/v3.81.3/README.md#quick-start"
+        }
+      ]
+    },
+    "clients": [
+      {
+        "name": "Web",
+        "kind": "Management console",
+        "url": "https://github.com/agit8or1/OPNMGR/blob/v3.81.3/README.md#quick-start"
+      }
+    ],
+    "note": "The maintainer reports live validation on OPNsense 26.7. pfSense CE and Plus are lab and fixture only, and writes are lab-gated.",
+    "details": "The OPNsense agent runs on the managed firewall and checks in over outbound HTTPS. The web console and database run separately on the Linux manager."
+  },
+  "tools/rem0te": {
+    "checkedOn": "2026-12-20",
+    "server": {
+      "label": "a self-hosted Rem0te server",
+      "platforms": [
+        {
+          "name": "Linux",
+          "kind": "Ubuntu 22.04 LTS or Debian 12",
+          "url": "https://github.com/agit8or1/rem0te/blob/v0.191.2/docs/setup.md"
+        }
+      ]
+    },
+    "clients": [
+      {
+        "name": "Web",
+        "kind": "Technician console",
+        "url": "https://github.com/agit8or1/rem0te/blob/v0.191.2/docs/setup.md"
+      },
+      {
+        "name": "Windows",
+        "kind": "Windows 10/11 endpoint agent",
+        "url": "https://github.com/agit8or1/rem0te/blob/v0.191.2/docs/capabilities.md"
+      },
+      {
+        "name": "Linux",
+        "kind": "Read-only endpoint agent",
+        "url": "https://github.com/agit8or1/rem0te/blob/v0.191.2/docs/capabilities.md"
+      },
+      {
+        "name": "macOS",
+        "kind": "Read-only endpoint agent",
+        "url": "https://github.com/agit8or1/rem0te/blob/v0.191.2/docs/capabilities.md"
+      }
+    ],
+    "note": "Upstream reports four production Windows PCs. Most endpoint changes were tested in simulation or a Windows Server lab. Linux and macOS agents are read-only for management and have no real-host install evidence at this release.",
+    "details": "The desktop session uses a separate RustDesk client and self-hosted RustDesk OSS relay. An endpoint agent is not the remote desktop transport."
+  },
+  "tools/edgedepth-terminal": {
+    "checkedOn": "2026-12-20",
+    "server": {
+      "label": "a local or self-hosted terminal instance",
+      "platforms": [
+        {
+          "name": "Linux",
+          "kind": "Docker Compose, tested upstream",
+          "url": "https://github.com/edgedepthhq/edgedepth-terminal/blob/v0.6.0/docs/SETUP.md"
+        },
+        {
+          "name": "Windows",
+          "kind": "Docker Desktop with Linux containers, tested upstream",
+          "url": "https://github.com/edgedepthhq/edgedepth-terminal/blob/v0.6.0/docs/SETUP.md"
+        }
+      ]
+    },
+    "clients": [
+      {
+        "name": "Web",
+        "kind": "Chrome or Firefox",
+        "url": "https://github.com/edgedepthhq/edgedepth-terminal/blob/v0.6.0/docs/SETUP.md"
+      }
+    ],
+    "note": "No paid EdgeDepth account is needed for local replay or the community live gateway. Upstream documents a macOS Docker route but reports Compose testing on Linux and Windows only; Safari is unverified.",
+    "details": "The terminal runs as WebAssembly in the browser. Replay uses a compatible pack and does not need the live gateway. The optional live data path uses the separately licensed gateway, which connects to public exchange endpoints."
+  },
+  "tools/orbi": {
+    "checkedOn": "2026-12-20",
+    "server": {
+      "label": "a self-hosted Orbi runner",
+      "platforms": [
+        {
+          "name": "Linux",
+          "kind": "systemd user service",
+          "url": "https://docs.orbi.build/getting-started"
+        }
+      ]
+    },
+    "clients": [
+      {
+        "name": "Linux",
+        "kind": "Orbi command line",
+        "url": "https://docs.orbi.build/getting-started"
+      },
+      {
+        "name": "Web",
+        "kind": "GitHub issues and pull requests",
+        "url": "https://github.com/orbi-build/orbi/blob/v0.7.93/README.md"
+      }
+    ],
+    "note": "The runner is listed for Linux. Upstream documents macOS launchd but has not verified it on real hardware.",
+    "details": "GitHub is where you file issues and inspect pull requests, not an Orbi web console. The Linux runner also needs GitHub CLI, Pi and a working model provider. Orbi Cloud is optional."
   }
 }

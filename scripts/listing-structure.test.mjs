@@ -13,12 +13,12 @@ const prompts = JSON.parse(read('src/data/setup-prompts.json'));
 // terms require permission we do not have, so the listing shows NO icon and
 // no monogram - a real icon or nothing, never a substitute.
 const SOURCE_IMAGE_ONLY = new Set(['tools/opencode','tools/pi-coding-agent','tools/hermes-agent','tools/llama-cpp']);
-const NO_ICON = new Set(['tools/joplin','tools/dufs','tools/bootvine','tools/pagekin', ...SOURCE_IMAGE_ONLY]);
+const NO_ICON = new Set(['tools/joplin','tools/dufs','tools/bootvine','tools/pagekin','tools/bitmatch', ...SOURCE_IMAGE_ONLY]);
 const LEAD_INS = new Set(['Try it and keep a way out', 'License and what is bundled']);
 const FOLLOW_UPS = new Set(['First steps', 'First use', "Why it's listed", 'Support and contribute']);
 
 test('every listing carries the full section and data contract (templates/new-listing.md)', () => {
- assert.equal(files.length, 164);
+ assert.equal(files.length, 179);
  for (const f of files) {
   const slug = f.slice(0, -3), id = 'tools/'+slug;
   const text = read('src/content/docs/tools/'+f);

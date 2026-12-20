@@ -852,3 +852,96 @@ The official writing-about page asks for advance contact for logos and other vis
 - Project: Whisper Web
 - Project reference: https://github.com/whisper-web-online/whisper-web
 - Original icon source and asset-specific reuse terms are not recorded here. The project reference is not the original asset link.
+
+## fivem-fxmanifest-lint.svg
+- Project: fivem-fxmanifest-lint
+- Source: Original FOSS Index icon. Generic brackets and checkmark, not a FiveM or upstream logo.
+
+## agent-inspect.svg
+- Project: agent-inspect
+- Source: Original FOSS Index icon. Generic trace and magnifier, not an upstream logo.
+
+## propr.png
+- Project: ProPR
+- Source: https://raw.githubusercontent.com/integry/propr/v0.9.4/media/logo-only-large.png
+- Credit: ProPR
+- Terms: Publisher-provided material. No separate image licence claimed.
+- Changes: Resized or converted to PNG where needed. Identification only; the mark belongs to its publisher.
+
+## nks-webdev-console.png
+- Project: NKS WebDev Console
+- Source: https://raw.githubusercontent.com/nks-hub/webdev-console/v0.5.11/src/frontend/build/icon.png
+- Credit: NKS Hub
+- Terms: Publisher-provided material. No separate image licence claimed.
+- Changes: Resized or converted to PNG where needed. Identification only; the mark belongs to its publisher.
+
+## netwatch.png
+- Project: NetWatch
+- Source: https://katalog.nks-hub.cz/katalog-media/n5fcap7knfkqxdbfqfw53cweve
+- Credit: NKS Hub
+- Terms: Publisher-provided material. No separate image licence claimed.
+- Changes: Resized or converted to PNG where needed. Identification only; the mark belongs to its publisher.
+
+## BitMatch (icon not used)
+- Project: BitMatch
+- Official icon: https://bitmatchapp.github.io/assets/icon.png?v=032
+- Branding terms: https://github.com/BitmatchApp/Bitmatch/blob/v0.3.2/BRANDING.md
+- The project directs prospective users of its branding to get in touch. No icon or substitute mark is included.
+
+## qino-cms.svg
+- Project: Qino CMS
+- Source: https://raw.githubusercontent.com/qinojs/qino/v0.8.0/module/cms.layout.backend/pub/logo.svg
+- The project's mark is shown only to identify the project. No endorsement is implied. No separate artwork license is claimed; the MIT code license is not treated as a grant of rights in the mark.
+- Changes: none.
+
+## canonry.png
+- Project: Canonry
+- Source: https://raw.githubusercontent.com/Canonry/canonry/v7.200.0/apps/web/public/apple-touch-icon.png
+- Credit: Canonry
+- Terms: Publisher-provided artwork; no separate artwork license claimed.
+- Changes: Converted or resized for display. Shown to identify the project; no endorsement or separate trademark rights claimed.
+
+## clientst0r.png
+- Project: Clientst0r
+- Source: https://raw.githubusercontent.com/agit8or1/clientst0r/v3.17.913/static/images/favicon.svg
+- Credit: Clientst0r
+- Terms: Publisher-provided artwork; no separate artwork license claimed.
+- Changes: Converted or resized for display. Shown to identify the project; no endorsement or separate trademark rights claimed.
+
+## st0r.png
+- Project: St0r
+- Source: https://raw.githubusercontent.com/agit8or1/St0r/v3.2.162/frontend/src/components/Logo.tsx
+- Credit: St0r
+- Terms: Publisher-provided artwork; no separate artwork license claimed.
+- Changes: Converted or resized for display. Shown to identify the project; no endorsement or separate trademark rights claimed.
+
+## buildlume.png
+- Project: Buildlume
+- Source: https://raw.githubusercontent.com/YamBN/Buildlume/v1.10.0/docs/brand/buildlume-icon.png
+- Credit: Buildlume
+- Terms: Publisher-provided artwork; no separate artwork license claimed.
+- Changes: Converted or resized for display. Shown to identify the project; no endorsement or separate trademark rights claimed.
+
+## opnmanager.png
+- Project: OPNManager
+- Official source (v3.81.3): https://github.com/agit8or1/OPNMGR/blob/18bc7a44e7ca9a4083fbbb95105eda767c5515f9/assets/img/logo.png
+- Changes: resized from 1024 × 1024 to 128 × 128 PNG.
+- No separate mark terms identified at the source. Shown only to identify the project; the repository's software license is not a grant of rights in the mark.
+
+## rem0te.png
+- Project: Rem0te
+- Official source (v0.191.2): https://github.com/agit8or1/rem0te/blob/9bd8bf31704b946d16980787063b5f2dc19b8f6e/apps/web/app/favicon.ico
+- Changes: converted the original 16 × 16 ICO to PNG without resizing.
+- No separate mark terms identified at the source. Shown only to identify the project; the repository's software license is not a grant of rights in the mark.
+
+## edgedepth-terminal.png
+- Project: EdgeDepth Terminal
+- Official source: https://edgedepth.com/favicon.ico
+- Changes: converted the original 16 × 16 ICO to PNG without resizing.
+- No separate mark terms identified at the source. Shown only to identify the project; the terminal's software license is not a grant of rights in the mark.
+
+## orbi.svg
+- Project: Orbi
+- Official source: https://orbi.build/favicon.svg
+- Changes: none.
+- No separate mark terms identified at the source. Shown only to identify the project; the runner's software license is not a grant of rights in the mark.

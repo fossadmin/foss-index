@@ -39,6 +39,7 @@ export const collections = {
         iconDark: z.string().optional(),
         iconLink: z.string().url().optional(),
         iconTile: z.boolean().optional(),
+        iconOriginal: z.boolean().optional(),
         repository: z.string().url().optional(),
         license: z.string().optional(),
         funding: funding.optional(),

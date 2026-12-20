@@ -1657,5 +1657,181 @@
       }
     },
     "cls": "desktop"
+  },
+  "tools/fivem-fxmanifest-lint": {
+    "purpose": "Local Python linter for FiveM resource manifests",
+    "checkedOn": "2026-12-19",
+    "cls": "desktop",
+    "methods": {
+      "Python CLI": {
+        "stop": "Remove the extracted release folder. The command does not install a background service."
+      }
+    }
+  },
+  "tools/agent-inspect": {
+    "purpose": "Local trace tests for TypeScript agent runs",
+    "checkedOn": "2026-12-19",
+    "cls": "desktop",
+    "methods": {
+      "npm and Node.js": {
+        "stop": "Delete the temporary example folder and its local traces after testing."
+      }
+    }
+  },
+  "tools/propr": {
+    "purpose": "Self-host a dashboard and worker stack that turns selected GitHub issues into pull requests for human review.",
+    "methods": {
+      "Docker setup with the ProPR CLI": {
+        "verify": "Begin with disposable sample data. Review any external services and credentials before connecting them.",
+        "stop": "Use propr stop, or Docker Compose down without -v if running Compose directly; keep its data and volumes."
+      }
+    },
+    "cls": "server",
+    "checkedOn": "2026-12-20"
+  },
+  "tools/nks-webdev-console": {
+    "purpose": "Manage local PHP sites, web servers, databases and HTTPS from a desktop app or terminal.",
+    "methods": {
+      "Desktop release": {
+        "verify": "Begin with disposable sample data. Review any external services and credentials before connecting them."
+      }
+    },
+    "cls": "desktop",
+    "checkedOn": "2026-12-20"
+  },
+  "tools/netwatch": {
+    "purpose": "Track local, internet and VPN latency on Windows and save time-stamped reports for troubleshooting.",
+    "methods": {
+      "Portable Windows executable": {
+        "verify": "Begin with disposable sample data. Review any external services and credentials before connecting them."
+      }
+    },
+    "cls": "desktop",
+    "checkedOn": "2026-12-20"
+  },
+  "tools/bitmatch": {
+    "purpose": "Set up verified camera-card copies on a Mac using spare footage and two separate drives",
+    "checkedOn": "2026-12-20",
+    "guide": "https://github.com/BitmatchApp/Bitmatch/blob/v0.3.2/docs/GUIDE.md",
+    "methods": {
+      "macOS disk image": {
+        "env": "my macOS version, whether I have an Apple Silicon or Intel Mac, and whether a spare card, my usual reader and two separate drives are available"
+      },
+      "Homebrew": {
+        "env": "my macOS version, Mac chip, whether Homebrew is already installed, and whether a spare card, my usual reader and two separate drives are available"
+      }
+    },
+    "cls": "desktop"
+  },
+  "tools/qino-cms": {
+    "purpose": "Start a local Qino CMS site with SQLite and edit a sample page",
+    "checkedOn": "2026-12-20",
+    "guide": "https://docs.qino.schwups.ch/en/docs/cms-starter/",
+    "methods": {
+      "Node.js 26": {
+        "env": "my operating system, Node.js and npm versions, an empty project folder I can use, and whether port 8080 is free",
+        "exposure": "the starter binds to 127.0.0.1:8080; keep it on loopback for the trial",
+        "data": "the local project data directory holds the SQLite database and potentially identifying request logs; use only sample content and form data",
+        "stop": "press Ctrl+C in the terminal that started the server"
+      }
+    },
+    "cls": "server"
+  },
+  "tools/canonry": {
+    "purpose": "Check how your site is structured and track when selected AI models mention your brand or cite your pages",
+    "methods": {
+      "Node.js and npm": {
+        "env": "the Node.js version, whether port 4100 is free and the test site I control"
+      }
+    },
+    "cls": "server",
+    "checkedOn": "2026-12-20",
+    "guide": "https://docs.canonry.ai/deployment/"
+  },
+  "tools/clientst0r": {
+    "purpose": "Run a service desk and keep customer documentation on a server you manage",
+    "methods": {
+      "Docker Compose": {
+        "env": "the Docker and Compose versions, network exposure and whether I have a protected destination for the master-key backup",
+        "stop": "On the test stack, use docker compose down without -v to stop the project while preserving persistent volumes."
+      }
+    },
+    "cls": "server",
+    "checkedOn": "2026-12-20",
+    "guide": "https://github.com/agit8or1/clientst0r/blob/v3.17.913/docs/docker.md"
+  },
+  "tools/st0r": {
+    "purpose": "Manage an existing UrBackup server from a web dashboard for jobs, clients and file recovery",
+    "methods": {
+      "Ubuntu or Debian": {
+        "env": "the test host, UrBackup version, existing proxy sites and protected backup location"
+      }
+    },
+    "cls": "server",
+    "checkedOn": "2026-12-20",
+    "guide": "https://github.com/agit8or1/St0r/blob/v3.2.162/docs/installation.md"
+  },
+  "tools/buildlume": {
+    "purpose": "Build Xcode projects and Swift packages on your Mac and package their output in a local folder",
+    "methods": {
+      "Xcode source build or macOS disk image": {
+        "env": "my macOS and Xcode versions, the disposable project and the local output folder"
+      }
+    },
+    "cls": "desktop",
+    "checkedOn": "2026-12-20",
+    "guide": "https://github.com/YamBN/Buildlume/tree/v1.10.0#readme"
+  },
+  "tools/opnmanager": {
+    "purpose": "Evaluate OPNsense monitoring and configuration drift on a disposable firewall",
+    "checkedOn": "2026-12-20",
+    "guide": "https://github.com/agit8or1/OPNMGR/blob/v3.81.3/README.md#quick-start",
+    "methods": {
+      "Ubuntu Server": {
+        "env": "my Ubuntu version, web server and database, the exact OPNsense test box and version, and whether I have independent recovery access",
+        "exposure": "the manager needs HTTPS reachable by the test firewall, with the admin console restricted and no inbound firewall port opened for the agent",
+        "secrets": "the enrollment key, database credentials and master key are never pasted into chat, printed or committed to Git"
+      }
+    },
+    "cls": "server"
+  },
+  "tools/rem0te": {
+    "purpose": "Set up a test portal and check inventory from one disposable Windows computer",
+    "checkedOn": "2026-12-20",
+    "guide": "https://github.com/agit8or1/rem0te/blob/v0.191.2/docs/setup.md",
+    "methods": {
+      "Ubuntu or Debian Server": {
+        "env": "my server OS and domain, which disposable Windows system I own and want to enroll, whether I already run a RustDesk server, and which network rules are approved",
+        "exposure": "the installer changes the host firewall and enables HTTPS and RustDesk ports; use only the agreed test network and do not enroll another machine or start a session without approval",
+        "secrets": "save the one-time admin credential in a password manager. Relay keys and enrollment credentials are never pasted into chat, printed or committed to Git"
+      }
+    },
+    "cls": "server"
+  },
+  "tools/edgedepth-terminal": {
+    "purpose": "Try order-book replay with a compatible pack and optionally a public live feed",
+    "checkedOn": "2026-12-20",
+    "guide": "https://github.com/edgedepthhq/edgedepth-terminal/blob/v0.6.0/docs/SETUP.md",
+    "methods": {
+      "Docker Compose": {
+        "env": "my OS, Compose and browser versions, whether ports 8080 and 9001 are free, and whether I want a self-served pack, a publisher sample or the separate live gateway",
+        "exposure": "the sample library fetches files from the publisher and the live gateway connects to Binance; keep host ports local to the test and explain any network access before starting",
+        "stop": "docker compose down without -v (do not delete volumes or saved data)"
+      }
+    },
+    "cls": "server"
+  },
+  "tools/orbi": {
+    "purpose": "Evaluate one GitHub issue in an isolated test repository with a separate human review requirement",
+    "checkedOn": "2026-12-20",
+    "guide": "https://docs.orbi.build/getting-started",
+    "methods": {
+      "Linux": {
+        "env": "my Linux distro and systemd user session, the disposable repo, the GitHub identity and its access, and whether the Pi provider is local or remote",
+        "exposure": "the runner can write labels, branches and PRs via GitHub and may attempt merges; verify a human review rule that the runner cannot bypass before enabling the timer",
+        "secrets": "use an isolated GitHub identity. Provider credentials are never pasted into chat, printed or committed to Git. Send only test repo content to a provider I approve"
+      }
+    },
+    "cls": "server"
   }
 }
