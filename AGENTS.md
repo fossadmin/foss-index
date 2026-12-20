@@ -64,8 +64,8 @@ it that way.
 ## Site rules
 
 - Works without JavaScript; scripts are progressive enhancement only.
-- No tracking, accounts or third-party scripts. The disclosed self-hosted
-  Umami counter is the one intentional exception.
+- Do not add tracking, accounts or third-party scripts. The disclosed Umami
+  counter is the one intentional exception.
 - No per-page claims about what we have or have not tested; the About page
   carries the site-wide disclaimer and AI-use disclosure. Captions keep
   image attribution.
@@ -73,12 +73,15 @@ it that way.
 
 ## Commits
 
-- Author and committer stay FOSSadmin.
+- Use the actual contributor identity. The authorized bot uses its own GitHub
+  identity for commits and pull requests.
 - When AI meaningfully contributed to a commit's code, research or writing,
   add an `Assisted-by:` trailer naming the tool that helped, e.g.
   `Assisted-by: Instinct AI`, one trailer per tool. Genuinely manual commits
   need no trailer. Never rewrite or relabel existing history.
-- Do not push or deploy; the maintainer reviews and pushes.
+- The authorized bot pushes approved work only to topic branches and opens
+  pull requests. A maintainer reviews and merges. The bot does not push to
+  `main`, merge, enable auto-merge, or deploy on its own.
 
 ## Boundaries
 
@@ -95,7 +98,9 @@ Issues are tracked in GitHub Issues for `fossadmin/foss-index` (uses `gh`). See 
 
 ### Triage labels
 
-Default triage label vocabulary (`needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`). See `docs/agents/triage-labels.md`.
+See `docs/agents/triage-labels.md` for general triage roles. Listing
+suggestions use the native issue Status, not triage labels. The approved
+automated replies are described in `docs/agents/issue-tracker.md`.
 
 ### Domain docs
 

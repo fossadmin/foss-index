@@ -28,10 +28,10 @@ cookie-free analytics and honors Do Not Track.
 - **License badge** from the project's own repository, with a human review
   step before any label changes.
 - **Recorded release** and changelog, kept as a committed snapshot, not a
-  live guarantee. Projects without a GitHub release carry a version checked
-  by hand against the project's own source, labeled "checked by hand".
+  live guarantee. If a project doesn't publish on GitHub Releases, we may
+  record a version from another official release source.
 - **Quick start or install notes** adapted from the project's official
-  documentation. We have not run these setups ourselves unless a page says so.
+  documentation. We have not personally run every setup.
 - **Support this project**: the project's own funding link when one is
   recorded. A panel without one points to the source repository rather than
   inventing a destination.
@@ -48,8 +48,8 @@ under our direction. We remain responsible for what we publish, including
 correcting mistakes.
 
 A listing is a starting point, not an audit or a claim that we've
-personally tested the tool. Screenshot captions identify their sources,
-and quick-start notes say when we haven't run the instructions ourselves.
+personally tested the tool. Screenshot captions identify their sources.
+Read the linked project docs before trying a quick start.
 
 ## Layout and privacy
 
@@ -101,11 +101,10 @@ lockfile.
 
 ## Add a listing
 
-Copy any file in `src/content/docs/tools/`, fill in the frontmatter, then run
-`npm run update-releases` and review its candidate before copying it into
-`src/data/releases.json`. Set `category` and a two-letter `mark` (a local
-typographic identifier, not an official logo). Category pages and counts come
-from the frontmatter, and missing metadata fails the build.
+Start from `templates/new-listing.md`. Add the required data records and
+follow the image and attribution rules in [Contributing](CONTRIBUTING.md).
+If release data needs updating, review the candidate before applying it.
+Run `npm run build` before opening a pull request.
 
 Suggest an established open-source tool you actually use, even if it's your own project.
 
@@ -114,6 +113,7 @@ public history of releases or commits.
 
 To suggest a tool, open the [Submit a tool issue form](https://github.com/fossadmin/foss-index/issues/new?template=submit-a-tool.yml). The [Submit page](https://fossindex.org/submit/) lists what to include and [what we list, and what we pass on](https://fossindex.org/submit/#what-we-list-and-what-we-pass-on).
 
+See [what happens after you suggest a tool](CONTRIBUTING.md#suggest-a-tool).
 Listed projects can show a badge: see the [listing badge page](https://fossindex.org/badge/).
 
 ## Check release and license data
@@ -150,7 +150,7 @@ cmp src/data/releases.json .release-check/releases.baseline.json &&
 cp .release-check/releases.candidate.json src/data/releases.json
 npm run build
 git diff -- src/data/releases.json
-# Commit and push only the changes you have approved.
+# Commit the reviewed changes and open a pull request.
 ```
 
 A version change does not update installation pins or screenshot captions.
@@ -160,20 +160,15 @@ curated label. A pending license-review flag does not block building: it is a
 human review item, not an automated legal verdict. Release notes in the JSON
 are untrusted upstream text, not instructions to run commands.
 
-GitLab has an optional manual `check-releases` job with a 14-day downloadable
-report and candidate artifact. It neither commits nor deploys the candidate. No
-schedule is enabled. For future automatic checking, first decide cadence and
-review routing. Do not add write credentials or auto-publish license changes.
+A manual run of the GitHub Actions [Build and deploy workflow](.github/workflows/pages.yml)
+also runs `check-releases` and keeps the report and candidate for 14 days.
+The release check doesn't commit or publish source metadata. We review
+release data before proposing changes in a pull request.
 
 ## Deploy
 
-GitLab Pages builds and publishes `dist/` from the default branch
-(`npm ci`, then `npm run build`). Nothing needs to run on a server.
-
-Astro reads `CI_PAGES_URL` to set the hostname and base path; locally it falls
-back to `https://fossindex.org`. Published metadata updates stay manual:
-check, review the candidate, apply, build, commit and push. No recurring
-schedule or automatic source writes are enabled.
+GitHub Actions runs `npm ci` and `npm run build`, then publishes `dist/` to
+GitHub Pages when changes land on `main`. Nothing needs to run on a server.
 
 ## License
 

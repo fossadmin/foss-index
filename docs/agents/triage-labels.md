@@ -1,15 +1,19 @@
-# Triage Labels
+# Triage roles and issue status
 
-The skills speak in terms of five canonical triage roles. This file maps those roles to the actual label strings used in this repo's issue tracker.
+These roles describe common outcomes, not a list of labels already configured
+in this repository. Check the current labels before using one, and do not
+create labels without a maintainer's approval.
 
-| Label in mattpocock/skills | Label in our tracker | Meaning                                  |
-| -------------------------- | -------------------- | ---------------------------------------- |
-| `needs-triage`             | `needs-triage`       | Maintainer needs to evaluate this issue  |
-| `needs-info`               | `needs-info`         | Waiting on reporter for more information |
-| `ready-for-agent`          | `ready-for-agent`    | Fully specified, ready for an AFK agent  |
-| `ready-for-human`          | `ready-for-human`    | Requires human implementation            |
-| `wontfix`                  | `wontfix`            | Will not be actioned                     |
+| Role | Meaning |
+| --- | --- |
+| `needs-triage` | A maintainer needs to evaluate the issue. |
+| `needs-info` | Waiting for the reporter to answer. |
+| `ready-for-agent` | Ready for an authorized agent to implement. |
+| `ready-for-human` | Needs a person to implement. |
+| `wontfix` | We aren't taking this on. |
 
-When a skill mentions a role (e.g. "apply the AFK-ready triage label"), use the corresponding label string from this table.
-
-Edit the "Label in our tracker" column to match whatever vocabulary you actually use.
+For listing suggestions, use GitHub's native issue Status. The authorized
+bot sets **In review** with the first acknowledgment. Leave an issue open
+when we are waiting for the submitter, and use the appropriate closing
+reason when the review is complete. See the [issue tracker guide](issue-tracker.md)
+for which actions the bot may take.
