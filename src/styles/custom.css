@@ -1709,12 +1709,15 @@ html.js .qs-jump {
    (preview, 2026-11-13). FEATURED is the free label; SPONSORED is reserved for
    future paid placements, which always list before FEATURED entries. */
 .tool-flag {
-  font-family: var(--mono);
-  font-size: 9px;
-  letter-spacing: 0.14em;
+  display: inline-block;
+  padding: 2px 2px;
+  border: 1px solid currentColor;
+  font: 9px/1 var(--mono);
+  font-weight: 600;
+  letter-spacing: 0.025em;
   text-transform: uppercase;
-  color: var(--rust);
-  margin-left: 8px;
+  color: var(--mark);
+  margin-inline-start: 5px;
   vertical-align: 2px;
 }
 
