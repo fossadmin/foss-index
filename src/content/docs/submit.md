@@ -1,20 +1,18 @@
 ---
 title: Submit a tool
-description: Suggest an open-source tool for the index. A person reviews every submission before anything is listed.
+description: Suggest an established open-source tool you actually use, even if it's your own project. A person reviews every submission before anything is listed.
 ---
-
-<section class="submission-age-notice" aria-labelledby="submission-age-heading">
-  <h2 id="submission-age-heading">90 DAYS MINIMUM</h2>
-  <p><strong>Do not submit a project until it is at least 90 days old.</strong> We look for a public history of releases or commits.</p>
-</section>
-
-Suggest an established open-source tool you actually use. If it's your own project, it clears the same bar as everything else.
 
 The index is hand-curated on purpose, so nothing is listed automatically: a
 person reviews each submission first. We aim to review suggestions
 weekly. Inclusion isn't guaranteed.
 
 ## What we list, and what we pass on
+
+<section class="submission-age-notice" aria-labelledby="submission-age-heading">
+  <h3 id="submission-age-heading">90 DAYS MINIMUM</h3>
+  <p><strong>Do not submit a project until it is at least 90 days old.</strong> We look for a public history of releases or commits.</p>
+</section>
 
 We list open-source tools that people can actually use and trust. Here is
 what we look for:

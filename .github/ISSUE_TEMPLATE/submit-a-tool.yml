@@ -4,7 +4,7 @@ body:
   - type: markdown
     attributes:
       value: |-
-        Suggest an established open-source tool you actually use. If it's your own project, it clears the same bar as everything else.
+        Suggest an established open-source tool you actually use, even if it's your own project.
 
         We aim to review suggestions weekly. Inclusion isn't guaranteed. We don't list projects younger than 90 days, so please suggest it again once it has some history. Before you submit, please read [what we list, and what we pass on](https://fossindex.org/submit/#what-we-list-and-what-we-pass-on). Listings can be marked or removed later; see our [removal and review policy](https://fossindex.org/about/#removal-and-review).
   - type: input
