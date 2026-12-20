@@ -1,15 +1,15 @@
 {
-  "week": "2026-W50",
+  "week": "2026-W51",
   "picks": [
-    "tools/paperless-ngx",
-    "tools/kopia"
+    "tools/voxtype",
+    "tools/ublock-origin"
   ],
-  "random": "tools/penpot",
-  "draw": "Deterministic weekly draw: sha256('foss-index-featured:'+week) over eligible listing ids (all tools minus that week's picks), first 8 hex digits modulo count, sorted id list. Re-run each week, excluding recent features.",
+  "random": "tools/opensuse",
+  "draw": "All three slots use the fixed December 13 draw from live listed tools, excluding all previously featured tools and the three reserved for W50.",
   "previous": [
-    "tools/obs-studio",
-    "tools/syncthing",
-    "tools/beancount"
+    "tools/paperless-ngx",
+    "tools/kopia",
+    "tools/penpot"
   ],
   "next": []
 }
