@@ -118,6 +118,24 @@ recurring purchases. It is a commercial service, not open source.
 Courses and certification exams for Linux system administration,
 Kubernetes and other open-source technologies.
 
+### 12 Deals for the Holidays
+
+Linux Foundation Education has holiday discounts on selected training and
+certification bundles through December 31, 2026 (23:59 UTC). Use the
+code for your offer at checkout.
+
+- **75% off the [Cybersecurity Super Bundle](https://www.awin1.com/cread.php?awinmid=85919&awinaffid=3171678&ued=https%3A%2F%2Ftrainingportal.linuxfoundation.org%2Fcollections%2Fcybersecurity-bundle):** `12SUPER`.
+- **50% off selected Kubestronaut bundles:** `12KUBE`. Includes the
+  [Golden Kubestronaut bundle](https://www.awin1.com/cread.php?awinmid=85919&awinaffid=3171678&ued=https%3A%2F%2Ftrainingportal.linuxfoundation.org%2Fcollections%2Fgolden-kubestronaut%3Fquery%3Dgolden), the [Golden upgrade](https://www.awin1.com/cread.php?awinmid=85919&awinaffid=3171678&ued=https%3A%2F%2Ftrainingportal.linuxfoundation.org%2Fcollections%2Fkubestronaut-to-golden-kubestronaut-upgrade-bundle%3Fquery%3Dgolden) and the [CKA + CKAD + CKS exam bundle](https://www.awin1.com/cread.php?awinmid=85919&awinaffid=3171678&ued=https%3A%2F%2Ftraining.linuxfoundation.org%2Ftraining%2Fcka-ckad-cks-exam-bundle%2F).
+- **60% off selected Kubernetes course + exam bundles:** `12BUN`. This
+  applies to the [CKA](https://www.awin1.com/cread.php?awinmid=85919&awinaffid=3171678&ued=https%3A%2F%2Ftrainingportal.linuxfoundation.org%2Fcollections%2Fkubernetes-admin),
+  [CKAD](https://www.awin1.com/cread.php?awinmid=85919&awinaffid=3171678&ued=https%3A%2F%2Ftrainingportal.linuxfoundation.org%2Fcollections%2Fkubernetes-developer) and
+  [CKS](https://www.awin1.com/cread.php?awinmid=85919&awinaffid=3171678&ued=https%3A%2F%2Ftrainingportal.linuxfoundation.org%2Fcollections%2Fkubernetes-security) course + exam bundles sold separately.
+- **40% off other eligible training and certifications:** `GLIDE26`.
+  This is a separate affiliate offer, not an extra discount on the bundles above.
+
+Affiliate links may earn the FOSS Index a commission at no extra cost to you.
+
 ## How we pick, and how we get paid
 
 - We list options on merit. Within each group, entries are in alphabetical order.
