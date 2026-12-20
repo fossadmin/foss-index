@@ -5,15 +5,24 @@ goes in, and we keep it that way.
 
 ## Suggest a tool
 
-Open the [Submit a tool issue form](https://github.com/fossadmin/foss-index/issues/new?template=submit-a-tool.yml) and tell
-us what it does and why it belongs. The [Submit page](https://fossindex.org/submit/)
-lists what to include. A suggestion is not a listing: we check
-the license, the project sources and the install docs first.
-Projects should be at least 90 days old, with some public history.
-We also pass on tools that mostly exist to promote the publisher's own products,
-especially if they also send usage data to the publisher by default, and on tools
-that only work inside a closed product with no open use. The Submit page has the
-full list.
+Suggest an established open-source tool you actually use, even if it's your own
+project. Wait until it is at least 90 days old. We look for a public history of
+releases or commits.
+
+Open the [Submit a tool issue form](https://github.com/fossadmin/foss-index/issues/new?template=submit-a-tool.yml)
+and tell us what the tool does and why you use it. The [Submit page](https://fossindex.org/submit/)
+explains what we list and what to include. A suggestion isn't a listing: we check
+the license, source and install docs first.
+
+Our bot acknowledges new suggestions and sets their issue status to **In review**.
+If a project is clearly under 90 days old, the bot explains why and closes the
+issue as **Not planned** instead. You can suggest it again once it reaches 90 days.
+
+We work through the suggestions we can decide each Sunday. We write the questions
+and decisions ourselves and leave issues open when we're waiting for a reply.
+The bot opens one pull request with the accepted listings. A maintainer reviews
+and merges it. Once a listing is live, the bot posts its link and the
+[listing badge](https://fossindex.org/badge/) instructions, then closes the issue.
 
 ## Report a mistake
 
@@ -24,7 +33,8 @@ screenshot of what looks wrong helps.
 ## Work on the site
 
 The README covers running it locally and how the release and license data is
-checked. Keep changes small and reviewable. Do not add tracking, accounts or
+checked. Keep changes small and reviewable. Open a pull request against `main`
+for us to review. Do not add tracking, accounts or
 additional third-party scripts. The disclosed hosted-[Umami](https://fossindex.org/about/#what-about-privacy-here)
 analytics counter is an intentional exception.
 
@@ -39,11 +49,13 @@ Two guards enforce the contract, and both are wired into `npm run build`,
 which fails if either one does:
 
 - `scripts/listing-structure.test.mjs` (runs before the build) fails when a
-  listing is missing a frontmatter field, an icon or screenshot file, one of
-  the four data records, a required section, or when sections or method tabs
-  are out of order.
+  listing is missing required frontmatter, a required icon or screenshot,
+  one of the four data records, or a required section, or when sections or
+  method tabs are out of order. Explicit image exceptions are recorded in
+  the test.
 - `scripts/verify-rendered.mjs` (runs after the build) checks the built
-  pages: the release block, platform-support section, tagline, the "Before
+  pages: the release block when a version is recorded, platform-support
+  section, tagline, the "Before
   you install" box (right before Quick start, after the intro and
   screenshot), support panel, setup prompts and tag links are present and
   in the right order on every listing, matching their data records.

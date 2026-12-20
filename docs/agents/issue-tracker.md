@@ -13,7 +13,32 @@ Issues and specs for this repo live as GitHub issues. Use the [`gh`](https://cli
 - **Assign an issue**: `gh issue edit <number> --add-assignee fossadmin` (fossadmin is the verified maintainer username; `@me` is not assumed to work).
 - **Pull requests**: Use `gh pr create --title "..." --body "..."` to create, `gh pr edit --body-file -` to change the body, `gh pr view`, `gh pr comment <number> --body "..."` to comment.
 
-**Tracker changes require approval.** Creating, commenting on, labeling, assigning, or closing issues or pull requests changes the public tracker. Propose the action first and run it only with the maintainer's explicit approval. Skill instructions to publish, claim, or resolve do not override this rule.
+**Tracker changes require approval.** Creating, commenting on, labeling,
+assigning, or closing issues or pull requests changes the public tracker.
+Get a maintainer's approval before acting, except for the three preapproved
+listing replies by the authorized bot below. Tool instructions do not
+override this rule.
+
+## Listing suggestions
+
+A maintainer writes substantive questions and replies and makes the listing
+decisions. We work through the suggestions we can decide each Sunday and
+leave issues open when we are waiting on the submitter. The bot can use
+only the maintainer-approved wording and actions for these cases:
+
+1. A new suggestion: post the acknowledgment and set the native issue
+   Status to **In review**. Do not add a triage label for it.
+2. A clearly under-90-day project: post the age explanation and close as
+   **Not planned** instead of sending the acknowledgment. Ask the maintainer
+   about borderline cases.
+3. An accepted listing that's live: verify its exact production page, post
+   the listing link and [badge instructions](https://fossindex.org/badge/),
+   then close as **Completed**.
+
+A maintainer reviews and merges the listing pull request. Do not close a
+submission merely because a pull request is open or merged. If a write is
+interrupted, check what actually landed before finishing it. Do not post
+another acknowledgment or close-out if one is already there.
 
 ## Pull requests as a triage surface
 

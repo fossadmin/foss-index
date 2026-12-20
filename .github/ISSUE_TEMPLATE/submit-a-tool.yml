@@ -6,7 +6,11 @@ body:
       value: |-
         Suggest an established open-source tool you actually use, even if it's your own project.
 
-        We aim to review suggestions weekly. Inclusion isn't guaranteed. We don't list projects younger than 90 days, so please suggest it again once it has some history. Before you submit, please read [what we list, and what we pass on](https://fossindex.org/submit/#what-we-list-and-what-we-pass-on). Listings can be marked or removed later; see our [removal and review policy](https://fossindex.org/about/#removal-and-review).
+        Don't submit a project until it is at least 90 days old. We look for a public history of releases or commits.
+
+        We aim to review suggestions weekly and inclusion isn't guaranteed. We work through the suggestions we can decide each Sunday. If we need more information, we'll ask on the issue.
+
+        Before you submit, please read [what we list, and what we pass on](https://fossindex.org/submit/#what-we-list-and-what-we-pass-on). Listings can be marked or removed later; see our [removal and review policy](https://fossindex.org/about/#removal-and-review).
   - type: input
     attributes:
       label: Project link

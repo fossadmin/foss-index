@@ -885,7 +885,7 @@ html.js .qs-jump {
   padding: 18px 22px;
 }
 .prose .submission-age-notice h3 {
-  font: 600 clamp(19px, 4vw, 22px)/1.2 Inter, system-ui, sans-serif;
+  font: 600 16px/1.25 Inter, system-ui, sans-serif;
   letter-spacing: 0.015em;
   margin: 0;
 }

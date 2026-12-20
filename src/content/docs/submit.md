@@ -1,11 +1,9 @@
 ---
 title: Submit a tool
-description: Suggest an established open-source tool you actually use, even if it's your own project. A person reviews every submission before anything is listed.
+description: Suggest an established open-source tool you actually use, even if it's your own project.
 ---
 
-The index is hand-curated on purpose, so nothing is listed automatically: a
-person reviews each submission first. We aim to review suggestions
-weekly. Inclusion isn't guaranteed.
+The index is hand-curated on purpose, so nothing is listed automatically: a person reviews each submission first. We aim to review suggestions weekly and inclusion isn't guaranteed.
 
 ## What we list, and what we pass on
 
@@ -81,4 +79,12 @@ free and cannot be bought. If the tool goes in, its page links to the
 project's own support channels so the people who rely on it can help
 fund it.
 
-Once you're listed, you can [show a badge](/badge/).
+Our bot acknowledges new suggestions and marks them **In review**. If a
+project is clearly under 90 days old, the bot closes it as **Not planned**
+instead. You can suggest it again when it reaches 90 days.
+
+We work through the suggestions we can decide each Sunday. If we need more
+information, we'll ask on the issue and leave it open while we wait. We put the
+accepted listings in one pull request for a maintainer to review and merge.
+Once your listing is live, the bot posts a link and instructions for adding a
+[listing badge](/badge/) to your project, then closes the issue.
