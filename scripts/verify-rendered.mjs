@@ -326,6 +326,20 @@ for (const page of walkHtml('dist')) {
 }
 
 const total = Object.keys(support).length;
+// The README loads this built, first-party SVG. Compare it with the actual
+// emitted listing pages so a stale or missing badge cannot pass deployment.
+{
+ const pages = new URL('../dist/tools/', import.meta.url);
+ const toolCount = fs.readdirSync(pages, {withFileTypes:true}).filter(entry =>
+  entry.isDirectory() && fs.existsSync(new URL(entry.name+'/index.html', pages))
+ ).length;
+ const output = new URL('../dist/badges/listings.svg', import.meta.url);
+ const svg = fs.existsSync(output) ? fs.readFileSync(output,'utf8') : '';
+ if (!toolCount || !svg.includes(`aria-label="listings: ${toolCount} tools"`) || !svg.includes(`>${toolCount} tools</text>`) || svg.includes('__COUNT__')) {
+  fails.push(`README badge: expected ${toolCount} generated tool pages`);
+ }
+}
+
 if (fails.length) {
  console.error('Rendered-layout check: '+fails.length+' failure(s) across '+total+' pages');
  fails.forEach(f => console.error('FAIL', f));

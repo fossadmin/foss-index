@@ -3,7 +3,7 @@
 ![FOSS Index - Good software. Yours to run.](docs/readme/banner.png)
 
 [![License: AGPL-3.0-only](https://img.shields.io/badge/license-AGPL--3.0--only-blue)](LICENSE)
-[![Listings: 117 tools](docs/readme/badge-listings.svg)](https://fossindex.org)
+[![FOSS Index listing count](https://fossindex.org/badges/listings.svg)](https://fossindex.org)
 [![Site: fossindex.org](docs/readme/badge-site.svg)](https://fossindex.org)
 [![Support: GitHub Sponsors](docs/readme/badge-sponsors.svg)](https://github.com/sponsors/fossadmin)
 [![Support: Liberapay](docs/readme/badge-support.svg)](https://liberapay.com/foss-index/)
