@@ -927,3 +927,103 @@ Pi-hole's screenshot still needs a supported replacement or permission. The Comm
 - Project: Pagekin
 - Source: FOSS Index capture of the official v1.5.6 Linux preview, with a synthetic book and no model connected.
 - Changes: recompressed to WebP.
+
+## fivem-fxmanifest-lint.webp
+- Project: fivem-fxmanifest-lint
+- Our own capture (2026-12-18): Actual v2.0.0 terminal output from one valid sample manifest and one with a missing client script, set as text for legibility. Converted to lossless WebP.
+
+## agent-inspect.webp
+- Project: agent-inspect
+- Our own capture (2026-12-19): Actual terminal output for the upstream synthetic example in an offline disposable Linux VM. Excerpt set as text for legibility and converted to lossless WebP.
+
+## propr.webp
+- Project: ProPR
+- Source: https://raw.githubusercontent.com/integry/propr/v0.9.4/docs/static/img/screenshots/0.9.0/dashboard.png
+- Credit: ProPR
+- Terms: Publisher-provided material. No separate image licence claimed.
+- Changes: Project-published read-only demo from v0.9.0. Resized or recompressed to WebP, no compositing.
+
+## nks-webdev-console.webp
+- Project: NKS WebDev Console
+- Source: https://katalog.nks-hub.cz/katalog-media/xi6zqe6i5y7rf4vjczrae2aqej/960
+- Credit: NKS Hub
+- Terms: Publisher-provided material. No separate image licence claimed.
+- Changes: NKS Hub’s Czech-language dashboard screenshot, v0.5.6; this page follows v0.5.11. Resized or recompressed to WebP, no compositing.
+
+## netwatch.webp
+- Project: NetWatch
+- Source: https://katalog.nks-hub.cz/katalog-media/ny33nrjl2hnu7diy6fdjqvx6lm/960
+- Credit: NKS Hub
+- Terms: Publisher-provided material. No separate image licence claimed.
+- Changes: NKS Hub’s published screenshot; measurements are from the project’s example. Resized or recompressed to WebP, no compositing.
+
+## bitmatch.webp
+- Project: BitMatch
+- Credit: BitMatch.
+- Source: https://bitmatchapp.github.io/assets/mac.png?v=032
+- Project-published Mac transfer queue. No separate screenshot license is claimed.
+- Changes: converted to WebP; no resizing, cropping or compositing.
+
+## qino-cms.webp
+- Project: Qino CMS
+- Credit: Qino CMS (schwups GmbH).
+- Source: https://github.com/qinojs/cms/blob/0153c23ba9413e95f1ab82bdebcd75b6c6b0dded/docs/images/qino-cms-live-editor.jpg
+- Project-published demo screenshot from the README. The version shown is not stated. No separate screenshot license is claimed.
+- Changes: converted to WebP; no resizing, cropping or compositing.
+
+## canonry.webp
+- Project: Canonry
+- Source: https://raw.githubusercontent.com/Canonry/canonry/v7.200.0/docs/images/readme/site-health.png
+- Credit: Canonry
+- Terms: Publisher-provided artwork; no separate artwork license claimed.
+- Changes: Publisher's site-readiness example from the v7.200.0 repository. Converted to WebP, with no compositing.
+
+## clientst0r.webp
+- Project: Clientst0r
+- Source: https://raw.githubusercontent.com/agit8or1/clientst0r/v3.17.913/docs/images/github/client-dashboard-dark.png
+- Credit: Clientst0r
+- Terms: Publisher-provided artwork; no separate artwork license claimed.
+- Changes: Publisher's dashboard populated with synthetic data. Converted to WebP, with no compositing.
+
+## st0r.webp
+- Project: St0r
+- Source: https://raw.githubusercontent.com/agit8or1/St0r/v3.2.162/docs/images/github/dashboard-light.png
+- Credit: St0r
+- Terms: Publisher-provided artwork; no separate artwork license claimed.
+- Changes: Publisher's dashboard populated with demo data. Converted to WebP, with no compositing.
+
+## buildlume.webp
+- Project: Buildlume
+- Source: https://raw.githubusercontent.com/YamBN/Buildlume/v1.10.0/docs/screenshots/projects-dark.jpg
+- Credit: Buildlume
+- Terms: Publisher-provided artwork; no separate artwork license claimed.
+- Changes: Publisher's Projects and Profiles screenshot from the v1.10.0 repository. Converted to WebP, with no compositing.
+
+## opnmanager.webp
+- Project: OPNManager
+- Official source (v3.81.3): https://github.com/agit8or1/OPNMGR/blob/18bc7a44e7ca9a4083fbbb95105eda767c5515f9/docs/images/github/fleet-dashboard-dark.png
+- Credit: OPNManager. Upstream captured its real interface with simulated fleet data from an isolated demo fixture.
+- Changes: resized from 2880 × 2000 to 1600 × 1111 and recompressed to WebP.
+- No separate screenshot license identified at the source. The project's software license is not asserted as an image license.
+
+## rem0te.webp
+- Project: Rem0te
+- Official source (v0.191.2): https://github.com/agit8or1/rem0te/blob/9bd8bf31704b946d16980787063b5f2dc19b8f6e/docs/images/github/dashboard-dark.png
+- Credit: Rem0te. The upstream dashboard capture uses demo data from an isolated stack with fictitious customers.
+- Changes: resized from 2880 × 2000 to 1600 × 1111 and recompressed to WebP.
+- No separate screenshot license identified at the source. The project's software license is not asserted as an image license.
+
+## edgedepth-terminal.webp
+- Project: EdgeDepth Terminal
+- Official source (file shipped with v0.6.0): https://github.com/edgedepthhq/edgedepth-terminal/blob/b4522414e58f9cf61b02d157dd62a348c61ff8f7/assets/oss-realtime-20261018.png
+- Upstream capture notes: https://github.com/edgedepthhq/edgedepth-terminal/blob/b4522414e58f9cf61b02d157dd62a348c61ff8f7/assets/README.md#18-october-2026
+- Credit: EdgeDepth Terminal. The project captured local replay at revision fb58c4e on October 18, 2026, using a public TUT/USDT recording.
+- Changes: resized from 1800 × 1125 to 1600 × 1000 and recompressed to WebP.
+- No separate screenshot license identified at the source. The project's software license is not asserted as an image license.
+
+## orbi.webp
+- Project: Orbi
+- Official source: https://orbi.build/img/pr-193.png
+- Credit: Orbi. The project published this GitHub preview card as an example of a real pull request that merged: https://github.com/orbi-build/orbi/pull/193
+- Changes: recompressed to WebP at the original 1200 × 600 dimensions.
+- No separate screenshot license identified at the source. The project's software license is not asserted as an image license.

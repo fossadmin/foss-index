@@ -2126,5 +2126,183 @@
     "note": "Use a synthetic example instead of attaching a real manuscript."
    }
   ]
- }
+ },
+  "tools/fivem-fxmanifest-lint": {
+    "checkedOn": "December 19, 2026",
+    "routes": [
+      {
+        "label": "Report a lint issue",
+        "href": "https://github.com/rpScripts/fivem-fxmanifest-lint/issues",
+        "note": "Share a minimal manifest with no server details or secrets."
+      }
+    ]
+  },
+  "tools/agent-inspect": {
+    "checkedOn": "December 19, 2026",
+    "routes": [
+      {
+        "label": "Open or follow an issue",
+        "href": "https://github.com/rajudandigam/agent-inspect/issues",
+        "note": "Use a synthetic trace without credentials or private prompts."
+      }
+    ]
+  },
+  "tools/propr": {
+    "checkedOn": "December 20, 2026",
+    "routes": [
+      {
+        "label": "Report an issue",
+        "href": "https://github.com/integry/propr/issues",
+        "note": "Official issue tracker. Use sample data and remove private details before posting."
+      }
+    ]
+  },
+  "tools/nks-webdev-console": {
+    "checkedOn": "December 20, 2026",
+    "routes": [
+      {
+        "label": "Report an issue",
+        "href": "https://github.com/nks-hub/webdev-console/issues",
+        "note": "Official issue tracker. Use sample data and remove private details before posting."
+      }
+    ]
+  },
+  "tools/netwatch": {
+    "checkedOn": "December 20, 2026",
+    "routes": [
+      {
+        "label": "Report an issue",
+        "href": "https://github.com/nks-hub/netwatch/issues",
+        "note": "Official issue tracker. Use sample data and remove private details before posting."
+      }
+    ]
+  },
+  "tools/bitmatch": {
+    "checkedOn": "December 20, 2026",
+    "routes": [
+      {
+        "label": "Report a BitMatch issue",
+        "href": "https://github.com/BitmatchApp/Bitmatch/issues",
+        "note": "Use a spare card to reproduce the problem. Do not attach real footage or private paths."
+      }
+    ]
+  },
+  "tools/qino-cms": {
+    "checkedOn": "December 20, 2026",
+    "routes": [
+      {
+        "label": "Report a Qino CMS issue",
+        "href": "https://github.com/qinojs/cms/issues",
+        "note": "Use a sample page or form, and omit credentials and visitor data."
+      }
+    ]
+  },
+  "tools/canonry": {
+    "checkedOn": "December 20, 2026",
+    "routes": [
+      {
+        "label": "Report an issue",
+        "href": "https://github.com/Canonry/canonry/issues",
+        "note": "Official tracker. Use synthetic examples and omit private details."
+      }
+    ]
+  },
+  "tools/clientst0r": {
+    "checkedOn": "December 20, 2026",
+    "routes": [
+      {
+        "label": "Report an issue",
+        "href": "https://github.com/agit8or1/clientst0r/issues",
+        "note": "Official tracker. Use synthetic examples and omit private details."
+      }
+    ]
+  },
+  "tools/st0r": {
+    "checkedOn": "December 20, 2026",
+    "routes": [
+      {
+        "label": "Report an issue",
+        "href": "https://github.com/agit8or1/St0r/issues",
+        "note": "Official tracker. Use synthetic examples and omit private details."
+      }
+    ]
+  },
+  "tools/buildlume": {
+    "checkedOn": "December 20, 2026",
+    "routes": [
+      {
+        "label": "Report an issue",
+        "href": "https://github.com/YamBN/Buildlume/issues",
+        "note": "Official tracker. Use synthetic examples and omit private details."
+      }
+    ]
+  },
+  "tools/opnmanager": {
+    "checkedOn": "December 20, 2026",
+    "fundingSource": {
+      "label": "project’s funding file",
+      "href": "https://github.com/agit8or1/OPNMGR/blob/v3.81.3/.github/FUNDING.yml"
+    },
+    "routes": [
+      {
+        "label": "Report a bug or request a feature",
+        "href": "https://github.com/agit8or1/OPNMGR/issues",
+        "note": "Use the upstream issue templates and include the manager and agent versions."
+      },
+      {
+        "label": "Contribute a change",
+        "href": "https://github.com/agit8or1/OPNMGR/blob/v3.81.3/README.md#contributing",
+        "note": "Read the maintainer’s contribution notes before opening a pull request."
+      }
+    ]
+  },
+  "tools/rem0te": {
+    "checkedOn": "December 20, 2026",
+    "fundingSource": {
+      "label": "project’s funding file",
+      "href": "https://github.com/agit8or1/rem0te/blob/v0.191.2/.github/FUNDING.yml"
+    },
+    "routes": [
+      {
+        "label": "Report a bug or request a feature",
+        "href": "https://github.com/agit8or1/rem0te/issues",
+        "note": "Say which agent and operating system you used and whether the issue was on a real endpoint or in a lab."
+      },
+      {
+        "label": "Ask the project",
+        "href": "https://github.com/agit8or1/rem0te/discussions",
+        "note": "Use the project’s discussions for questions."
+      }
+    ]
+  },
+  "tools/edgedepth-terminal": {
+    "checkedOn": "December 20, 2026",
+    "routes": [
+      {
+        "label": "Read the contribution guide",
+        "href": "https://github.com/edgedepthhq/edgedepth-terminal/blob/v0.6.0/CONTRIBUTING.md",
+        "note": "Read the build and testing notes before proposing changes."
+      },
+      {
+        "label": "Report an issue",
+        "href": "https://github.com/edgedepthhq/edgedepth-terminal/issues",
+        "note": "Include your terminal version and whether you were using local replay or a live feed."
+      }
+    ]
+  },
+  "tools/orbi": {
+    "checkedOn": "December 20, 2026",
+    "routes": [
+      {
+        "label": "Read the contribution guide",
+        "href": "https://docs.orbi.build/contributing",
+        "note": "Follow the project’s issue and pull request process."
+      },
+      {
+        "label": "Report an issue",
+        "href": "https://github.com/orbi-build/orbi/issues",
+        "note": "Include your Orbi version and which step failed; leave out credentials and private source."
+      }
+    ]
+  }
 }

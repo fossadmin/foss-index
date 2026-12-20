@@ -3884,5 +3884,290 @@
   ],
   "checkedOn": "December 13, 2026",
   "installSource": "https://github.com/EthanYoQ/Pagekin/releases/tag/v1.5.6"
- }
+ },
+  "tools/fivem-fxmanifest-lint": {
+    "heading": "Find missing scripts and bad manifest references before restarting FiveM.",
+    "qas": [
+      {
+        "q": "What do I need?",
+        "a": "Python 3.10 or newer, the CLI and the matching JSON ruleset from the same release."
+      },
+      {
+        "q": "Does it need my server or account?",
+        "a": "No. It checks files locally without executing Lua, starting a server or using a hosted validator."
+      },
+      {
+        "q": "What does a pass tell me?",
+        "a": "The manifest passed the lint checks. It does not guarantee that the resource loads or behaves correctly in FiveM."
+      }
+    ],
+    "checkedOn": "December 19, 2026",
+    "installSource": "https://github.com/rpScripts/fivem-fxmanifest-lint/releases/tag/v2.0.0"
+  },
+  "tools/agent-inspect": {
+    "heading": "Catch a wrong tool call even when the final answer looks right.",
+    "qas": [
+      {
+        "q": "What does this check?",
+        "a": "A local trace of a run, including which tools were called and in which order."
+      },
+      {
+        "q": "Do I need a model key?",
+        "a": "Not for the synthetic example. A real model integration may need separate credentials."
+      },
+      {
+        "q": "Can it stop a live action?",
+        "a": "It checks the trace after the run. Use separate permission controls to stop actions before they happen."
+      }
+    ],
+    "checkedOn": "December 19, 2026",
+    "installSource": "https://github.com/rajudandigam/agent-inspect/tree/c02c0c85799b31997ac83de83a885226463de616/examples/starters/broken-agent-debugging"
+  },
+  "tools/propr": {
+    "heading": "Give GitHub issues a path to a reviewable pull request.",
+    "qas": [
+      {
+        "q": "What does it need?",
+        "a": "A Linux x86-64 Docker host, Node.js for the setup CLI, GitHub and a supported coding model. The default wizard offers ProPR Connect; choose your own GitHub App and polling to run without the hosted relay."
+      },
+      {
+        "q": "Is the model local?",
+        "a": "Not necessarily. OpenCode currently offers rotating hosted free models; they can hit limits and some providers may use inputs to improve models. Review provider terms before sending private code. The self-hosted stack is distinct from its chosen model."
+      },
+      {
+        "q": "What can it change?",
+        "a": "A configured agent can change a checkout and propose a pull request. Use one disposable repository first, keep auto-merge off and review all suggested changes."
+      }
+    ],
+    "checkedOn": "December 20, 2026",
+    "installSource": "https://docs.propr.dev/docs/tutorials/setup-local"
+  },
+  "tools/nks-webdev-console": {
+    "heading": "Run a local PHP stack without a hosted account.",
+    "qas": [
+      {
+        "q": "Can I skip sign-in?",
+        "a": "Yes. The desktop app offers Continue without signing in. Account sync and cloud tunnels are optional. Downloads and catalog lookups still use the network by default."
+      },
+      {
+        "q": "What does it install?",
+        "a": "The desktop bundle includes the daemon; you choose PHP and Apache runtimes separately. The public binary catalog is configurable and has an open-source server implementation."
+      },
+      {
+        "q": "What should I change on my machine?",
+        "a": "Start with a local sample site and no tunnel. Hosts-file and HTTPS certificate changes affect your machine, so enable them only when you need them."
+      }
+    ],
+    "checkedOn": "December 20, 2026",
+    "installSource": "https://github.com/nks-hub/webdev-console/releases/tag/v0.5.11"
+  },
+  "tools/netwatch": {
+    "heading": "See which part of a connection is slow from one Windows terminal.",
+    "qas": [
+      {
+        "q": "Where does it run?",
+        "a": "It is a portable Windows 10/11 console app built for .NET Framework 4.8. It does not need an installer or an administrator account for ordinary diagnostics."
+      },
+      {
+        "q": "What goes over the network?",
+        "a": "By default it pings public targets, traces a route and runs a Cloudflare speed test with an Ookla fallback. The speed test transfers synthetic bytes and can use bandwidth; turn it off in the configuration if you only need latency."
+      },
+      {
+        "q": "Are reports private?",
+        "a": "Files stay in the local logs folder. CSV and HTML can include network identifiers such as IP addresses, hostnames or Wi-Fi names; read yours before attaching it to a ticket."
+      }
+    ],
+    "checkedOn": "December 20, 2026",
+    "installSource": "https://github.com/nks-hub/netwatch/releases/tag/v1.0.0"
+  },
+  "tools/bitmatch": {
+    "heading": "Make and check two copies of a card before you reuse it.",
+    "qas": [
+      {
+        "q": "How should I try it first?",
+        "a": "Use spare footage, your actual card reader and two separate physical drives. Leave the optional ParaShoot handoff off on the first run."
+      },
+      {
+        "q": "What does verification check?",
+        "a": "Standard reads back each backup and checks it with SHA-256. Quick checks file sizes only. Quick mode does not verify contents or mark a card safe to erase."
+      },
+      {
+        "q": "When should I keep the card?",
+        "a": "If a copy failed or you excluded files or chose only a selection, keep the card and check History before reusing it. A result covers only the files that were checked."
+      }
+    ],
+    "checkedOn": "December 20, 2026",
+    "installSource": "https://github.com/BitmatchApp/Bitmatch/releases/tag/v0.3.2"
+  },
+  "tools/qino-cms": {
+    "heading": "Edit in place, and check what the starter logs before going live.",
+    "qas": [
+      {
+        "q": "What does the starter record by default?",
+        "a": "Even signed-out requests can log IP address, client and session IDs, URL and referrer, and may include submitted form data in your database. Selected fields are masked, but the records are not anonymous. The first-party client ID cookie requests a five-year lifetime."
+      },
+      {
+        "q": "Can I turn off logging or count on a 30-day limit?",
+        "a": "No supported off switch was found in v0.8.0. Daily cleanup prunes only unreferenced log rows older than 30 days, so records linked from elsewhere can remain longer."
+      },
+      {
+        "q": "Does self-hosting mean no outbound connections?",
+        "a": "No. The reviewed request logging path writes to the configured database and showed no forwarding to the publisher. Separately, the starter includes an asset proxy that can fetch remote files when they are not cached."
+      }
+    ],
+    "checkedOn": "December 20, 2026",
+    "installSource": "https://docs.qino.schwups.ch/en/docs/cms-starter/"
+  },
+  "tools/canonry": {
+    "heading": "Check site readiness without paying for an AI query.",
+    "qas": [
+      {
+        "q": "What can I measure without a key?",
+        "a": "Agent Readiness checks a site you control for crawlability and structure. It makes requests to that site but does not need a model provider."
+      },
+      {
+        "q": "Can a local model measure citations?",
+        "a": "No. A local OpenAI-compatible endpoint can measure mentions in answer text. Canonry records citations as not measured for it, not as missing citations."
+      },
+      {
+        "q": "What may cost money?",
+        "a": "Hosted models, search grounding and external SEO and ads data can require other accounts, keys or paid usage. Connect only the data sources you actually need."
+      }
+    ],
+    "checkedOn": "December 20, 2026",
+    "installSource": "https://docs.canonry.ai/deployment/"
+  },
+  "tools/clientst0r": {
+    "heading": "Keep tickets and customer documentation together without turning on AI.",
+    "qas": [
+      {
+        "q": "Do tickets and documents require an AI provider?",
+        "a": "No. Both are core records in the app. The installation-wide PSA AI setting defaults off. AI, mail, single sign-on and other integrations are separate decisions."
+      },
+      {
+        "q": "What does the Docker setup need?",
+        "a": "Docker Engine 24 or newer, Compose 2.24 or newer, disk for the app and database, HTTPS and fresh secrets in the environment file."
+      },
+      {
+        "q": "What should I check before adding customer records?",
+        "a": "Test roles, backup and restore, and record visibility with fictional customers. Keep a protected off-server copy of APP_MASTER_KEY; restored vault data depends on it."
+      }
+    ],
+    "checkedOn": "December 20, 2026",
+    "installSource": "https://github.com/agit8or1/clientst0r/blob/v3.17.913/docs/docker.md"
+  },
+  "tools/st0r": {
+    "heading": "Read backup health in one place, then verify recovery yourself.",
+    "qas": [
+      {
+        "q": "Does St0r replace UrBackup?",
+        "a": "No. Run it on the same Ubuntu or Debian host as an existing UrBackup Server. It needs access to that server's local state and storage."
+      },
+      {
+        "q": "Has offsite recovery been proven?",
+        "a": "The project says offsite replication and recovery drills have CI coverage but have not been verified in a real installation. Replication does not give you an immutable backup."
+      },
+      {
+        "q": "What can the installer change?",
+        "a": "The guided path changes packages and the default Nginx site. Review the manual install and proxy guidance if the server already hosts other services."
+      }
+    ],
+    "checkedOn": "December 20, 2026",
+    "installSource": "https://github.com/agit8or1/St0r/blob/v3.2.162/docs/installation.md"
+  },
+  "tools/buildlume": {
+    "heading": "Package an Apple-platform build without sending it to a hosted build service.",
+    "qas": [
+      {
+        "q": "What does Buildlume itself require?",
+        "a": "macOS 13 or newer and a full Xcode installation with the necessary platform SDKs. Buildlume is MIT; Xcode is separate Apple software."
+      },
+      {
+        "q": "Do I need iCloud or a GitHub account?",
+        "a": "No for local builds. Choose a writable local folder. iCloud, mounted network storage and GitHub publishing are separate choices."
+      },
+      {
+        "q": "Is the download notarized?",
+        "a": "Upstream says the distributed app is ad-hoc signed and not Apple-notarized. macOS may block it; use the documented build-from-source route rather than bypassing system protections."
+      }
+    ],
+    "checkedOn": "December 20, 2026",
+    "installSource": "https://github.com/YamBN/Buildlume/tree/v1.10.0#readme"
+  },
+  "tools/opnmanager": {
+    "heading": "See firewall health and configuration drift across your OPNsense sites.",
+    "qas": [
+      {
+        "q": "Which firewalls are validated?",
+        "a": "The maintainer reports live validation on OPNsense 26.7. pfSense CE and Plus are lab and fixture only; writes are gated to lab-designated devices."
+      },
+      {
+        "q": "What do I run?",
+        "a": "A Linux web server and database, plus a signed agent on each OPNsense firewall. The firewalls connect out to the manager over HTTPS."
+      },
+      {
+        "q": "Where should I start?",
+        "a": "Enroll one disposable firewall and check drift and backups before trying a write. Do not assume every configuration action has been exercised on live hardware; keep independent access and a restore plan."
+      }
+    ],
+    "checkedOn": "December 20, 2026",
+    "installSource": "https://github.com/agit8or1/OPNMGR/blob/v3.81.3/README.md#quick-start"
+  },
+  "tools/rem0te": {
+    "heading": "Run Windows fleet monitoring and remote support from your own server.",
+    "qas": [
+      {
+        "q": "Is RustDesk Pro required?",
+        "a": "No. Rem0te runs the portal and agents. Remote desktop sessions use a separate self-hosted RustDesk OSS server and client."
+      },
+      {
+        "q": "What can I expect on other platforms?",
+        "a": "Linux and macOS agents report information read-only; they do not offer Windows endpoint actions. The project reports no real-host installs for those agents at this release."
+      },
+      {
+        "q": "How much has run for real?",
+        "a": "Upstream reports four production Windows PCs and distinguishes those observations from simulation and lab testing. Check the evidence for the session restriction or endpoint action you need before relying on it."
+      }
+    ],
+    "checkedOn": "December 20, 2026",
+    "installSource": "https://github.com/agit8or1/rem0te/blob/v0.191.2/docs/setup.md"
+  },
+  "tools/edgedepth-terminal": {
+    "heading": "Compare resting orders with actual trades in live markets or a recorded replay.",
+    "qas": [
+      {
+        "q": "Do I need a paid account?",
+        "a": "No. The local terminal replays compatible packs without an EdgeDepth account, and the separate community gateway uses a public exchange feed without an API key."
+      },
+      {
+        "q": "Does everything stay offline?",
+        "a": "Playback is local with a cached or self-served pack. The public sample library fetches publisher-hosted recordings, and the live gateway connects to Binance. An uncached remote pack still needs network access."
+      },
+      {
+        "q": "What is missing from this setup?",
+        "a": "The community gateway does not supply server-derived analytics such as VPIN. There is no public pack exporter, and the terminal is for analysis and replay, not order execution."
+      }
+    ],
+    "checkedOn": "December 20, 2026",
+    "installSource": "https://github.com/edgedepthhq/edgedepth-terminal/blob/v0.6.0/docs/SETUP.md"
+  },
+  "tools/orbi": {
+    "heading": "Put a GitHub issue in a queue and let a self-hosted runner attempt a pull request.",
+    "qas": [
+      {
+        "q": "What do I run?",
+        "a": "A Linux runner with GitHub CLI and Pi, plus a model provider you choose. Orbi Cloud is optional, and provider charges and data handling depend on what you configure."
+      },
+      {
+        "q": "Can it merge without a person?",
+        "a": "Yes. Orbi can auto-merge after its own checks. Those checks are not human approval. Start with a disposable repo and require human review through separate branch protection that the runner cannot bypass."
+      },
+      {
+        "q": "Will my model finish the job?",
+        "a": "A compatible endpoint and a working connection are prerequisites, not a guarantee. Try a small issue and inspect the resulting changes yourself."
+      }
+    ],
+    "checkedOn": "December 20, 2026",
+    "installSource": "https://docs.orbi.build/getting-started"
+  }
 }
