@@ -1,6 +1,6 @@
 ---
 title: "Canonry"
-description: "Check how your site is structured and track when selected AI models mention your brand or cite your pages."
+description: "Track AI mentions and citations, then compare them with server logs and visits from AI products."
 added: 2026-12-20
 category: Analytics
 tags:
@@ -22,7 +22,7 @@ screenshot:
   captionNote: "Publisher's site-readiness example from the v7.200.0 repository."
 ---
 
-Canonry keeps a history of answers to questions related to your site and lets you see which models mention or cite it. Its separate readiness checks report problems with crawlability and site structure without a model. The self-hosted app uses SQLite.
+Canonry is a self-hosted tool that tracks where selected AI models mention your brand or cite your pages. Import access logs or connect a supported source to see which pages AI crawlers and assistants fetch and which visits come from AI products. Compare citations and traffic by page over the same period; a crawl, a citation and a visit are different signals. Agent Readiness is a separate check for crawlability and site structure that does not need a model provider. The self-hosted app uses SQLite.
 
 ## Quick start
 
@@ -45,5 +45,6 @@ Create a project for a website you control. Run a small Agent Readiness scan fir
 ## Documentation
 
 - [Official setup and operating notes](https://docs.canonry.ai/deployment/)
+- [Compare crawls, citations and referrals](https://docs.canonry.ai/guides/crawlers-citations-referrals/)
 - [Recorded v7.200.0 release](https://github.com/Canonry/canonry/releases/tag/v7.200.0)
 - [Source and license](https://github.com/Canonry/canonry)

@@ -4019,7 +4019,7 @@
     "installSource": "https://docs.qino.schwups.ch/en/docs/cms-starter/"
   },
   "tools/canonry": {
-    "heading": "Check site readiness without paying for an AI query.",
+    "heading": "See what AI answers cite and what reaches your site.",
     "qas": [
       {
         "q": "What can I measure without a key?",
