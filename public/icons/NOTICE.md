@@ -13,9 +13,10 @@ Files ending in `-dark` are shown only in dark mode. Changes made here are
 limited to what each entry lists: resizing PNGs for the web, recoloring
 Umami's monochrome mark so it stays legible on this site's backgrounds,
 and stripping the decorative CSS animation from Parrot's site SVG so the
-mark renders statically. Nothing was redrawn or substituted. Where a
-project restricts logo use, the listing shows no icon rather than a
-substitute (currently: Joplin, permission requested and pending).
+mark renders statically. Nothing was redrawn or substituted. Where there
+is no usable official square logo, or its terms need permission we do not
+have, the listing shows our own two-letter mark and says on the page that
+it is ours.
 
 ## actual-budget.png
 - Project: Actual Budget
@@ -886,7 +887,7 @@ The official writing-about page asks for advance contact for logos and other vis
 - Project: BitMatch
 - Official icon: https://bitmatchapp.github.io/assets/icon.png?v=032
 - Branding terms: https://github.com/BitmatchApp/Bitmatch/blob/v0.3.2/BRANDING.md
-- The project directs prospective users of its branding to get in touch. No icon or substitute mark is included.
+- The project directs prospective users of its branding to get in touch. Their icon is not used. The listing shows the FOSS Index's own two-letter mark.
 
 ## qino-cms.svg
 - Project: Qino CMS
@@ -1063,3 +1064,21 @@ The official writing-about page asks for advance contact for logos and other vis
 
 ## AIGov Core
 - Original two-letter mark made for the FOSS Index. It is not the project's logo.
+
+## joplin.svg
+- Project: Joplin
+- Source: https://github.com/laurent22/joplin/blob/dev/Assets/JoplinIcon.svg
+- Used with permission: the Joplin team approved the icon for this listing by email on November 10, 2026. The mark belongs to the project.
+- Changes: none.
+
+## bootvine-mark.svg
+- Original two-letter mark made for the FOSS Index for bootvine. It is not the project's logo.
+
+## bitmatch-mark.svg
+- Original two-letter mark made for the FOSS Index for BitMatch. It is not the project's logo.
+
+## synapse-mark.svg
+- Original two-letter mark made for the FOSS Index for Synapse. It is not the project's logo.
+
+## hermes-agent-mark.svg
+- Original two-letter mark made for the FOSS Index for Hermes Agent. It is not the project's logo.

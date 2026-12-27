@@ -5,6 +5,9 @@ added: 2026-12-20
 category: Backup
 tags:
 - Local-first
+icon: bitmatch-mark.svg
+mark: BM
+iconOriginal: true
 repository: https://github.com/bitmatchapp/bitmatch
 license: MIT
 screenshot:

@@ -27,8 +27,7 @@ serves a web page for browsing, downloading folders as zip files, uploading
 and editing, plus WebDAV so you can mount it. It also supports accounts and
 access rules, resumable transfers and optional HTTPS.
 
-Dufs has no logo of its own that we could find in its repository, so this
-listing shows no icon. It is dual licensed: you may use it under either MIT
+It is dual licensed: you may use it under either MIT
 or Apache-2.0.
 
 Out of the box it serves read-only. The `-A` flag in the example below

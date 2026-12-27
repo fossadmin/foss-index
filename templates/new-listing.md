@@ -15,9 +15,10 @@ tags:
 - <tag>
 icon: <slug.svg-or-png>        # file must exist in public/icons/
 mark: <Two letters>            # fallback monogram
-# Restricted assets: if the project requires logo permission we do not have,
-# omit BOTH icon and mark - a real icon or nothing, never a substitute - and
-# add the listing to NO_ICON in scripts/listing-structure.test.mjs.
+# No usable official square logo, or its terms need permission we do not
+# have: use our own two-letter mark (public/icons/<slug>-mark.svg, same style
+# as the existing ones) and set iconOriginal: true so the page says it is ours.
+# Never leave the icon empty.
 repository: <https://... official source repo>
 license: <SPDX id, verified against the repo's license file>
 funding:

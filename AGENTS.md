@@ -50,6 +50,8 @@ it that way.
 - Icon and screenshot: the project's official material used under its stated
   terms (with NOTICE.md entries), or our own capture of the running software.
   If the asset terms require permission, ask first or ship without the image.
+  An icon is never left empty: with no usable official square logo, use our
+  own two-letter mark and set `iconOriginal: true`.
   Never use images scraped from search results. Screenshot captions identify
   their source.
 - All links official: project-owned sites, docs, repos and funding pages.

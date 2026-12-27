@@ -6,6 +6,9 @@ category: Communication
 tags:
 - Self-hosted
 - NixOS module
+icon: synapse-mark.svg
+mark: SY
+iconOriginal: true
 repository: https://github.com/element-hq/synapse
 license: AGPL-3.0-or-later
 nixosModule: services.matrix-synapse

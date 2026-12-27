@@ -6,6 +6,9 @@ category: Infrastructure
 tags:
 - AI agents
 - Command line
+icon: hermes-agent-mark.svg
+mark: HA
+iconOriginal: true
 repository: https://github.com/NousResearch/hermes-agent
 license: MIT
 ---
