@@ -25,6 +25,8 @@ OpenSCAD makes 3D models from text. You describe a shape in code, and change its
 
 The repository's COPYING file is the GNU GPL version 2, with an added exception that allows linking with the CGAL library.
 
+The [latest stable release](https://github.com/openscad/openscad/releases/tag/openscad-2021.01) dates to February 2021.
+
 ## Quick start
 
 *Checked against the project's own documentation on November 9, 2026. Commands are copied from the project's pages, or from Flathub and Homebrew where the section says so.*

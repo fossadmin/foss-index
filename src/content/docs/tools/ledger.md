@@ -31,6 +31,8 @@ Ledger is a double-entry accounting program for the Unix command line. You keep 
 
 The repository's LICENSE.md is the BSD 3-clause license. GitHub labels it "Other", but the text has the three clauses, including no endorsement.
 
+The [latest stable release](https://github.com/ledger/ledger/releases/tag/v3.4.1) dates to October 2025.
+
 ## Quick start
 
 *Checked against the project's own documentation on November 9, 2026. Commands are copied from the project's pages, or from Flathub and Homebrew where the section says so.*
