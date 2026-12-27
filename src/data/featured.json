@@ -1,15 +1,19 @@
 {
-  "week": "2026-W51",
+  "week": "2026-W52",
   "picks": [
-    "tools/voxtype",
-    "tools/ublock-origin"
+    "tools/bleachbit",
+    "tools/ollama"
   ],
-  "random": "tools/opensuse",
-  "draw": "All three slots use the fixed December 13 draw from live listed tools, excluding all previously featured tools and the three reserved for W50.",
+  "random": "tools/node-red",
+  "draw": "All three slots come from a random December 27 draw from live listed tools, excluding all previously featured tools. The three next tools were drawn at the same time for W53.",
   "previous": [
-    "tools/paperless-ngx",
-    "tools/kopia",
-    "tools/penpot"
+    "tools/voxtype",
+    "tools/ublock-origin",
+    "tools/opensuse"
   ],
-  "next": []
+  "next": [
+    "tools/rem0te",
+    "tools/ledger",
+    "tools/omni-tools"
+  ]
 }
