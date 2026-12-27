@@ -14,6 +14,7 @@ import setupPrompts from '../data/setup-prompts.json';
 import SetupPrompt from '../components/SetupPrompt.astro';
 import QuickStartPairing from '../components/QuickStartPairing.astro';
 import { buildSetupPrompts } from '../lib/setup-prompt-text.js';
+import { toolFeedPath } from '../lib/feeds.mjs';
 export async function getStaticPaths() { return (await getCollection('docs')).map(entry => ({ params: { slug: entry.id }, props: { entry } })); }
 const { entry } = Astro.props;
 const { Content } = await render(entry);
@@ -66,6 +67,7 @@ const links = [
       <p>No release-notes excerpt is recorded here.</p>
       {tool.release.url && <a href={tool.release.url}>Open the project's release source ↗</a>}
     </div>)}
+    {tool && <p class="privacy-note"><a href={toolFeedPath(entry.id)}>RSS feed for {data.title}</a></p>}
     {(platformSupport as Record<string, any>)[entry.id] && <PlatformSupport record={(platformSupport as Record<string, any>)[entry.id]} />}
     {brief && <h2 class="brief-tagline">{brief.heading}</h2>}
     {shot && <figure class="shot" data-shot>{preview

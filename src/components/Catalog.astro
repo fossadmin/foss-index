@@ -117,6 +117,14 @@ const measureAttrs = (id: string) => !selected && cardPlacement.has(id) ? { 'dat
     <p class="no-js-note">Search and Saved need JavaScript. To use them, allow scripts for this site in your browser. You can still browse all tools and read setup guides with scripts blocked.</p>
     <p class="privacy-note" hidden data-alternative-note role="status" aria-live="polite"></p>
     <div class="list-heading"><h2 data-list-heading>{selected?.name ?? 'All tools'}</h2><p role="status" aria-live="polite" data-result-count>{visible.length} {visible.length === 1 ? 'tool' : 'tools'}</p><p class="sort-note">Featured first, then A-Z</p><div class="list-tools"><div class="view-toggle" role="group" aria-label="Listing layout" data-view-toggle><button type="button" data-view-option="compact" aria-pressed="true"><svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>Compact</button><button type="button" data-view-option="detail" aria-pressed="false"><svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="13" y="4" width="7" height="7" rx="1" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="4" y="13" width="7" height="7" rx="1" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="13" y="13" width="7" height="7" rx="1" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>Detail</button></div><button class="random-pick" data-random type="button" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="16 3 21 3 21 8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><line x1="4" y1="20" x2="21" y2="3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><polyline points="21 16 21 21 16 21" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><line x1="15" y1="15" x2="21" y2="21" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><line x1="4" y1="4" x2="9" y2="9" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>Surprise me</button></div></div>
+    {!selected && <p class="privacy-note"><a href={`${import.meta.env.BASE_URL}feeds/`}>RSS feeds</a></p>}
+    {!selected && <div class="saved-subscriptions" data-saved-subscriptions hidden>
+      <h3>Follow your saved tools in a feed reader</h3>
+      <p>Download an OPML file and import it as separate subscriptions. Changes to your saved list do not sync.</p>
+      <label><input type="checkbox" data-saved-include-new /> Also include newly added tools</label>
+      <button type="button" data-saved-opml disabled>Download OPML</button>
+      <p data-saved-opml-status role="status"></p>
+    </div>}
     <ul class="tool-list" data-view="compact" data-tool-list>
       {ordered.map((tool, toolIndex) => <li class:list={["tool-item", {"no-mark": !(tool.data.icon || tool.data.iconLink || tool.data.mark)}]} data-tool data-tool-id={tool.id} {...measureAttrs(tool.id)} data-alternative-names={JSON.stringify((alternativeSearch as Record<string, { names: string[] }>)[tool.id]?.names ?? [])} data-search-text={`${tool.data.title} ${tool.data.description} ${tool.broadCategory} ${tool.tags.join(" ")} ${platformSearch((platformSupport as Record<string, any>)[tool.id])} ${tool.license}`.toLowerCase()}>
         <a class="tool-row" href={tool.href} data-umami-event="card-click" data-umami-event-tool={tool.id} data-umami-event-placement={featuredRank.has(tool.id) ? 'featured' : 'regular'}>
@@ -215,6 +223,7 @@ const measureAttrs = (id: string) => !selected && cardPlacement.has(id) ? { 'dat
   }
 </script>
 <script>
+  import { savedOpml } from '../lib/feeds.mjs';
   import { matchTool } from '../lib/search.mjs';
   const input = document.querySelector<HTMLInputElement>('[data-search]');
   const rows = [...document.querySelectorAll<HTMLElement>('[data-tool]')];
@@ -229,13 +238,39 @@ const measureAttrs = (id: string) => !selected && cardPlacement.has(id) ? { 'dat
   const alternativeNote = document.querySelector<HTMLElement>('[data-alternative-note]');
   const alternativeNames = new Map(rows.map(row => [row, JSON.parse(row.dataset.alternativeNames ?? '[]')]));
   const baseHeading = headingEl?.textContent ?? '';
+  const subscriptions = document.querySelector<HTMLElement>('[data-saved-subscriptions]');
+  const includeNew = document.querySelector<HTMLInputElement>('[data-saved-include-new]');
+  const exportButton = document.querySelector<HTMLButtonElement>('[data-saved-opml]');
+  const exportStatus = document.querySelector<HTMLElement>('[data-saved-opml-status]');
+  const feedTools = rows.map(row => ({ id: row.dataset.toolId!, title: row.querySelector('.tool-name')?.firstChild?.textContent?.trim() ?? row.dataset.toolId! }));
   const savedIds = () => {
     try {
       const v = JSON.parse(localStorage.getItem('foss-index:saved') || '[]');
       return Array.isArray(v) ? v : [];
     } catch { return []; }
   };
+  const syncExport = () => {
+    if (subscriptions) subscriptions.hidden = location.hash !== '#saved';
+    const saved = new Set(savedIds());
+    if (exportButton) exportButton.disabled = !includeNew?.checked && !feedTools.some(tool => saved.has(tool.id));
+    if (exportStatus) exportStatus.textContent = '';
+  };
+  includeNew?.addEventListener('change', syncExport);
+  exportButton?.addEventListener('click', () => {
+    const file = savedOpml(savedIds(), feedTools, includeNew?.checked ?? false);
+    if (!file.count) return;
+    const href = URL.createObjectURL(new Blob([file.text], { type: 'text/x-opml; charset=utf-8' }));
+    const a = document.createElement('a');
+    a.href = href;
+    a.download = 'foss-index-saved.opml';
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(href), 1000);
+    if (exportStatus) exportStatus.textContent = `Prepared ${file.count} ${file.count === 1 ? 'subscription' : 'subscriptions'} to import.`;
+  });
   const apply = () => {
+    syncExport();
     const query = input?.value ?? '';
     const matchedAlternatives = new Set<string>();
     const savedMode = location.hash === '#saved';
@@ -282,3 +317,13 @@ const measureAttrs = (id: string) => !selected && cardPlacement.has(id) ? { 'dat
   document.addEventListener('foss-index:saved-changed', apply);
   apply();
 </script>
+
+<style is:global>
+.saved-subscriptions { border: 1px solid var(--line); border-radius: .5rem; padding: .85rem 1rem; margin-block: .75rem 1.25rem; }
+.saved-subscriptions h3, .saved-subscriptions p { margin: 0 0 .45rem; }
+.saved-subscriptions label { display: block; margin-block: .4rem; }
+.saved-subscriptions button { font: inherit; cursor: pointer; margin-block: .35rem; padding: .45rem .8rem; color: inherit; background: transparent; border: 1px solid currentColor; border-radius: .3rem; }
+.saved-subscriptions button:not(:disabled):hover { text-decoration: underline; }
+.saved-subscriptions button:disabled { cursor: default; opacity: .55; }
+[data-saved-opml-status]:empty { display: none; }
+</style>
