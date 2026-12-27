@@ -3903,5 +3903,227 @@
       }
     ],
     "note": "No official phone app."
+  },
+  "tools/termexo": {
+    "checkedOn": "2026-12-27",
+    "platforms": [
+      {
+        "name": "Linux",
+        "kind": "Desktop app",
+        "url": "https://github.com/gemron/Termexo/releases/latest"
+      },
+      {
+        "name": "Windows",
+        "kind": "Desktop app",
+        "url": "https://github.com/gemron/Termexo/releases/latest"
+      },
+      {
+        "name": "macOS",
+        "kind": "Desktop app",
+        "url": "https://github.com/gemron/Termexo/releases/latest"
+      }
+    ],
+    "note": "Desktop builds for all three. Remote phone access is a separate optional feature."
+  },
+  "tools/open-wearables": {
+    "checkedOn": "2026-12-27",
+    "note": "A server with a web developer portal. Other host systems that run Docker were not checked.",
+    "server": {
+      "label": "a self-hosted Open Wearables server",
+      "platforms": [
+        {
+          "name": "Linux",
+          "kind": "Docker Compose",
+          "url": "https://github.com/the-momentum/open-wearables#readme"
+        }
+      ]
+    },
+    "clients": [
+      {
+        "name": "Web",
+        "kind": "Developer portal",
+        "url": "https://github.com/the-momentum/open-wearables#readme"
+      }
+    ]
+  },
+  "tools/busabase": {
+    "checkedOn": "2026-12-27",
+    "note": "The local edition serves a browser interface on your own machine. The npm route was not tested on every system.",
+    "server": {
+      "label": "a local Busabase server",
+      "platforms": [
+        {
+          "name": "Linux",
+          "kind": "Docker or Node.js",
+          "url": "https://github.com/busabase/busabase#readme"
+        }
+      ]
+    },
+    "clients": [
+      {
+        "name": "Web",
+        "kind": "Browser interface",
+        "url": "https://github.com/busabase/busabase#readme"
+      }
+    ]
+  },
+  "tools/mikrotik-mcp": {
+    "checkedOn": "2026-12-27",
+    "platforms": [
+      {
+        "name": "Linux",
+        "kind": "Bun MCP server with local dashboard",
+        "url": "https://github.com/mikrotik-mcp/mikrotik-mcp#readme"
+      },
+      {
+        "name": "macOS",
+        "kind": "Bun MCP server with local dashboard",
+        "url": "https://github.com/mikrotik-mcp/mikrotik-mcp#readme"
+      }
+    ],
+    "note": "Runs on Bun and manages a RouterOS device over the network."
+  },
+  "tools/network-doctor": {
+    "checkedOn": "2026-12-27",
+    "platforms": [
+      {
+        "name": "Linux",
+        "kind": "Terminal app",
+        "url": "https://github.com/heymaikol/network-doctor/releases/latest"
+      },
+      {
+        "name": "Windows",
+        "kind": "Terminal app",
+        "url": "https://github.com/heymaikol/network-doctor/releases/latest"
+      },
+      {
+        "name": "macOS",
+        "kind": "Terminal app",
+        "url": "https://github.com/heymaikol/network-doctor/releases/latest"
+      }
+    ],
+    "note": "A command-line tool."
+  },
+  "tools/smartcompanion-audioguide": {
+    "checkedOn": "2026-12-27",
+    "platforms": [
+      {
+        "name": "Web",
+        "kind": "Progressive Web App you build and host",
+        "url": "https://github.com/smartcompanion-app/audioguide-app#readme"
+      }
+    ],
+    "note": "A static web app template. Visitors open it in a mobile browser."
+  },
+  "tools/godlint": {
+    "checkedOn": "2026-12-27",
+    "platforms": [
+      {
+        "name": "Linux",
+        "kind": "Command-line tool",
+        "url": "https://github.com/tomerwave/godlint/releases/latest"
+      },
+      {
+        "name": "Windows",
+        "kind": "Command-line tool",
+        "url": "https://github.com/tomerwave/godlint/releases/latest"
+      },
+      {
+        "name": "macOS",
+        "kind": "Command-line tool",
+        "url": "https://github.com/tomerwave/godlint/releases/latest"
+      }
+    ],
+    "note": "Prebuilt binaries and package-manager installs."
+  },
+  "tools/trishul-snmp": {
+    "checkedOn": "2026-12-27",
+    "platforms": [
+      {
+        "name": "Linux",
+        "kind": "Python 3.10+ library and CLI",
+        "url": "https://github.com/tosumitdhaka/trishul-snmp#installation"
+      }
+    ],
+    "note": "A pure Python package. We listed Linux only and did not check other systems."
+  },
+  "tools/proxy-workbench": {
+    "checkedOn": "2026-12-27",
+    "platforms": [
+      {
+        "name": "Linux",
+        "kind": "App",
+        "url": "https://github.com/DavidVoitenko/proxy-workbench/releases/latest"
+      },
+      {
+        "name": "Windows",
+        "kind": "App",
+        "url": "https://github.com/DavidVoitenko/proxy-workbench/releases/latest"
+      },
+      {
+        "name": "macOS",
+        "kind": "App",
+        "url": "https://github.com/DavidVoitenko/proxy-workbench/releases/latest"
+      },
+      {
+        "name": "Android",
+        "kind": "App",
+        "url": "https://github.com/DavidVoitenko/proxy-workbench/releases/latest"
+      }
+    ],
+    "note": "iPhone and iPad use a separate third-party app with a profile and are not listed here."
+  },
+  "tools/voxtmini": {
+    "checkedOn": "2026-12-27",
+    "platforms": [
+      {
+        "name": "macOS",
+        "kind": "Menu bar app (Apple silicon, macOS 15+)",
+        "url": "https://github.com/hehehai/VoxtMini/releases"
+      }
+    ],
+    "note": "Mac only."
+  },
+  "tools/agent-teams-ai": {
+    "checkedOn": "2026-12-27",
+    "platforms": [
+      {
+        "name": "Linux",
+        "kind": "Desktop app",
+        "url": "https://github.com/777genius/agent-teams-ai/releases/latest"
+      },
+      {
+        "name": "Windows",
+        "kind": "Desktop app",
+        "url": "https://github.com/777genius/agent-teams-ai/releases/latest"
+      },
+      {
+        "name": "macOS",
+        "kind": "Desktop app",
+        "url": "https://github.com/777genius/agent-teams-ai/releases/latest"
+      }
+    ],
+    "note": "Desktop app. The project says a web version is still in development."
+  },
+  "tools/aigov-core": {
+    "checkedOn": "2026-12-27",
+    "note": "A service you call through its HTTP API or command line.",
+    "server": {
+      "label": "a self-hosted AIGov Core service",
+      "platforms": [
+        {
+          "name": "Linux",
+          "kind": "Docker Compose",
+          "url": "https://github.com/AIGovDev/aigov-core#try-it-locally"
+        }
+      ]
+    },
+    "clients": [
+      {
+        "name": "Linux",
+        "kind": "HTTP API and govai CLI",
+        "url": "https://github.com/AIGovDev/aigov-core#readme"
+      }
+    ]
   }
 }

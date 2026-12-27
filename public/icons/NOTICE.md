@@ -1003,3 +1003,63 @@ The official writing-about page asks for advance contact for logos and other vis
 - Source: https://github.com/bitcoin/bitcoin/blob/9d9b97ec4d1c546455f184a86639e933fc8b63d0/share/pixmaps/bitcoin256.png
 - Terms: public domain per contrib/debian/copyright. Shown only to identify the project; no endorsement implied.
 - Changes: resized to at most 128 px.
+
+## Termexo
+- Project: Termexo
+- Source: https://github.com/gemron/Termexo
+- Terms: published in the MIT repository. Shown only to identify the project; no endorsement implied.
+- Changes: resized to at most 128 px.
+
+## Open Wearables
+- Project: Open Wearables
+- Source: https://github.com/the-momentum/open-wearables
+- Terms: published in the MIT repository. Shown only to identify the project; no endorsement implied.
+- Changes: resized to at most 128 px.
+
+## Busabase
+- Project: Busabase
+- Source: https://github.com/busabase/busabase
+- Terms: published in the MIT repository. Shown only to identify the project; no endorsement implied.
+- Changes: none.
+
+## MikroTik MCP
+- Project: MikroTik MCP
+- Source: https://github.com/mikrotik-mcp/mikrotik-mcp
+- Terms: published in the MIT repository. Shown only to identify the project; no endorsement implied.
+- Changes: square mark cropped from the logo lockup.
+
+## Network Doctor
+- Original two-letter mark made for the FOSS Index. It is not the project's logo.
+
+## SmartCompanion Audioguide
+- Original two-letter mark made for the FOSS Index. It is not the project's logo.
+
+## Godlint
+- Project: Godlint
+- Source: https://github.com/tomerwave/godlint
+- Terms: published in the MIT repository. Shown only to identify the project; no endorsement implied.
+- Changes: none.
+
+## Trishul SNMP
+- Original two-letter mark made for the FOSS Index. It is not the project's logo.
+
+## Proxy Workbench
+- Project: Proxy Workbench
+- Source: https://github.com/DavidVoitenko/proxy-workbench
+- Terms: published in the AGPL-3.0 repository. Shown only to identify the project; no endorsement implied.
+- Changes: resized to at most 128 px.
+
+## VoxtMini
+- Project: VoxtMini
+- Source: https://github.com/hehehai/VoxtMini
+- Terms: published in the Apache-2.0 repository. Shown only to identify the project; no endorsement implied.
+- Changes: none.
+
+## Agent Teams AI
+- Project: Agent Teams AI
+- Source: https://github.com/777genius/agent-teams-ai
+- Terms: published in the AGPL-3.0 repository. Shown only to identify the project; no endorsement implied.
+- Changes: resized to at most 128 px.
+
+## AIGov Core
+- Original two-letter mark made for the FOSS Index. It is not the project's logo.

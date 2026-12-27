@@ -2394,5 +2394,185 @@
     "note": "the project's contribution page."
    }
   ]
+ },
+ "tools/termexo": {
+  "checkedOn": "2026-12-27",
+  "routes": [
+   {
+    "label": "Contribute",
+    "href": "https://github.com/gemron/Termexo/blob/main/CONTRIBUTING.md",
+    "note": "the project's contribution guide."
+   },
+   {
+    "label": "Report an issue",
+    "href": "https://github.com/gemron/Termexo/issues",
+    "note": "bug reports and testing help."
+   }
+  ]
+ },
+ "tools/open-wearables": {
+  "checkedOn": "2026-12-27",
+  "routes": [
+   {
+    "label": "Contribute",
+    "href": "https://github.com/the-momentum/open-wearables/blob/main/CONTRIBUTING.md",
+    "note": "the project's contribution guide."
+   },
+   {
+    "label": "Report an issue",
+    "href": "https://github.com/the-momentum/open-wearables/issues",
+    "note": "bug reports and testing help."
+   }
+  ]
+ },
+ "tools/busabase": {
+  "checkedOn": "2026-12-27",
+  "routes": [
+   {
+    "label": "Contribute",
+    "href": "https://github.com/busabase/busabase/blob/main/.github/CONTRIBUTING.md",
+    "note": "the project's contribution guide."
+   },
+   {
+    "label": "Report an issue",
+    "href": "https://github.com/busabase/busabase/issues",
+    "note": "bug reports and testing help."
+   }
+  ]
+ },
+ "tools/mikrotik-mcp": {
+  "checkedOn": "2026-12-27",
+  "routes": [
+   {
+    "label": "Contribute",
+    "href": "https://github.com/mikrotik-mcp/mikrotik-mcp/blob/master/CONTRIBUTING.md",
+    "note": "the project's contribution guide."
+   },
+   {
+    "label": "Report an issue",
+    "href": "https://github.com/mikrotik-mcp/mikrotik-mcp/issues",
+    "note": "bug reports and testing help."
+   }
+  ]
+ },
+ "tools/network-doctor": {
+  "checkedOn": "2026-12-27",
+  "routes": [
+   {
+    "label": "Contribute",
+    "href": "https://github.com/heymaikol/network-doctor/blob/main/CONTRIBUTING.md",
+    "note": "the project's contribution guide."
+   },
+   {
+    "label": "Report an issue",
+    "href": "https://github.com/heymaikol/network-doctor/issues",
+    "note": "bug reports and testing help."
+   }
+  ]
+ },
+ "tools/smartcompanion-audioguide": {
+  "checkedOn": "2026-12-27",
+  "routes": [
+   {
+    "label": "Contribute",
+    "href": "https://github.com/smartcompanion-app/audioguide-app/blob/main/CONTRIBUTING.md",
+    "note": "the project's contribution guide."
+   },
+   {
+    "label": "Report an issue",
+    "href": "https://github.com/smartcompanion-app/audioguide-app/issues",
+    "note": "bug reports and testing help."
+   }
+  ]
+ },
+ "tools/godlint": {
+  "checkedOn": "2026-12-27",
+  "routes": [
+   {
+    "label": "Contribute",
+    "href": "https://github.com/tomerwave/godlint/blob/main/CONTRIBUTING.md",
+    "note": "the project's contribution guide."
+   },
+   {
+    "label": "Report an issue",
+    "href": "https://github.com/tomerwave/godlint/issues",
+    "note": "bug reports and testing help."
+   }
+  ]
+ },
+ "tools/trishul-snmp": {
+  "checkedOn": "2026-12-27",
+  "routes": [
+   {
+    "label": "Contribute",
+    "href": "https://github.com/tosumitdhaka/trishul-snmp/blob/main/.github/CONTRIBUTING.md",
+    "note": "the project's contribution guide."
+   },
+   {
+    "label": "Report an issue",
+    "href": "https://github.com/tosumitdhaka/trishul-snmp/issues",
+    "note": "bug reports and testing help."
+   }
+  ]
+ },
+ "tools/proxy-workbench": {
+  "checkedOn": "2026-12-27",
+  "routes": [
+   {
+    "label": "Contribute",
+    "href": "https://github.com/DavidVoitenko/proxy-workbench/blob/main/CONTRIBUTING.md",
+    "note": "the project's contribution guide."
+   },
+   {
+    "label": "Report an issue",
+    "href": "https://github.com/DavidVoitenko/proxy-workbench/issues",
+    "note": "bug reports and testing help."
+   }
+  ]
+ },
+ "tools/voxtmini": {
+  "checkedOn": "2026-12-27",
+  "routes": [
+   {
+    "label": "Contribute",
+    "href": "https://github.com/hehehai/VoxtMini/blob/main/CONTRIBUTING.md",
+    "note": "the project's contribution guide."
+   },
+   {
+    "label": "Report an issue",
+    "href": "https://github.com/hehehai/VoxtMini/issues",
+    "note": "bug reports and testing help."
+   }
+  ]
+ },
+ "tools/agent-teams-ai": {
+  "checkedOn": "2026-12-27",
+  "routes": [
+   {
+    "label": "Contribute",
+    "href": "https://github.com/777genius/agent-teams-ai/blob/main/.github/CONTRIBUTING.md",
+    "note": "the project's contribution guide."
+   },
+   {
+    "label": "Report an issue",
+    "href": "https://github.com/777genius/agent-teams-ai/issues",
+    "note": "bug reports and testing help."
+   }
+  ]
+ },
+ "tools/aigov-core": {
+  "checkedOn": "2026-12-27",
+  "routes": [
+   {
+    "label": "Contribute",
+    "href": "https://github.com/AIGovDev/aigov-core/blob/main/CONTRIBUTING.md",
+    "note": "the project's contribution guide."
+   },
+   {
+    "label": "Report an issue",
+    "href": "https://github.com/AIGovDev/aigov-core/issues",
+    "note": "bug reports and testing help."
+   }
+  ]
  }
 }
