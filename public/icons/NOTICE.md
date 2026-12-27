@@ -1065,8 +1065,11 @@ The official writing-about page asks for advance contact for logos and other vis
 ## AIGov Core
 - Original two-letter mark made for the FOSS Index. It is not the project's logo.
 
-## joplin-mark.svg
-- Original two-letter mark made for the FOSS Index for Joplin. It is not the project's logo.
+## joplin.svg
+- Project: Joplin
+- Source: https://github.com/laurent22/joplin/blob/dev/Assets/JoplinIcon.svg
+- Used with permission: the Joplin team approved the icon for this listing by email on November 10, 2026. The mark belongs to the project.
+- Changes: none.
 
 ## bootvine-mark.svg
 - Original two-letter mark made for the FOSS Index for bootvine. It is not the project's logo.

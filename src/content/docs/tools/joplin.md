@@ -3,9 +3,8 @@ title: "Joplin"
 description: "Note-taking apps with sync, in Markdown."
 added: 2026-11-10
 category: Notes
-icon: joplin-mark.svg
+icon: joplin.svg
 mark: JP
-iconOriginal: true
 repository: https://github.com/laurent22/joplin
 license: AGPL-3.0-or-later
 funding:
