@@ -4169,5 +4169,30 @@
     ],
     "checkedOn": "December 20, 2026",
     "installSource": "https://docs.orbi.build/getting-started"
-  }
+  },
+ "tools/synapse": {
+  "heading": "Matrix is the protocol. Synapse runs your homeserver.",
+  "qas": [
+   {
+    "q": "Does it include a chat app?",
+    "a": "No. People connect using a separate Matrix client. This listing covers standalone open-source Synapse, not Synapse Pro or the full Element Server Suite."
+   },
+   {
+    "q": "Where does the data live?",
+    "a": "Your server stores local accounts, room data and media. Federated rooms can have copies on other participating servers; self-hosting does not keep all room data only on your machine."
+   },
+   {
+    "q": "What will I maintain?",
+    "a": "Database, media and signing-key backups, upgrades, HTTPS, federation routing, user access and abuse handling. PostgreSQL is recommended for production; the small SQLite recipe is a local trial."
+   }
+  ],
+  "actions": [
+   {
+    "label": "Give back",
+    "href": "#project-support"
+   }
+  ],
+  "checkedOn": "December 20, 2026",
+  "installSource": "https://element-hq.github.io/synapse/latest/setup/installation.html"
+ }
 }

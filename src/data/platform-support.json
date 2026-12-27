@@ -3772,5 +3772,26 @@
     ],
     "note": "The runner is listed for Linux. Upstream documents macOS launchd but has not verified it on real hardware.",
     "details": "GitHub is where you file issues and inspect pull requests, not an Orbi web console. The Linux runner also needs GitHub CLI, Pi and a working model provider. Orbi Cloud is optional."
+  },
+  "tools/synapse": {
+    "checkedOn": "2026-12-20",
+    "server": {
+      "label": "a self-hosted Synapse homeserver",
+      "platforms": [
+        {
+          "name": "Linux",
+          "kind": "Docker or standalone server",
+          "url": "https://element-hq.github.io/synapse/latest/setup/installation.html"
+        }
+      ]
+    },
+    "clients": [
+      {
+        "name": "Web",
+        "kind": "Separate browser-based Matrix clients",
+        "url": "https://matrix.org/ecosystem/clients/"
+      }
+    ],
+    "note": "Synapse is a server, not a desktop or phone chat app. Client platform support depends on the Matrix client you choose."
   }
 }

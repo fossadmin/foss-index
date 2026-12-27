@@ -2304,5 +2304,20 @@
         "note": "Include your Orbi version and which step failed; leave out credentials and private source."
       }
     ]
-  }
+  },
+ "tools/synapse": {
+  "checkedOn": "2026-12-20",
+  "routes": [
+   {
+    "label": "Read the contributing guide",
+    "href": "https://element-hq.github.io/synapse/latest/development/contributing_guide.html",
+    "note": "code, review and documentation contributions; read the contributor agreement requirements."
+   },
+   {
+    "label": "Community support room",
+    "href": "https://matrix.to/#/#synapse:matrix.org",
+    "note": "community help, not a commercial support subscription."
+   }
+  ]
+ }
 }

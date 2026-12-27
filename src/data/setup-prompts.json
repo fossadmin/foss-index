@@ -1833,5 +1833,28 @@
       }
     },
     "cls": "server"
+  },
+  "tools/synapse": {
+    "purpose": "A standalone Matrix homeserver, separate from a Matrix client or Element Server Suite",
+    "cls": "server",
+    "exposure": "the Docker trial binds HTTP to 127.0.0.1:8008; production HTTPS and federation require a separate approved plan",
+    "methods": {
+      "Docker (local trial)": {
+        "stop": "docker stop synapse, retaining synapse-data",
+        "data": "the synapse-data volume holds config, signing material, media and the SQLite trial database; PostgreSQL is recommended for production",
+        "secrets": "keep server signing keys, registration_shared_secret and access tokens in local protected files, never in chat or Git; never pasted into chat, printed or committed to Git"
+      },
+      "Linux packages and production planning": {
+        "env": "my Linux distribution, whether this is a new evaluation or existing server, my planned immutable server name, domain, database, federation and registration policy",
+        "data": "the synapse-data volume holds config, signing material, media and the SQLite trial database; PostgreSQL is recommended for production",
+        "secrets": "keep server signing keys, registration_shared_secret and access tokens in local protected files, never in chat or Git; never pasted into chat, printed or committed to Git"
+      },
+      "NixOS": {
+        "env": "my pinned nixpkgs revision, existing homeserver state, immutable server name, database and HTTPS/federation plan; keep secrets in extraConfigFiles",
+        "data": "the synapse-data volume holds config, signing material, media and the SQLite trial database; PostgreSQL is recommended for production",
+        "secrets": "keep server signing keys, registration_shared_secret and access tokens in local protected files, never in chat or Git; never pasted into chat, printed or committed to Git"
+      }
+    },
+    "checkedOn": "2026-12-20"
   }
 }

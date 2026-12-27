@@ -1027,3 +1027,10 @@ Pi-hole's screenshot still needs a supported replacement or permission. The Comm
 - Credit: Orbi. The project published this GitHub preview card as an example of a real pull request that merged: https://github.com/orbi-build/orbi/pull/193
 - Changes: recompressed to WebP at the original 1200 × 600 dimensions.
 - No separate screenshot license identified at the source. The project's software license is not asserted as an image license.
+
+## synapse.webp
+- Credit: FOSS Index, own local capture of Synapse 1.165.0 on November 16, 2026.
+- Provenance: Actual standalone homeserver welcome page, captured with a loopback-only listener, registration disabled and no user accounts. This verifies process startup and the client versions API, not messaging, federation, TLS or production deployment. No Element client UI is presented as Synapse.
+- Source: https://github.com/element-hq/synapse/releases/tag/v1.165.0
+- Synapse is AGPL-3.0-or-later; license retained in licenses/synapse-LICENSE.txt. The embedded Matrix logo is a trademark of The Matrix.org Foundation. It truthfully identifies the protocol; no endorsement or affiliation is implied. https://matrix.org/legal/trademark-policy/
+- Changes: PNG capture converted to WebP, no content edits.

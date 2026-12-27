@@ -1225,5 +1225,13 @@
     "url": "https://github.com/orbi-build/orbi/releases/tag/v0.7.93",
     "changelog": "Fixes a setup traceback when input ends at the suggestion prompt.",
     "license": "AGPL-3.0"
+  },
+  "element-hq/synapse": {
+    "version": "v1.167.1",
+    "date": "2026-12-17T08:52:30Z",
+    "url": "https://github.com/element-hq/synapse/releases/tag/v1.167.1",
+    "checkedOn": "2026-12-20",
+    "changelog": "Upstream security update for standalone Synapse. See the release notes and upgrade guidance before updating an existing homeserver.",
+    "license": "AGPL-3.0-or-later"
   }
 }
