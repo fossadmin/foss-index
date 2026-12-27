@@ -67,5 +67,7 @@ guards passed.
 
 Screenshots and icons come from the project's official material under its
 stated terms, or from our own captures of the running software. If a project's
-asset terms require permission, we ask first or ship without the image. Do not
+asset terms require permission, we ask first or ship without the image. Where
+there is no usable official square logo, the listing shows our own two-letter
+mark, labelled as ours. Do not
 add images scraped from search results.

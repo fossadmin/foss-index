@@ -9,11 +9,11 @@ const briefs = JSON.parse(read('src/data/decision-briefs.json'));
 const routes = JSON.parse(read('src/data/contribute-routes.json'));
 const prompts = JSON.parse(read('src/data/setup-prompts.json'));
 
-// Restricted-asset exception (explicit, per listing): these projects' logo
-// terms require permission we do not have, so the listing shows NO icon and
-// no monogram - a real icon or nothing, never a substitute.
+// Every listing has an icon. Where there is no usable official square logo
+// (or its terms need permission we do not have), we use our own two-letter
+// mark and set iconOriginal so the page says it is ours.
 const SOURCE_IMAGE_ONLY = new Set(['tools/opencode','tools/pi-coding-agent','tools/hermes-agent','tools/llama-cpp']);
-const NO_ICON = new Set(['tools/joplin','tools/bootvine','tools/bitmatch','tools/synapse','tools/hermes-agent']);
+const OWN_MARK = new Set(['tools/joplin','tools/bootvine','tools/bitmatch','tools/synapse','tools/hermes-agent']);
 const LEAD_INS = new Set(['Try it and keep a way out', 'License and what is bundled']);
 const FOLLOW_UPS = new Set(['First steps', 'First use', "Why it's listed", 'Support and contribute']);
 
@@ -27,13 +27,12 @@ test('every listing carries the full section and data contract (templates/new-li
   // Frontmatter: required fields
   const sourceImageOnly = SOURCE_IMAGE_ONLY.has(id);
   for (const key of ['title','description','category','repository','license','icon','screenshot']) {
-   if (key === 'icon' && NO_ICON.has(id)) continue;
    if (key === 'screenshot' && sourceImageOnly) continue;
    assert.match(front, new RegExp('^'+key+':', 'm'), id+' missing frontmatter '+key);
   }
   assert.match(front, /^repository: https:\/\//m, id+' repository must be an https URL');
   if (sourceImageOnly) {
-   assert.doesNotMatch(front, /^(screenshot|mark):/m, id+' must only link to upstream imagery');
+   assert.doesNotMatch(front, /^screenshot:/m, id+' must only link to upstream imagery');
    assert.match(text, /\[Upstream interface screenshot\]\(https:\/\/github\.com\//, id+' missing upstream screenshot link');
   } else {
    for (const sub of ['src','alt','width','height','credit'])
@@ -43,8 +42,8 @@ test('every listing carries the full section and data contract (templates/new-li
 
   // Assets on disk
   const iconM = front.match(/^icon: (.+)$/m);
-  if (NO_ICON.has(id)) assert.ok(!iconM, id+' is in the no-icon exception but sets an icon');
-  else assert.ok(iconM && fs.existsSync(new URL('../public/icons/'+iconM[1].trim(), import.meta.url)), id+' icon file missing: '+(iconM && iconM[1].trim()));
+  assert.ok(iconM && fs.existsSync(new URL('../public/icons/'+iconM[1].trim(), import.meta.url)), id+' icon file missing: '+(iconM && iconM[1].trim()));
+  if (OWN_MARK.has(id)) assert.match(front, /^iconOriginal: true$/m, id+' must label its mark as ours');
   if (!sourceImageOnly) {
    const shot = front.match(/^  src: (.+)$/m)[1].trim();
    assert.ok(fs.existsSync(new URL('../public/screenshots/'+shot, import.meta.url)), id+' screenshot file missing: '+shot);

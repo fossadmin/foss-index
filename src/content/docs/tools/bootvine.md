@@ -5,6 +5,9 @@ added: 2026-12-09
 category: Utilities
 tags:
 - Accessibility
+icon: bootvine-mark.svg
+mark: BV
+iconOriginal: true
 repository: https://codeberg.org/wvhulle/bootvine
 license: GPL-3.0-or-later
 managedHosting: false
