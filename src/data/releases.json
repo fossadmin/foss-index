@@ -1234,5 +1234,49 @@
     "checkedOn": "2026-12-20",
     "changelog": "Upstream security update for standalone Synapse. See the release notes and upgrade guidance before updating an existing homeserver.",
     "license": "AGPL-3.0-or-later"
+  },
+  "sparrowwallet/sparrow": {
+    "version": "2.5.7",
+    "date": "2026-11-25T09:22:16Z",
+    "url": "https://github.com/sparrowwallet/sparrow/releases/tag/2.5.7",
+    "changelog": "See the upstream release notes before updating.",
+    "license": "Apache-2.0",
+    "checkedOn": "2026-12-27"
+  },
+  "spesmilo/electrum": {
+    "version": "4.9.0",
+    "date": "2026-12-15T17:28:58Z",
+    "url": "https://github.com/spesmilo/electrum/blob/4.9.0/RELEASE-NOTES",
+    "changelog": "Security release. Update from electrum.org and verify the signature.",
+    "license": "MIT",
+    "checkedOn": "2026-12-27",
+    "manual": true,
+    "manualOnly": true
+  },
+  "BlueWallet/BlueWallet": {
+    "version": "8.0.5",
+    "date": "2026-12-22T05:52:45Z",
+    "url": "https://github.com/BlueWallet/BlueWallet/releases/tag/8.0.5",
+    "changelog": "See the upstream release notes before updating.",
+    "license": "MIT",
+    "checkedOn": "2026-12-27"
+  },
+  "wizardsardine/liana": {
+    "version": "v16.0",
+    "date": "2026-11-03T10:11:33Z",
+    "url": "https://github.com/wizardsardine/liana/releases/tag/v16.0",
+    "changelog": "See the upstream release notes before updating.",
+    "license": "BSD-3-Clause",
+    "checkedOn": "2026-12-27"
+  },
+  "bitcoin/bitcoin": {
+    "version": "v32.1",
+    "date": "2026-10-28T14:23:53Z",
+    "url": "https://bitcoincore.org/en/releases/32.1/",
+    "changelog": "The version offered on the official download page.",
+    "license": "MIT",
+    "checkedOn": "2026-12-27",
+    "manual": true,
+    "manualOnly": true
   }
 }

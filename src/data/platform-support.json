@@ -3793,5 +3793,115 @@
       }
     ],
     "note": "Synapse is a server, not a desktop or phone chat app. Client platform support depends on the Matrix client you choose."
+  },
+  "tools/sparrow": {
+    "checkedOn": "2026-12-27",
+    "platforms": [
+      {
+        "name": "Linux",
+        "kind": "Native desktop app",
+        "url": "https://sparrowwallet.com/download/"
+      },
+      {
+        "name": "Windows",
+        "kind": "Native desktop app",
+        "url": "https://sparrowwallet.com/download/"
+      },
+      {
+        "name": "macOS",
+        "kind": "Native desktop app",
+        "url": "https://sparrowwallet.com/download/"
+      }
+    ],
+    "note": "No phone app. Check the download page for supported OS versions and processor types."
+  },
+  "tools/electrum": {
+    "checkedOn": "2026-12-27",
+    "platforms": [
+      {
+        "name": "Linux",
+        "kind": "Official app",
+        "url": "https://electrum.org/#download"
+      },
+      {
+        "name": "Windows",
+        "kind": "Official app",
+        "url": "https://electrum.org/#download"
+      },
+      {
+        "name": "macOS",
+        "kind": "Official app",
+        "url": "https://electrum.org/#download"
+      },
+      {
+        "name": "Android",
+        "kind": "Official app",
+        "url": "https://electrum.org/#download"
+      }
+    ],
+    "note": "electrum.org lists no iPhone app. Treat one that claims to be Electrum with suspicion."
+  },
+  "tools/bluewallet": {
+    "checkedOn": "2026-12-27",
+    "platforms": [
+      {
+        "name": "Android",
+        "kind": "Official app",
+        "url": "https://bluewallet.io/download/"
+      },
+      {
+        "name": "iOS",
+        "kind": "Official app",
+        "url": "https://bluewallet.io/download/"
+      },
+      {
+        "name": "macOS",
+        "kind": "Official app",
+        "url": "https://bluewallet.io/download/"
+      }
+    ],
+    "note": "No official Windows or Linux build."
+  },
+  "tools/liana": {
+    "checkedOn": "2026-12-27",
+    "platforms": [
+      {
+        "name": "Linux",
+        "kind": "Native desktop app",
+        "url": "https://github.com/wizardsardine/liana/releases"
+      },
+      {
+        "name": "Windows",
+        "kind": "Native desktop app",
+        "url": "https://github.com/wizardsardine/liana/releases"
+      },
+      {
+        "name": "macOS",
+        "kind": "Native desktop app",
+        "url": "https://github.com/wizardsardine/liana/releases"
+      }
+    ],
+    "note": "No phone app."
+  },
+  "tools/bitcoin-core": {
+    "checkedOn": "2026-12-27",
+    "platforms": [
+      {
+        "name": "Linux",
+        "kind": "Native desktop app",
+        "url": "https://bitcoincore.org/en/download/"
+      },
+      {
+        "name": "Windows",
+        "kind": "Native desktop app",
+        "url": "https://bitcoincore.org/en/download/"
+      },
+      {
+        "name": "macOS",
+        "kind": "Native desktop app",
+        "url": "https://bitcoincore.org/en/download/"
+      }
+    ],
+    "note": "No official phone app."
   }
 }

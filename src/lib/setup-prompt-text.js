@@ -33,6 +33,9 @@ function envQuestions(method, facts, cls) {
   if (cls === 'media') {
     return 'my operating system, the USB stick I plan to use (size, and whether anything on it must be kept), and the machine I will write from';
   }
+  if (cls === 'wallet') {
+    return 'my operating system or phone, whether I already use a wallet, and whether I want to practise with test coins first. Never ask for recovery words, private keys or passwords';
+  }
   if (cls === 'extension') {
     return 'my browser and version, whether I already have content-blocking extensions installed, and whether I use browser sync across machines';
   }
@@ -92,6 +95,11 @@ const CLASS_BLOCKS = {
     'Help me with preflight instead: confirm my exact device model is on the project\'s official supported-device list, check what the project says about my model\'s bootloader and verified-boot situation, and list what unlocking would wipe or change.',
     'Work out a backup and recovery plan with me before anything touches the phone: what to export, where it goes, and how I return to the stock system if something goes wrong.',
     'Help me understand the official guide\'s steps and verify downloads against the project\'s published hashes or signatures. Stop and refer to the official guide wherever my device, carrier or situation differs from it.',
+  ],
+  wallet: () => [
+    'Never ask for, read, store or type my recovery words, private keys, wallet files or passwords. If I paste one, tell me to treat that wallet as exposed.',
+    'Download only from the official source in the reference, and verify the signature before anything is opened. Show me the real verification output. If it does not match, stop.',
+    'Do not send, receive or move funds for me. Suggest practising with test coins or a very small amount first.',
   ],
   extension: () => [
     'Identify my browser first, then use only the project\'s official listing in that browser\'s own extension store. Check the listed developer identity and the store entry\'s ID against what the project\'s official site links to, and warn me about lookalike extensions with similar names.',
@@ -158,6 +166,7 @@ export function buildSetupPrompts({ title, body, record }) {
       recipe = [...sections.entries()].map(([t, c]) => `### ${t}\n${c}`).join('\n\n');
     } else if (cls !== 'phone-os') {
       recipe = sections.get(method) || null;
+      if (cls === 'wallet' && recipe) recipe = [quickStartSections(body).lead, recipe].filter(Boolean).join('\n\n');
     }
     let text;
     const built = buildOne({

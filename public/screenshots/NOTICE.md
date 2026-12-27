@@ -1034,3 +1034,25 @@ Pi-hole's screenshot still needs a supported replacement or permission. The Comm
 - Source: https://github.com/element-hq/synapse/releases/tag/v1.165.0
 - Synapse is AGPL-3.0-or-later; license retained in licenses/synapse-LICENSE.txt. The embedded Matrix logo is a trademark of The Matrix.org Foundation. It truthfully identifies the protocol; no endorsement or affiliation is implied. https://matrix.org/legal/trademark-policy/
 - Changes: PNG capture converted to WebP, no content edits.
+
+## sparrow.webp
+- Project: Sparrow Wallet
+- Our own capture (2026-12-27): Sparrow 2.5.7 on the test network, offline, December 27, 2026. No funds or recovery words are shown. Official release with its signature checked. Cropped and converted to WebP.
+
+## electrum.webp
+- Project: Electrum
+- Our own capture (2026-12-27): Electrum 4.9.0 on the test network, offline, December 27, 2026. No funds or recovery words are shown. Official release with its signature checked. Cropped and converted to WebP.
+
+## bluewallet.webp
+- Project: BlueWallet
+- Source: https://github.com/BlueWallet/BlueWallet/tree/1c25e0629e28433275cd37a5a0de30c316d5267d/fastlane/metadata/android/en-US/images/phoneScreenshots
+- Repository license: MIT, license copy in licenses/bluewallet-LICENSE.txt. No separate screenshot license is claimed.
+- Changes: two images placed side by side and converted to WebP.
+
+## liana.webp
+- Project: Liana
+- Our own capture (2026-12-27): Liana 16.0 first launch, December 27, 2026. Official release with its signature checked. Cropped and converted to WebP.
+
+## bitcoin-core.webp
+- Project: Bitcoin Core
+- Our own capture (2026-12-27): Bitcoin Core 32.1 on a private local test chain (regtest), December 27, 2026. These coins have no value. Official release with its signature checked. Cropped and converted to WebP.

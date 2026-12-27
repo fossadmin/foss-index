@@ -4194,5 +4194,105 @@
   ],
   "checkedOn": "December 20, 2026",
   "installSource": "https://element-hq.github.io/synapse/latest/setup/installation.html"
+ },
+ "tools/sparrow": {
+  "heading": "See every coin, fee and signature before you send.",
+  "qas": [
+   {
+    "q": "Does it need an account?",
+    "a": "No. Wallet files stay on your computer."
+   },
+   {
+    "q": "Where does it get balances?",
+    "a": "From a public Electrum server, your own Electrum server or your own Bitcoin Core node. You choose."
+   },
+   {
+    "q": "What can go wrong?",
+    "a": "Losing the recovery words loses the coins. A fake installer can steal them, so verify the signature."
+   }
+  ],
+  "actions": [],
+  "checkedOn": "December 27, 2026",
+  "installSource": "https://sparrowwallet.com/download/"
+ },
+ "tools/electrum": {
+  "heading": "A light Bitcoin wallet. Get it from electrum.org and verify it.",
+  "qas": [
+   {
+    "q": "Do I need the whole blockchain?",
+    "a": "No. Electrum asks servers for your transaction history."
+   },
+   {
+    "q": "Is my distro package fine?",
+    "a": "Often not. Packages can lag behind security releases. Use electrum.org."
+   },
+   {
+    "q": "What can go wrong?",
+    "a": "Fake downloads and lost recovery words. Verify the signature and keep the words offline."
+   }
+  ],
+  "actions": [],
+  "checkedOn": "December 27, 2026",
+  "installSource": "https://electrum.org/#download"
+ },
+ "tools/bluewallet": {
+  "heading": "A Bitcoin wallet in your pocket, with keys that stay on the device.",
+  "qas": [
+   {
+    "q": "Does it need an account?",
+    "a": "No account is needed for an on-chain wallet."
+   },
+   {
+    "q": "Can it use my own node?",
+    "a": "Yes. You can connect your own server in the app."
+   },
+   {
+    "q": "What can go wrong?",
+    "a": "A lost phone without a backup loses the coins. Lookalike apps exist, so use the official links."
+   }
+  ],
+  "actions": [],
+  "checkedOn": "December 27, 2026",
+  "installSource": "https://bluewallet.io/download/"
+ },
+ "tools/liana": {
+  "heading": "A recovery plan built into the wallet.",
+  "qas": [
+   {
+    "q": "What happens if I lose my main key?",
+    "a": "After the timelock you set, the recovery key can move the coins."
+   },
+   {
+    "q": "Does it need my own node?",
+    "a": "It needs a Bitcoin node or an Electrum server. The installer walks you through the connection."
+   },
+   {
+    "q": "What can go wrong?",
+    "a": "A lost descriptor or a forgotten refresh. Test recovery before using real funds."
+   }
+  ],
+  "actions": [],
+  "checkedOn": "December 27, 2026",
+  "installSource": "https://github.com/wizardsardine/liana/releases"
+ },
+ "tools/bitcoin-core": {
+  "heading": "Run your own node and trust your own copy of the chain.",
+  "qas": [
+   {
+    "q": "Do I need a lot of disk space?",
+    "a": "About 600 GB for a full copy, or around 10 GB with pruning, plus time for the first sync."
+   },
+   {
+    "q": "Is it only a wallet?",
+    "a": "No. It is a full node with a wallet. Some people use it only to back another wallet."
+   },
+   {
+    "q": "What can go wrong?",
+    "a": "A lost wallet file or passphrase loses the coins. Back up and verify your download."
+   }
+  ],
+  "actions": [],
+  "checkedOn": "December 27, 2026",
+  "installSource": "https://bitcoincore.org/en/download/"
  }
 }

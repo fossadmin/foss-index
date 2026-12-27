@@ -1856,5 +1856,51 @@
       }
     },
     "checkedOn": "2026-12-20"
+  },
+  "tools/sparrow": {
+    "purpose": "A desktop Bitcoin wallet",
+    "cls": "wallet",
+    "checkedOn": "2026-12-27",
+    "methods": {
+      "Linux": {},
+      "Windows and macOS": {}
+    }
+  },
+  "tools/electrum": {
+    "purpose": "A light Bitcoin wallet",
+    "cls": "wallet",
+    "checkedOn": "2026-12-27",
+    "methods": {
+      "Linux": {},
+      "Windows and macOS": {},
+      "Android": {}
+    }
+  },
+  "tools/bluewallet": {
+    "purpose": "A Bitcoin wallet for phones and Mac",
+    "cls": "wallet",
+    "checkedOn": "2026-12-27",
+    "methods": {
+      "Android": {},
+      "iPhone and Mac": {}
+    }
+  },
+  "tools/liana": {
+    "purpose": "A desktop Bitcoin wallet with timelocked recovery",
+    "cls": "wallet",
+    "checkedOn": "2026-12-27",
+    "methods": {
+      "Linux": {},
+      "Windows and macOS": {}
+    }
+  },
+  "tools/bitcoin-core": {
+    "purpose": "A Bitcoin full node with a wallet",
+    "cls": "wallet",
+    "checkedOn": "2026-12-27",
+    "methods": {
+      "Linux": {},
+      "Windows and macOS": {}
+    }
   }
 }

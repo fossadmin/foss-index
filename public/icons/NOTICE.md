@@ -973,3 +973,33 @@ The official writing-about page asks for advance contact for logos and other vis
 - Source: https://github.com/sigoden/dufs/blob/6af96977e1e920c98f1dcc401b3279bbab3119e9/assets/favicon.ico
 - Repository license: MIT or Apache-2.0. No separate logo terms published; shown only to identify the project.
 - Changes: converted from ICO to a 128 px PNG.
+
+## Sparrow Wallet
+- Project: Sparrow Wallet
+- Source: https://github.com/sparrowwallet/sparrow/blob/26c6e1928413f6f8369c9325f20b468439757636/src/main/deploy/package/linux/Sparrow.png
+- Terms: Apache-2.0. Shown only to identify the project; no endorsement implied.
+- Changes: resized to at most 128 px.
+
+## Electrum
+- Project: Electrum
+- Source: https://github.com/spesmilo/electrum/blob/22074e98697dcbfd0503d066fbcb1c6c989bc461/electrum/gui/icons/electrum.png
+- Terms: MIT. Shown only to identify the project; no endorsement implied.
+- Changes: resized to at most 128 px.
+
+## BlueWallet
+- Project: BlueWallet
+- Source: https://github.com/BlueWallet/BlueWallet/blob/1c25e0629e28433275cd37a5a0de30c316d5267d/img/icon.png
+- Terms: MIT. Shown only to identify the project; no endorsement implied.
+- Changes: resized to at most 128 px.
+
+## Liana
+- Project: Liana
+- Source: https://github.com/wizardsardine/liana/blob/9af2eca18dbb531c6e5ada10343ace47c9ee61c5/liana-ui/static/logos/liana-app-icon.svg
+- Terms: BSD-3-Clause. Shown only to identify the project; no endorsement implied.
+- Changes: none.
+
+## Bitcoin Core
+- Project: Bitcoin Core
+- Source: https://github.com/bitcoin/bitcoin/blob/9d9b97ec4d1c546455f184a86639e933fc8b63d0/share/pixmaps/bitcoin256.png
+- Terms: public domain per contrib/debian/copyright. Shown only to identify the project; no endorsement implied.
+- Changes: resized to at most 128 px.

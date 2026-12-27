@@ -2319,5 +2319,80 @@
     "note": "community help, not a commercial support subscription."
    }
   ]
+ },
+ "tools/sparrow": {
+  "checkedOn": "2026-12-27",
+  "routes": [
+   {
+    "label": "Report a bug or suggest a change",
+    "href": "https://github.com/sparrowwallet/sparrow/issues",
+    "note": "search existing issues first."
+   },
+   {
+    "label": "Read the documentation",
+    "href": "https://sparrowwallet.com/docs/",
+    "note": "the guides to report gaps in."
+   }
+  ]
+ },
+ "tools/electrum": {
+  "checkedOn": "2026-12-27",
+  "routes": [
+   {
+    "label": "Report a bug or suggest a change",
+    "href": "https://github.com/spesmilo/electrum/issues",
+    "note": "support is public; never post recovery words or keys."
+   },
+   {
+    "label": "Read the documentation",
+    "href": "https://electrum.readthedocs.io/",
+    "note": "the guides to report gaps in."
+   }
+  ]
+ },
+ "tools/bluewallet": {
+  "checkedOn": "2026-12-27",
+  "routes": [
+   {
+    "label": "Contribute code",
+    "href": "https://github.com/BlueWallet/BlueWallet/blob/master/CONTRIBUTING.md",
+    "note": "commit and pull request rules."
+   },
+   {
+    "label": "Help translate",
+    "href": "https://github.com/BlueWallet/BlueWallet#translations",
+    "note": "translations run through Transifex."
+   }
+  ]
+ },
+ "tools/liana": {
+  "checkedOn": "2026-12-27",
+  "routes": [
+   {
+    "label": "Contribute",
+    "href": "https://github.com/wizardsardine/liana/blob/master/CONTRIBUTING.md",
+    "note": "how to propose changes."
+   },
+   {
+    "label": "Report a bug",
+    "href": "https://github.com/wizardsardine/liana/issues",
+    "note": "search existing issues first."
+   }
+  ]
+ },
+ "tools/bitcoin-core": {
+  "checkedOn": "2026-12-27",
+  "routes": [
+   {
+    "label": "Contribute",
+    "href": "https://github.com/bitcoin/bitcoin/blob/master/CONTRIBUTING.md",
+    "note": "code review and testing are especially useful."
+   },
+   {
+    "label": "Ways to help",
+    "href": "https://bitcoincore.org/en/contribute/",
+    "note": "the project's contribution page."
+   }
+  ]
  }
 }
