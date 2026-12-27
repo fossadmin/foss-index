@@ -7,6 +7,9 @@ tags:
 - Development
 - AI agents
 - Command line
+icon: opencode-light.svg
+iconDark: opencode-dark.svg
+iconLink: https://opencode.ai/
 repository: https://github.com/anomalyco/opencode
 license: MIT
 ---

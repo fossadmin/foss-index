@@ -6,6 +6,8 @@ category: Utilities
 tags:
 - Writing
 - Local-first
+icon: pagekin.svg
+iconLink: https://github.com/EthanYoQ/Pagekin
 repository: https://github.com/EthanYoQ/Pagekin
 license: GPL-3.0
 screenshot:

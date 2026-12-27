@@ -13,7 +13,7 @@ const prompts = JSON.parse(read('src/data/setup-prompts.json'));
 // terms require permission we do not have, so the listing shows NO icon and
 // no monogram - a real icon or nothing, never a substitute.
 const SOURCE_IMAGE_ONLY = new Set(['tools/opencode','tools/pi-coding-agent','tools/hermes-agent','tools/llama-cpp']);
-const NO_ICON = new Set(['tools/joplin','tools/dufs','tools/bootvine','tools/pagekin','tools/bitmatch','tools/synapse', ...SOURCE_IMAGE_ONLY]);
+const NO_ICON = new Set(['tools/joplin','tools/bootvine','tools/bitmatch','tools/synapse','tools/hermes-agent']);
 const LEAD_INS = new Set(['Try it and keep a way out', 'License and what is bundled']);
 const FOLLOW_UPS = new Set(['First steps', 'First use', "Why it's listed", 'Support and contribute']);
 
@@ -33,7 +33,7 @@ test('every listing carries the full section and data contract (templates/new-li
   }
   assert.match(front, /^repository: https:\/\//m, id+' repository must be an https URL');
   if (sourceImageOnly) {
-   assert.doesNotMatch(front, /^(screenshot|mark|icon):/m, id+' must only link to upstream imagery');
+   assert.doesNotMatch(front, /^(screenshot|mark):/m, id+' must only link to upstream imagery');
    assert.match(text, /\[Upstream interface screenshot\]\(https:\/\/github\.com\//, id+' missing upstream screenshot link');
   } else {
    for (const sub of ['src','alt','width','height','credit'])

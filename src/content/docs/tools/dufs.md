@@ -7,6 +7,8 @@ tags:
 - Self-hosted
 - File server
 - Rust
+icon: dufs.png
+iconLink: https://github.com/sigoden/dufs
 repository: https://github.com/sigoden/dufs
 license: MIT OR Apache-2.0
 screenshot:

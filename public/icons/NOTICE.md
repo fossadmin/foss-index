@@ -945,3 +945,31 @@ The official writing-about page asks for advance contact for logos and other vis
 - Official source: https://orbi.build/favicon.svg
 - Changes: none.
 - No separate mark terms identified at the source. Shown only to identify the project; the runner's software license is not a grant of rights in the mark.
+
+## OpenCode
+- Project: OpenCode
+- Source: https://opencode.ai/brand/files/opencode-logo-transparent-light.svg and https://opencode.ai/brand/files/opencode-logo-transparent-dark.svg
+- Terms: https://opencode.ai/brand. Unaltered official marks, used only to identify the project. No endorsement implied.
+
+## Pi coding agent
+- Project: Pi coding agent
+- Source: https://pi.dev/favicon.svg (press kit: https://pi.dev/press-kit)
+- Used only to identify the project. No endorsement implied.
+- Changes: the file's light and dark colors split into two files so they follow the site theme. Shapes unchanged.
+
+## llama.cpp
+- Project: llama.cpp
+- Source: https://github.com/ggml-org/llama-brand/blob/master/logo/svg/app/web/favicon.svg
+- Terms: CC BY-NC 4.0, with ggml-org's additional permission, including commercial use and monochrome rendering, to identify llama.cpp: https://github.com/ggml-org/llama-brand/blob/master/BRAND-USAGE.md. A light single-color copy is used on the dark theme; shape unchanged. No endorsement implied.
+
+## Pagekin
+- Project: Pagekin
+- Source: https://github.com/EthanYoQ/Pagekin/blob/533808654025ae1365caf6f48ab61a1197693345/docs/assets/brand/pagekin-icon.svg
+- Repository license: GPL-3.0. No separate logo terms published; the mark belongs to the project and is shown only to identify it.
+- Changes: none
+
+## Dufs
+- Project: Dufs
+- Source: https://github.com/sigoden/dufs/blob/6af96977e1e920c98f1dcc401b3279bbab3119e9/assets/favicon.ico
+- Repository license: MIT or Apache-2.0. No separate logo terms published; shown only to identify the project.
+- Changes: converted from ICO to a 128 px PNG.

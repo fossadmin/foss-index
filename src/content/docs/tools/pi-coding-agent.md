@@ -7,6 +7,9 @@ tags:
 - Development
 - AI agents
 - Command line
+icon: pi-light.svg
+iconDark: pi-dark.svg
+iconLink: https://pi.dev/
 repository: https://github.com/earendil-works/pi
 license: MIT
 ---

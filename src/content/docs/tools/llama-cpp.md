@@ -7,6 +7,9 @@ tags:
 - Development
 - AI tooling
 - Command line
+icon: llama-cpp.svg
+iconDark: llama-cpp-dark.svg
+iconLink: https://github.com/ggml-org/llama.cpp
 repository: https://github.com/ggml-org/llama.cpp
 license: MIT
 ---
