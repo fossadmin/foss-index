@@ -23,11 +23,11 @@ BitMatch copies footage from a camera card to one or more destinations and keeps
 
 ### macOS disk image
 
-BitMatch requires macOS 15.5 or later on Apple Silicon or Intel. Download the disk image from the [v0.3.2 release](https://github.com/BitmatchApp/Bitmatch/releases/tag/v0.3.2). Open it, drag BitMatch into **Applications**, then launch it from there.
+BitMatch requires macOS 15.5 or later on Apple Silicon or Intel. Download the disk image from the [v0.3.3 release](https://github.com/BitmatchApp/Bitmatch/releases/tag/v0.3.3). Open it, drag BitMatch into **Applications**, then launch it from there.
 
 ### Homebrew
 
-On a supported Mac with Homebrew, use the cask from the [project's own tap](https://github.com/BitmatchApp/Bitmatch/blob/v0.3.2/README.md):
+On a supported Mac with Homebrew, use the cask from the [project's own tap](https://github.com/BitmatchApp/Bitmatch/blob/v0.3.3/README.md):
 
 ```sh
 brew install --cask bitmatchapp/tap/bitmatch
@@ -41,5 +41,5 @@ Use a spare card with sample footage, your usual card reader and two separate ph
 
 ## Documentation
 
-- [BitMatch guide: verification and History](https://github.com/BitmatchApp/Bitmatch/blob/v0.3.2/docs/GUIDE.md)
+- [BitMatch guide: verification and History](https://github.com/BitmatchApp/Bitmatch/blob/v0.3.3/docs/GUIDE.md)
 - [BitMatch project site](https://bitmatchapp.github.io/)

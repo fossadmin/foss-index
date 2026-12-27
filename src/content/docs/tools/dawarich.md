@@ -20,7 +20,7 @@ screenshot:
   credit: "Dawarich contributors"
   sourceUrl: https://github.com/Freika/dawarich/blob/master/screenshots/map.png
   license: AGPL-3.0
-  captionNote: "The project's own screenshot from its repository. It shows an older version of the interface (1.8.0 in the corner); the current release is 1.24.0."
+  captionNote: "The project's own screenshot from its repository. It shows an older version of the interface (1.8.0 in the corner)."
 ---
 
 Dawarich keeps your location history on a server you run. A phone app or

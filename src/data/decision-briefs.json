@@ -3997,7 +3997,7 @@
       }
     ],
     "checkedOn": "December 20, 2026",
-    "installSource": "https://github.com/BitmatchApp/Bitmatch/releases/tag/v0.3.2"
+    "installSource": "https://github.com/BitmatchApp/Bitmatch/releases/tag/v0.3.3"
   },
   "tools/qino-cms": {
     "heading": "Edit in place, and check what the starter logs before going live.",
@@ -4054,7 +4054,7 @@
       }
     ],
     "checkedOn": "December 20, 2026",
-    "installSource": "https://github.com/agit8or1/clientst0r/blob/v3.17.913/docs/docker.md"
+    "installSource": "https://github.com/agit8or1/clientst0r/blob/v3.17.922/docs/docker.md"
   },
   "tools/st0r": {
     "heading": "Read backup health in one place, then verify recovery yourself.",

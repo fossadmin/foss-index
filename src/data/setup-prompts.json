@@ -1712,7 +1712,7 @@
   "tools/bitmatch": {
     "purpose": "Set up verified camera-card copies on a Mac using spare footage and two separate drives",
     "checkedOn": "2026-12-20",
-    "guide": "https://github.com/BitmatchApp/Bitmatch/blob/v0.3.2/docs/GUIDE.md",
+    "guide": "https://github.com/BitmatchApp/Bitmatch/blob/v0.3.3/docs/GUIDE.md",
     "methods": {
       "macOS disk image": {
         "env": "my macOS version, whether I have an Apple Silicon or Intel Mac, and whether a spare card, my usual reader and two separate drives are available"
@@ -1758,7 +1758,7 @@
     },
     "cls": "server",
     "checkedOn": "2026-12-20",
-    "guide": "https://github.com/agit8or1/clientst0r/blob/v3.17.913/docs/docker.md"
+    "guide": "https://github.com/agit8or1/clientst0r/blob/v3.17.922/docs/docker.md"
   },
   "tools/st0r": {
     "purpose": "Manage an existing UrBackup server from a web dashboard for jobs, clients and file recovery",

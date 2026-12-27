@@ -37,8 +37,8 @@ self-hosted one; the project says nothing in the self-hosted version is
 locked behind a paywall. **The installer is a script run as root**, which
 installs Docker if it is missing; it is best on a fresh server.
 
-The latest stable release is v4.7.10 (November 28, 2026); a v4.8.0 release
-candidate is out. The project is about six years old and very active.
+The latest stable release is v4.7.13 (December 19, 2026); a separate v4.8.0
+release candidate is available. The project is about six years old and very active.
 
 ## Quick start
 
