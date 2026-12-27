@@ -4294,5 +4294,245 @@
   "actions": [],
   "checkedOn": "December 27, 2026",
   "installSource": "https://bitcoincore.org/en/download/"
+ },
+ "tools/termexo": {
+  "heading": "Keep your coding agents and their terminals in one window.",
+  "qas": [
+   {
+    "q": "Do I need an account?",
+    "a": "No Termexo account. The agents you run have their own sign-ins and costs."
+   },
+   {
+    "q": "Are the builds signed?",
+    "a": "Not fully. Windows signing is pending and Mac builds are not notarized."
+   },
+   {
+    "q": "Does it contact anything?",
+    "a": "It checks for updates and fetches a model list (models.dev) by default."
+   }
+  ],
+  "actions": [],
+  "checkedOn": "December 27, 2026",
+  "installSource": "https://github.com/gemron/Termexo#readme"
+ },
+ "tools/open-wearables": {
+  "heading": "Collect wearable health data on a server you run.",
+  "qas": [
+   {
+    "q": "Is there telemetry?",
+    "a": "Yes, anonymous and on by default. TELEMETRY_ENABLED=false or DO_NOT_TRACK=1 turns it off."
+   },
+   {
+    "q": "Do I need provider accounts?",
+    "a": "Yes. You register your own developer apps with Garmin, Oura, Whoop and others."
+   },
+   {
+    "q": "Is it all free?",
+    "a": "The core is MIT. Paid Pro and Enterprise offerings are separate."
+   }
+  ],
+  "actions": [],
+  "checkedOn": "December 27, 2026",
+  "installSource": "https://github.com/the-momentum/open-wearables#readme"
+ },
+ "tools/busabase": {
+  "heading": "One local workspace for your agents and you.",
+  "qas": [
+   {
+    "q": "Do I need an account?",
+    "a": "Not for the local edition."
+   },
+   {
+    "q": "Is Busabase Cloud included?",
+    "a": "No. It is a separate hosted product."
+   },
+   {
+    "q": "Where is my data?",
+    "a": "In local storage on your machine. With Docker, in the folder you mount."
+   }
+  ],
+  "actions": [],
+  "checkedOn": "December 27, 2026",
+  "installSource": "https://github.com/busabase/busabase#readme"
+ },
+ "tools/mikrotik-mcp": {
+  "heading": "Manage a MikroTik router through your AI assistant.",
+  "qas": [
+   {
+    "q": "What hardware do I need?",
+    "a": "A MikroTik RouterOS device and a login for it."
+   },
+   {
+    "q": "What leaves my network?",
+    "a": "Your AI model can see router configuration returned by the tools."
+   },
+   {
+    "q": "Does it check for updates?",
+    "a": "Yes, by default. MIKROTIK_DISABLE_UPDATE_CHECK turns it off."
+   }
+  ],
+  "actions": [],
+  "checkedOn": "December 27, 2026",
+  "installSource": "https://github.com/mikrotik-mcp/mikrotik-mcp#readme"
+ },
+ "tools/network-doctor": {
+  "heading": "Find out where your connection breaks.",
+  "qas": [
+   {
+    "q": "Does it contact outside services?",
+    "a": "Yes. A normal diagnosis contacts public test services unless you pass --no-reference-egress."
+   },
+   {
+    "q": "Does it change my settings?",
+    "a": "It is a diagnostic tool: it reports what failed and what to try."
+   },
+   {
+    "q": "Which systems?",
+    "a": "Linux, macOS and Windows."
+   }
+  ],
+  "actions": [],
+  "checkedOn": "December 27, 2026",
+  "installSource": "https://github.com/heymaikol/network-doctor#install"
+ },
+ "tools/smartcompanion-audioguide": {
+  "heading": "Build an audioguide for your own venue.",
+  "qas": [
+   {
+    "q": "Is it ready to use as is?",
+    "a": "No. It is a template you fork and fill with your own content."
+   },
+   {
+    "q": "Do I need to pay?",
+    "a": "No to fork and host it yourself. Paid hosting from the maker is optional."
+   },
+   {
+    "q": "Do visitors install anything?",
+    "a": "No. It runs in a modern mobile browser."
+   }
+  ],
+  "actions": [],
+  "checkedOn": "December 27, 2026",
+  "installSource": "https://docs.smartcompanion.app/quickstart"
+ },
+ "tools/godlint": {
+  "heading": "Fail the build when code breaks your house rules.",
+  "qas": [
+   {
+    "q": "Does my code leave my machine?",
+    "a": "The project says no. We found no telemetry in a keyword search of the source."
+   },
+   {
+    "q": "Does it use an AI model?",
+    "a": "No. The rules are deterministic."
+   },
+   {
+    "q": "Does it replace my linters?",
+    "a": "No. It sits alongside tools such as ESLint, Ruff and Clippy."
+   }
+  ],
+  "actions": [],
+  "checkedOn": "December 27, 2026",
+  "installSource": "https://github.com/tomerwave/godlint#install"
+ },
+ "tools/trishul-snmp": {
+  "heading": "Poll network devices from Python with asyncio.",
+  "qas": [
+   {
+    "q": "Do I need a network device to try it?",
+    "a": "No. The README has a localhost simulator example."
+   },
+   {
+    "q": "Are there dependencies?",
+    "a": "The base package has none. Encrypted SNMPv3 needs the v3 extra."
+   },
+   {
+    "q": "Which Python?",
+    "a": "3.10 or newer."
+   }
+  ],
+  "actions": [],
+  "checkedOn": "December 27, 2026",
+  "installSource": "https://github.com/tosumitdhaka/trishul-snmp#installation"
+ },
+ "tools/proxy-workbench": {
+  "heading": "Test free proxies, and know who can see your traffic.",
+  "qas": [
+   {
+    "q": "Is it safe for passwords?",
+    "a": "Not through free servers. Their owners can see the sites you open and read or change non-HTTPS traffic."
+   },
+   {
+    "q": "Are the builds signed?",
+    "a": "No. Releases carry GitHub attestations you can verify."
+   },
+   {
+    "q": "Is there analytics?",
+    "a": "The project says no. A daily update check can be turned off."
+   }
+  ],
+  "actions": [],
+  "checkedOn": "December 27, 2026",
+  "installSource": "https://github.com/DavidVoitenko/proxy-workbench#readme"
+ },
+ "tools/voxtmini": {
+  "heading": "Dictate into any app with models on your Mac.",
+  "qas": [
+   {
+    "q": "Do I need an account?",
+    "a": "No."
+   },
+   {
+    "q": "Does audio leave my Mac?",
+    "a": "Not with the default local models. Optional remote services are different."
+   },
+   {
+    "q": "Which Macs?",
+    "a": "Apple silicon with macOS 15 or later."
+   }
+  ],
+  "actions": [],
+  "checkedOn": "December 27, 2026",
+  "installSource": "https://github.com/hehehai/VoxtMini#readme"
+ },
+ "tools/agent-teams-ai": {
+  "heading": "Give a team of agents a board and review their work.",
+  "qas": [
+   {
+    "q": "Is there telemetry?",
+    "a": "Yes, on by default in the code. You can switch it off in settings."
+   },
+   {
+    "q": "Where does my code go?",
+    "a": "Prompts and file contents can go to the model provider you choose."
+   },
+   {
+    "q": "Is model use free?",
+    "a": "It depends on the provider you connect."
+   }
+  ],
+  "actions": [],
+  "checkedOn": "December 27, 2026",
+  "installSource": "https://github.com/777genius/agent-teams-ai#installation"
+ },
+ "tools/aigov-core": {
+  "heading": "Keep an audit trail of what your AI workflow recorded.",
+  "qas": [
+   {
+    "q": "Do I need an account?",
+    "a": "No for Core. The hosted platform is a separate product."
+   },
+   {
+    "q": "Does it make me compliant?",
+    "a": "No. It records and checks evidence."
+   },
+   {
+    "q": "Why BLOCKED on first run?",
+    "a": "The sample does not include all the evidence the rules require."
+   }
+  ],
+  "actions": [],
+  "checkedOn": "December 27, 2026",
+  "installSource": "https://github.com/AIGovDev/aigov-core#try-it-locally"
  }
 }

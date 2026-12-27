@@ -1902,5 +1902,115 @@
       "Linux": {},
       "Windows and macOS": {}
     }
+  },
+  "tools/termexo": {
+    "purpose": "A desktop workbench for running several coding agents in terminals and keeping track of their tasks",
+    "cls": "desktop",
+    "checkedOn": "2026-12-27",
+    "methods": {
+      "Download installer": {},
+      "npm and Node.js": {}
+    }
+  },
+  "tools/open-wearables": {
+    "purpose": "A self-hosted platform that brings data from Garmin, Oura, Whoop and other wearables into one API",
+    "cls": "server",
+    "checkedOn": "2026-12-27",
+    "methods": {
+      "Docker Compose": {
+        "stop": "docker compose down without -v (the -v flag deletes data)"
+      }
+    }
+  },
+  "tools/busabase": {
+    "purpose": "A local database and document workspace that people and AI agents share, with review before changes merge",
+    "cls": "server",
+    "checkedOn": "2026-12-27",
+    "methods": {
+      "Docker": {
+        "stop": "docker stop on the container; the data stays in the mounted folder"
+      },
+      "npm and Node.js": {}
+    }
+  },
+  "tools/mikrotik-mcp": {
+    "purpose": "An MCP server and local dashboard that lets an AI assistant inspect and manage MikroTik RouterOS devices",
+    "cls": "desktop",
+    "checkedOn": "2026-12-27",
+    "methods": {
+      "Claude Code and Codex plugin": {},
+      "Bun": {}
+    }
+  },
+  "tools/network-doctor": {
+    "purpose": "A terminal tool that works out why a site or network connection is failing and says what to try",
+    "cls": "desktop",
+    "checkedOn": "2026-12-27",
+    "methods": {
+      "Linux packages": {},
+      "Homebrew": {},
+      "Windows": {}
+    }
+  },
+  "tools/smartcompanion-audioguide": {
+    "purpose": "A web app template for museums and venues that want to build their own audioguide",
+    "cls": "desktop",
+    "checkedOn": "2026-12-27",
+    "methods": {
+      "Fork and run": {}
+    }
+  },
+  "tools/godlint": {
+    "purpose": "A command-line checker that enforces repository rules across languages, locally and in CI",
+    "cls": "desktop",
+    "checkedOn": "2026-12-27",
+    "methods": {
+      "npm": {},
+      "pip": {},
+      "Cargo": {},
+      "Homebrew": {}
+    }
+  },
+  "tools/trishul-snmp": {
+    "purpose": "A Python SNMP library and command-line tool for polling devices and handling traps",
+    "cls": "desktop",
+    "checkedOn": "2026-12-27",
+    "methods": {
+      "pip": {}
+    }
+  },
+  "tools/proxy-workbench": {
+    "purpose": "A VPN and proxy app that finds and tests free servers run by strangers, for desktop and Android",
+    "cls": "desktop",
+    "checkedOn": "2026-12-27",
+    "methods": {
+      "Download": {}
+    }
+  },
+  "tools/voxtmini": {
+    "purpose": "A Mac menu bar dictation app that transcribes, translates and rewrites with local models",
+    "cls": "desktop",
+    "checkedOn": "2026-12-27",
+    "methods": {
+      "macOS": {}
+    }
+  },
+  "tools/agent-teams-ai": {
+    "purpose": "A desktop app for running teams of AI agents with a task board, messages and code review",
+    "cls": "desktop",
+    "checkedOn": "2026-12-27",
+    "methods": {
+      "Download": {}
+    }
+  },
+  "tools/aigov-core": {
+    "purpose": "A self-hosted runtime that records evidence from AI workflows, checks it against rules and exports an audit trail",
+    "cls": "server",
+    "checkedOn": "2026-12-27",
+    "methods": {
+      "Docker Compose": {
+        "stop": "docker compose --project-name aigov-quickstart down without -v"
+      }
+    }
   }
 }

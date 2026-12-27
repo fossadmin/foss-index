@@ -1056,3 +1056,73 @@ Pi-hole's screenshot still needs a supported replacement or permission. The Comm
 ## bitcoin-core.webp
 - Project: Bitcoin Core
 - Our own capture (2026-12-27): Bitcoin Core 32.1 on a private local test chain (regtest), December 27, 2026. These coins have no value. Official release with its signature checked. Cropped and converted to WebP.
+
+## termexo.webp
+- Project: Termexo
+- Source: https://github.com/gemron/Termexo/blob/main/website/assets/remote-hosts-v0.22.0-en.png
+- Repository license: MIT, license copy in licenses/termexo-LICENSE.txt. No separate screenshot license is claimed.
+- Changes: converted to WebP.
+
+## open-wearables.webp
+- Project: Open Wearables
+- Source: https://openwearables.io/platform/developer-portal
+- Repository license: MIT, license copy in licenses/open-wearables-LICENSE.txt. No separate screenshot license is claimed.
+- Changes: converted to WebP.
+
+## busabase.webp
+- Project: Busabase
+- Source: https://github.com/busabase/busabase/blob/main/apps/busabase/public/assets/readme/busabase-base-table.webp
+- Repository license: MIT, license copy in licenses/busabase-LICENSE.txt. No separate screenshot license is claimed.
+- Changes: converted to WebP.
+
+## mikrotik-mcp.webp
+- Project: MikroTik MCP
+- Source: https://github.com/mikrotik-mcp/mikrotik-mcp/blob/master/assets/screenshots/web/dashboard-overview.webp
+- Repository license: MIT, license copy in licenses/mikrotik-mcp-LICENSE.txt. No separate screenshot license is claimed.
+- Changes: converted to WebP.
+
+## network-doctor.webp
+- Project: Network Doctor
+- Source: https://github.com/heymaikol/network-doctor/blob/main/assets/hero-poster.png
+- Repository license: Apache-2.0, license copy in licenses/network-doctor-LICENSE.txt. No separate screenshot license is claimed.
+- Changes: converted to WebP.
+
+## smartcompanion-audioguide.webp
+- Project: SmartCompanion Audioguide
+- Source: https://github.com/smartcompanion-app/audioguide-app/blob/main/docs/animals-app.png
+- Repository license: BSD-2-Clause, license copy in licenses/smartcompanion-audioguide-LICENSE.txt. No separate screenshot license is claimed.
+- Changes: converted to WebP.
+
+## godlint.webp
+- Project: Godlint
+- Our own capture (2026-12-27): Real output of godlint 0.16.0 on a made-up demo project, December 27, 2026, drawn from the captured terminal text.
+
+## trishul-snmp.webp
+- Project: Trishul SNMP
+- Source: https://github.com/tosumitdhaka/trishul-snmp/blob/main/docs/media/trishul-snmp-python-port-traffic.gif
+- Repository license: MIT, license copy in licenses/trishul-snmp-LICENSE.txt. No separate screenshot license is claimed.
+- Changes: one frame taken from the recording, converted to WebP.
+
+## proxy-workbench.webp
+- Project: Proxy Workbench
+- Source: https://github.com/DavidVoitenko/proxy-workbench/blob/main/docs/assets/readme/en/vpn.webp
+- Repository license: AGPL-3.0, license copy in licenses/proxy-workbench-LICENSE.txt. No separate screenshot license is claimed.
+- Changes: converted to WebP.
+
+## voxtmini.webp
+- Project: VoxtMini
+- Source: https://github.com/hehehai/VoxtMini/blob/main/docs/images/transcribe.webp
+- Repository license: Apache-2.0, license copy in licenses/voxtmini-LICENSE.txt. No separate screenshot license is claimed.
+- Changes: converted to WebP.
+
+## agent-teams-ai.webp
+- Project: Agent Teams AI
+- Source: https://github.com/777genius/agent-teams-ai/blob/main/docs/screenshots/previews/1.webp
+- Repository license: AGPL-3.0, license copy in licenses/agent-teams-ai-LICENSE.txt. No separate screenshot license is claimed.
+- Changes: converted to WebP.
+
+## aigov-core.webp
+- Project: AIGov Core
+- Source: https://github.com/AIGovDev/aigov-core/blob/main/docs/media/cli-help-v0.2.1.png
+- Repository license: AGPL-3.0-only, license copy in licenses/aigov-core-LICENSE.txt. No separate screenshot license is claimed.
+- Changes: converted to WebP.
