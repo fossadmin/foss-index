@@ -239,9 +239,6 @@ input {
   text-transform: uppercase;
   color: var(--moss);
 }
-.category-nav > .eyebrow {
-  margin-bottom: 12px;
-}
 .nav-item {
   min-height: 44px;
   display: flex;
@@ -1050,10 +1047,6 @@ html.js .qs-jump {
     display: flex;
     flex-wrap: wrap;
     gap: 6px;
-  }
-  .category-nav > .eyebrow {
-    width: 100%;
-    margin: 0 0 3px;
   }
   .nav-item {
     min-height: 44px;

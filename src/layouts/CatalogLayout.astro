@@ -50,7 +50,6 @@ const canonicalUrl = canonical ?? (Astro.site ? new URL(Astro.url.pathname, Astr
         <p class="rail-intro">Discover &amp; Support</p>
         <div class="rail-collapse" id="rail-collapse">
         <nav aria-label="Directory categories" class="category-nav">
-          <p class="eyebrow">Browse</p>
           <a class:list={['nav-item', { selected: active === 'all' }]} aria-current={active === 'all' ? 'page' : undefined} href={base} data-all-nav={active === 'all' ? '' : undefined}><span>All tools</span><span class="count">{tools.length}</span></a>
           <a class="nav-item" data-saved-nav href={`${base}#saved`} hidden tabindex="-1"><span>Saved</span><span class="count" data-saved-count>0</span></a>
           {groups.map(c => <a class:list={['nav-item', { selected: active === c.slug }]} aria-current={active === c.slug ? 'page' : undefined} href={`${base}browse/${c.slug}/`}><span>{c.name}</span><span class="count">{c.count}</span></a>)}
