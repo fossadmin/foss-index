@@ -4125,5 +4125,205 @@
         "url": "https://github.com/AIGovDev/aigov-core#readme"
       }
     ]
+  },
+  "tools/aqua": {
+    "checkedOn": "2026-12-27",
+    "platforms": [
+      {
+        "name": "Android",
+        "kind": "Official app",
+        "url": "https://aqua.net/download"
+      },
+      {
+        "name": "iOS",
+        "kind": "Official app",
+        "url": "https://apps.apple.com/us/app/aqua-wallet/id6468594241"
+      }
+    ],
+    "note": "Phone app only."
+  },
+  "tools/bull-wallet": {
+    "checkedOn": "2026-12-27",
+    "platforms": [
+      {
+        "name": "Android",
+        "kind": "Official app",
+        "url": "https://play.google.com/store/apps/details?id=com.bullbitcoin.mobile"
+      },
+      {
+        "name": "iOS",
+        "kind": "Official app",
+        "url": "https://apps.apple.com/us/app/bull-bitcoin/id6743380972"
+      }
+    ],
+    "note": "Phone app only."
+  },
+  "tools/zeus": {
+    "checkedOn": "2026-12-27",
+    "platforms": [
+      {
+        "name": "Android",
+        "kind": "Official app",
+        "url": "https://zeusln.com/download"
+      },
+      {
+        "name": "iOS",
+        "kind": "Official app",
+        "url": "https://apps.apple.com/us/app/zeus-wallet/id1456038895"
+      }
+    ],
+    "note": "Phone app. A node on your own computer is optional."
+  },
+  "tools/cake-wallet": {
+    "checkedOn": "2026-12-27",
+    "platforms": [
+      {
+        "name": "Android",
+        "kind": "Official app",
+        "url": "https://docs.cakewallet.com/get-started/install/android"
+      },
+      {
+        "name": "iOS",
+        "kind": "Official app",
+        "url": "https://apps.apple.com/us/app/cake-wallet/id1334702542"
+      },
+      {
+        "name": "Linux",
+        "kind": "Official app",
+        "url": "https://github.com/cake-tech/cake_wallet/releases"
+      },
+      {
+        "name": "Windows",
+        "kind": "Official app",
+        "url": "https://github.com/cake-tech/cake_wallet/releases"
+      },
+      {
+        "name": "macOS",
+        "kind": "Official app",
+        "url": "https://github.com/cake-tech/cake_wallet/releases"
+      }
+    ],
+    "note": "Phone and desktop apps."
+  },
+  "tools/cupcake": {
+    "checkedOn": "2026-12-27",
+    "platforms": [
+      {
+        "name": "Android",
+        "kind": "Official app",
+        "url": "https://play.google.com/store/apps/details?id=com.cakewallet.cupcake"
+      },
+      {
+        "name": "iOS",
+        "kind": "Official app",
+        "url": "https://apps.apple.com/us/app/cupcake-by-cake-wallet/id6737430272"
+      }
+    ],
+    "note": "For a spare phone. Pairs with Cake Wallet."
+  },
+  "tools/nunchuk": {
+    "checkedOn": "2026-12-27",
+    "platforms": [
+      {
+        "name": "Android",
+        "kind": "Official app",
+        "url": "https://github.com/nunchuk-io/nunchuk-android/releases"
+      },
+      {
+        "name": "iOS",
+        "kind": "Official app",
+        "url": "https://apps.apple.com/us/app/nunchuk-bitcoin-wallet/id1563190073"
+      },
+      {
+        "name": "Linux",
+        "kind": "Official app",
+        "url": "https://github.com/nunchuk-io/nunchuk-desktop/releases"
+      },
+      {
+        "name": "Windows",
+        "kind": "Official app",
+        "url": "https://github.com/nunchuk-io/nunchuk-desktop/releases"
+      },
+      {
+        "name": "macOS",
+        "kind": "Official app",
+        "url": "https://github.com/nunchuk-io/nunchuk-desktop/releases"
+      }
+    ],
+    "note": "Phone and desktop apps."
+  },
+  "tools/robosats": {
+    "checkedOn": "2026-12-27",
+    "platforms": [
+      {
+        "name": "Web",
+        "kind": "Onion site, via Tor",
+        "url": "https://learn.robosats.org/docs/access/"
+      },
+      {
+        "name": "Android",
+        "kind": "Official app",
+        "url": "https://github.com/RoboSats/robosats/releases"
+      },
+      {
+        "name": "Linux",
+        "kind": "Official app",
+        "url": "https://github.com/RoboSats/robosats/releases"
+      },
+      {
+        "name": "Windows",
+        "kind": "Official app",
+        "url": "https://github.com/RoboSats/robosats/releases"
+      },
+      {
+        "name": "macOS",
+        "kind": "Official app",
+        "url": "https://github.com/RoboSats/robosats/releases"
+      }
+    ],
+    "note": "Use Tor."
+  },
+  "tools/bisq": {
+    "checkedOn": "2026-12-27",
+    "platforms": [
+      {
+        "name": "Linux",
+        "kind": "Desktop app",
+        "url": "https://bisq.network/downloads/"
+      },
+      {
+        "name": "Windows",
+        "kind": "Desktop app",
+        "url": "https://bisq.network/downloads/"
+      },
+      {
+        "name": "macOS",
+        "kind": "Desktop app",
+        "url": "https://bisq.network/downloads/"
+      }
+    ],
+    "note": "Desktop app."
+  },
+  "tools/obtainium": {
+    "checkedOn": "2026-12-27",
+    "platforms": [
+      {
+        "name": "Android",
+        "kind": "Official app",
+        "url": "https://github.com/ImranR98/Obtainium/releases/latest"
+      }
+    ],
+    "note": "Android only."
+  },
+  "tools/f-droid": {
+    "checkedOn": "2026-12-27",
+    "platforms": [
+      {
+        "name": "Android",
+        "kind": "Official app",
+        "url": "https://f-droid.org/"
+      }
+    ],
+    "note": "Android only."
   }
 }

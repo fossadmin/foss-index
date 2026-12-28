@@ -101,6 +101,8 @@ a paid commercial service.
 
 ## Bitcoin buying
 
+Rather not hand over ID? [Bisq](/tools/bisq/) and [RoboSats](/tools/robosats/) let you buy bitcoin peer to peer without KYC.
+
 ### [River](https://river.com/)
 
 A US bitcoin buying service with recurring buys. According to River, it

@@ -4534,5 +4534,205 @@
   "actions": [],
   "checkedOn": "December 27, 2026",
   "installSource": "https://github.com/AIGovDev/aigov-core#try-it-locally"
+ },
+ "tools/aqua": {
+  "heading": "Bitcoin, Lightning and Liquid in one phone wallet.",
+  "qas": [
+   {
+    "q": "Do I need an account?",
+    "a": "No account for the wallet itself. Some Marketplace services have their own sign-up and checks."
+   },
+   {
+    "q": "Is every part open source?",
+    "a": "The wallet core is MIT. JAN3 says some Marketplace code is closed."
+   },
+   {
+    "q": "What can go wrong?",
+    "a": "A lost phone without a backup loses the coins. Liquid also depends on its federation."
+   }
+  ],
+  "actions": [],
+  "checkedOn": "December 27, 2026",
+  "installSource": "https://aqua.net/download"
+ },
+ "tools/bull-wallet": {
+  "heading": "A Bitcoin-only wallet you can point at your own server.",
+  "qas": [
+   {
+    "q": "Do I need a Bull Bitcoin account?",
+    "a": "No for the wallet. Buying or selling through the exchange is a separate service with its own checks."
+   },
+   {
+    "q": "Does it send statistics?",
+    "a": "Only if you opt in."
+   },
+   {
+    "q": "Can it use Tor?",
+    "a": "Yes, for custom onion servers."
+   }
+  ],
+  "actions": [],
+  "checkedOn": "December 27, 2026",
+  "installSource": "https://wallet.bullbitcoin.com/"
+ },
+ "tools/zeus": {
+  "heading": "Run Lightning on your phone, or drive your own node.",
+  "qas": [
+   {
+    "q": "Do I need an account?",
+    "a": "No."
+   },
+   {
+    "q": "Do I need my own node?",
+    "a": "No. The app can run one for you on the phone."
+   },
+   {
+    "q": "Is it free?",
+    "a": "The app is free. Channel services and network fees cost money."
+   }
+  ],
+  "actions": [],
+  "checkedOn": "December 27, 2026",
+  "installSource": "https://zeusln.com/download"
+ },
+ "tools/cake-wallet": {
+  "heading": "Monero and Bitcoin in one wallet, with your own node if you like.",
+  "qas": [
+   {
+    "q": "Do I need an account?",
+    "a": "No."
+   },
+   {
+    "q": "Does it support Monero?",
+    "a": "Yes."
+   },
+   {
+    "q": "Are swaps private?",
+    "a": "They go through outside providers, which see the trade and have their own rules."
+   }
+  ],
+  "actions": [],
+  "checkedOn": "December 27, 2026",
+  "installSource": "https://docs.cakewallet.com/get-started/install/android"
+ },
+ "tools/cupcake": {
+  "heading": "Keep your keys on a spare phone that stays offline.",
+  "qas": [
+   {
+    "q": "Is it a hardware wallet?",
+    "a": "It is app software on an ordinary phone. Its protection depends on that phone staying offline and locked."
+   },
+   {
+    "q": "Do I need Cake Wallet?",
+    "a": "Yes, for viewing balances and sending."
+   },
+   {
+    "q": "Does it work with desktop Cake Wallet?",
+    "a": "No. Pairing needs Cake Wallet on Android, iPhone or iPad."
+   }
+  ],
+  "actions": [],
+  "checkedOn": "December 27, 2026",
+  "installSource": "https://docs.cakewallet.com/cupcake/getting-started"
+ },
+ "tools/nunchuk": {
+  "heading": "Require more than one key to move your Bitcoin.",
+  "qas": [
+   {
+    "q": "Do I need an account?",
+    "a": "Not for a self-managed wallet. Paid and collaborative features use one."
+   },
+   {
+    "q": "Is it free?",
+    "a": "The wallet is free. Assisted plans are paid."
+   },
+   {
+    "q": "Can I use my own server?",
+    "a": "Yes, an Electrum server."
+   }
+  ],
+  "actions": [],
+  "checkedOn": "December 27, 2026",
+  "installSource": "https://nunchuk.io/"
+ },
+ "tools/robosats": {
+  "heading": "Buy or sell bitcoin peer to peer without handing over ID.",
+  "qas": [
+   {
+    "q": "Do I need ID or an account?",
+    "a": "No."
+   },
+   {
+    "q": "Who holds the money?",
+    "a": "Bitcoin is locked in Lightning hold invoices during the trade. Coordinators settle disputes, so choose one with care."
+   },
+   {
+    "q": "Is it finished software?",
+    "a": "No, releases are alpha and security fixes have shipped this year."
+   }
+  ],
+  "actions": [],
+  "checkedOn": "December 27, 2026",
+  "installSource": "https://learn.robosats.org/docs/access/"
+ },
+ "tools/bisq": {
+  "heading": "A peer-to-peer exchange that runs on your own computer.",
+  "qas": [
+   {
+    "q": "Do I need ID or an account?",
+    "a": "No."
+   },
+   {
+    "q": "Can I trade Monero?",
+    "a": "Yes, on Bisq 1."
+   },
+   {
+    "q": "Is it risk free?",
+    "a": "No. It had an exploit in May 2026, and payment disputes can happen."
+   }
+  ],
+  "actions": [],
+  "checkedOn": "December 27, 2026",
+  "installSource": "https://bisq.network/downloads/"
+ },
+ "tools/obtainium": {
+  "heading": "Get app updates straight from each project's releases.",
+  "qas": [
+   {
+    "q": "Do I need an account?",
+    "a": "No."
+   },
+   {
+    "q": "Is it an app store?",
+    "a": "No. It downloads from sources you choose and nobody reviews them for you."
+   },
+   {
+    "q": "Does it work on iPhone?",
+    "a": "No, Android only."
+   }
+  ],
+  "actions": [],
+  "checkedOn": "December 27, 2026",
+  "installSource": "https://github.com/ImranR98/Obtainium#installation"
+ },
+ "tools/f-droid": {
+  "heading": "An Android app store for free and open-source apps.",
+  "qas": [
+   {
+    "q": "Do I need an account?",
+    "a": "No."
+   },
+   {
+    "q": "Are all the apps free?",
+    "a": "Yes, the main repository carries free and open-source apps."
+   },
+   {
+    "q": "Why do some updates arrive later?",
+    "a": "F-Droid builds apps itself, which can take longer than the developer's own release."
+   }
+  ],
+  "actions": [],
+  "checkedOn": "December 27, 2026",
+  "installSource": "https://f-droid.org/docs/Get_F-Droid/"
  }
 }

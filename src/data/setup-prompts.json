@@ -2012,5 +2012,97 @@
         "stop": "docker compose --project-name aigov-quickstart down without -v"
       }
     }
+  },
+  "tools/aqua": {
+    "purpose": "A phone wallet for Bitcoin, Lightning and Liquid assets where you hold the keys",
+    "cls": "wallet",
+    "checkedOn": "2026-12-27",
+    "methods": {
+      "Android": {},
+      "iPhone": {}
+    }
+  },
+  "tools/bull-wallet": {
+    "purpose": "A Bitcoin-only phone wallet from Bull Bitcoin with Lightning, Liquid and your own server support",
+    "cls": "wallet",
+    "checkedOn": "2026-12-27",
+    "methods": {
+      "Android": {},
+      "iPhone": {}
+    }
+  },
+  "tools/zeus": {
+    "purpose": "A Lightning wallet that runs a node on your phone or remote-controls your own node",
+    "cls": "wallet",
+    "checkedOn": "2026-12-27",
+    "methods": {
+      "Android": {},
+      "iPhone": {}
+    }
+  },
+  "tools/cake-wallet": {
+    "purpose": "A Monero, Bitcoin and multi-coin wallet for phones and computers that can use your own node",
+    "cls": "wallet",
+    "checkedOn": "2026-12-27",
+    "methods": {
+      "Android": {},
+      "iPhone": {},
+      "Linux, Windows and macOS": {}
+    }
+  },
+  "tools/cupcake": {
+    "purpose": "Turns a spare offline phone into a signer for Monero and Bitcoin, paired with Cake Wallet by QR code",
+    "cls": "wallet",
+    "checkedOn": "2026-12-27",
+    "methods": {
+      "Android": {},
+      "iPhone": {}
+    }
+  },
+  "tools/nunchuk": {
+    "purpose": "A Bitcoin multisig wallet for phones and computers that works with hardware signers",
+    "cls": "wallet",
+    "checkedOn": "2026-12-27",
+    "methods": {
+      "Android": {},
+      "Linux, Windows and macOS": {},
+      "iPhone": {}
+    }
+  },
+  "tools/robosats": {
+    "purpose": "Trade bitcoin for national currencies peer to peer over Lightning, with no ID, through Tor",
+    "cls": "wallet",
+    "checkedOn": "2026-12-27",
+    "methods": {
+      "Tor Browser": {},
+      "Android": {},
+      "Linux, Windows and macOS": {}
+    }
+  },
+  "tools/bisq": {
+    "purpose": "A desktop peer-to-peer bitcoin exchange that runs over Tor with no accounts or ID checks",
+    "cls": "wallet",
+    "checkedOn": "2026-12-27",
+    "methods": {
+      "Linux": {},
+      "Windows and macOS": {},
+      "NixOS": {}
+    }
+  },
+  "tools/obtainium": {
+    "purpose": "Install and update Android apps straight from each project's own release page",
+    "cls": "desktop",
+    "checkedOn": "2026-12-27",
+    "methods": {
+      "Android": {}
+    }
+  },
+  "tools/f-droid": {
+    "purpose": "An app store for Android that offers only free and open-source apps, with no account",
+    "cls": "desktop",
+    "checkedOn": "2026-12-27",
+    "methods": {
+      "Android": {}
+    }
   }
 }

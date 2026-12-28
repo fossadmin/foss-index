@@ -2574,5 +2574,130 @@
     "note": "bug reports and testing help."
    }
   ]
+ },
+ "tools/aqua": {
+  "checkedOn": "2026-12-27",
+  "routes": [
+   {
+    "label": "Report an issue",
+    "href": "https://github.com/AquaWallet/aqua-wallet/issues",
+    "note": "bug reports and testing help."
+   }
+  ]
+ },
+ "tools/bull-wallet": {
+  "checkedOn": "2026-12-27",
+  "routes": [
+   {
+    "label": "Contribute",
+    "href": "https://github.com/SatoshiPortal/bullbitcoin-mobile/blob/main/CONTRIBUTING.md",
+    "note": "the project's contribution guide."
+   },
+   {
+    "label": "Report an issue",
+    "href": "https://github.com/SatoshiPortal/bullbitcoin-mobile/issues",
+    "note": "bug reports and testing help."
+   }
+  ]
+ },
+ "tools/zeus": {
+  "checkedOn": "2026-12-27",
+  "routes": [
+   {
+    "label": "Contribute",
+    "href": "https://github.com/ZeusLN/zeus/blob/master/CONTRIBUTING.md",
+    "note": "the project's contribution guide."
+   },
+   {
+    "label": "Report an issue",
+    "href": "https://github.com/ZeusLN/zeus/issues",
+    "note": "bug reports and testing help."
+   }
+  ]
+ },
+ "tools/cake-wallet": {
+  "checkedOn": "2026-12-27",
+  "routes": [
+   {
+    "label": "Report an issue",
+    "href": "https://github.com/cake-tech/cake_wallet/issues",
+    "note": "bug reports and testing help."
+   }
+  ]
+ },
+ "tools/cupcake": {
+  "checkedOn": "2026-12-27",
+  "routes": [
+   {
+    "label": "Report an issue",
+    "href": "https://github.com/cake-tech/cupcake/issues",
+    "note": "bug reports and testing help."
+   }
+  ]
+ },
+ "tools/nunchuk": {
+  "checkedOn": "2026-12-27",
+  "routes": [
+   {
+    "label": "Report an issue",
+    "href": "https://github.com/nunchuk-io/nunchuk-android/issues",
+    "note": "bug reports and testing help."
+   }
+  ]
+ },
+ "tools/robosats": {
+  "checkedOn": "2026-12-27",
+  "routes": [
+   {
+    "label": "Contribute",
+    "href": "https://github.com/RoboSats/robosats/blob/main/CONTRIBUTING.md",
+    "note": "the project's contribution guide."
+   },
+   {
+    "label": "Report an issue",
+    "href": "https://github.com/RoboSats/robosats/issues",
+    "note": "bug reports and testing help."
+   }
+  ]
+ },
+ "tools/bisq": {
+  "checkedOn": "2026-12-27",
+  "routes": [
+   {
+    "label": "Contribute",
+    "href": "https://github.com/bisq-network/bisq/blob/master/CONTRIBUTING.md",
+    "note": "the project's contribution guide."
+   },
+   {
+    "label": "Report an issue",
+    "href": "https://github.com/bisq-network/bisq/issues",
+    "note": "bug reports and testing help."
+   }
+  ]
+ },
+ "tools/obtainium": {
+  "checkedOn": "2026-12-27",
+  "routes": [
+   {
+    "label": "Contribute",
+    "href": "https://github.com/ImranR98/Obtainium/blob/main/docs/CONTRIBUTING.md",
+    "note": "the project's contribution guide."
+   },
+   {
+    "label": "Report an issue",
+    "href": "https://github.com/ImranR98/Obtainium/issues",
+    "note": "bug reports and testing help."
+   }
+  ]
+ },
+ "tools/f-droid": {
+  "checkedOn": "2026-12-27",
+  "routes": [
+   {
+    "label": "Report an issue",
+    "href": "https://gitlab.com/fdroid/fdroidclient/-/issues",
+    "note": "bug reports and testing help."
+   }
+  ]
  }
 }

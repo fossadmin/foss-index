@@ -1082,3 +1082,63 @@ The official writing-about page asks for advance contact for logos and other vis
 
 ## hermes-agent-mark.svg
 - Original two-letter mark made for the FOSS Index for Hermes Agent. It is not the project's logo.
+
+## AQUA Wallet
+- Project: AQUA Wallet
+- Source: https://github.com/AquaWallet/aqua-wallet
+- Project license: MIT. The icon is shown only to identify the project; no endorsement implied.
+- Changes: resized to at most 128 px.
+
+## Bull Wallet
+- Project: Bull Wallet
+- Source: https://github.com/SatoshiPortal/bullbitcoin-mobile
+- Project license: MIT. The icon is shown only to identify the project; no endorsement implied.
+- Changes: resized to at most 128 px.
+
+## ZEUS
+- Project: ZEUS
+- Source: https://github.com/ZeusLN/zeus
+- Project license: AGPL-3.0-or-later. The icon is shown only to identify the project; no endorsement implied.
+- Changes: resized to at most 128 px.
+
+## Cake Wallet
+- Project: Cake Wallet
+- Source: https://github.com/cake-tech/cake_wallet
+- Project license: MIT. The icon is shown only to identify the project; no endorsement implied.
+- Changes: resized to at most 128 px.
+
+## Cupcake
+- Project: Cupcake
+- Source: https://github.com/cake-tech/cupcake
+- Project license: GPL-3.0. The icon is shown only to identify the project; no endorsement implied.
+- Changes: resized to at most 128 px.
+
+## Nunchuk
+- Project: Nunchuk
+- Source: https://github.com/nunchuk-io/nunchuk-android
+- Project license: GPL-3.0. The icon is shown only to identify the project; no endorsement implied.
+- Changes: resized to at most 128 px.
+
+## RoboSats
+- Project: RoboSats
+- Source: https://github.com/RoboSats/robosats
+- Project license: AGPL-3.0. The icon is shown only to identify the project; no endorsement implied.
+- Changes: resized to at most 128 px.
+
+## Bisq
+- Project: Bisq
+- Source: https://github.com/bisq-network/bisq
+- Project license: AGPL-3.0. The icon is shown only to identify the project; no endorsement implied.
+- Changes: resized to at most 128 px.
+
+## Obtainium
+- Project: Obtainium
+- Source: https://github.com/ImranR98/Obtainium
+- Project license: GPL-3.0. The icon is shown only to identify the project; no endorsement implied.
+- Changes: resized to at most 128 px.
+
+## F-Droid
+- Project: F-Droid
+- Source: https://gitlab.com/fdroid/fdroidclient
+- Project license: GPL-3.0. The icon is shown only to identify the project; no endorsement implied.
+- Changes: resized to at most 128 px.

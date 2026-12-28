@@ -1126,3 +1126,63 @@ Pi-hole's screenshot still needs a supported replacement or permission. The Comm
 - Source: https://github.com/AIGovDev/aigov-core/blob/main/docs/media/cli-help-v0.2.1.png
 - Repository license: AGPL-3.0-only, license copy in licenses/aigov-core-LICENSE.txt. No separate screenshot license is claimed.
 - Changes: converted to WebP.
+
+## aqua.webp
+- Project: AQUA Wallet
+- Source: https://aqua.net/
+- The project's own published image. No separate screenshot license is stated or claimed; shown to identify the software.
+- Changes: resized if large, converted to WebP.
+
+## bull-wallet.webp
+- Project: Bull Wallet
+- Source: https://wallet.bullbitcoin.com/
+- The project's own published image. No separate screenshot license is stated or claimed; shown to identify the software.
+- Changes: resized if large, converted to WebP.
+
+## zeus.webp
+- Project: ZEUS
+- Source: https://play.google.com/store/apps/details?id=app.zeusln.zeus
+- The project's own published image. No separate screenshot license is stated or claimed; shown to identify the software.
+- Changes: resized if large, converted to WebP.
+
+## cake-wallet.webp
+- Project: Cake Wallet
+- Source: https://play.google.com/store/apps/details?id=com.cakewallet.cake_wallet
+- The project's own published image. No separate screenshot license is stated or claimed; shown to identify the software.
+- Changes: resized if large, converted to WebP.
+
+## cupcake.webp
+- Project: Cupcake
+- Source: https://play.google.com/store/apps/details?id=com.cakewallet.cupcake
+- The project's own published image. No separate screenshot license is stated or claimed; shown to identify the software.
+- Changes: resized if large, converted to WebP.
+
+## nunchuk.webp
+- Project: Nunchuk
+- Source: https://play.google.com/store/apps/details?id=io.nunchuk.android
+- The project's own published image. No separate screenshot license is stated or claimed; shown to identify the software.
+- Changes: resized if large, converted to WebP.
+
+## robosats.webp
+- Project: RoboSats
+- Source: https://github.com/RoboSats/robosats/tree/main/fastlane/metadata/en-US/images/phoneScreenshots
+- Repository license: AGPL-3.0, license copy in licenses/robosats-LICENSE.txt. No separate screenshot license is claimed.
+- Changes: converted to WebP.
+
+## bisq.webp
+- Project: Bisq
+- Source: https://bisq.network/
+- The project's own published image. No separate screenshot license is stated or claimed; shown to identify the software.
+- Changes: resized if large, converted to WebP.
+
+## obtainium.webp
+- Project: Obtainium
+- Source: https://github.com/ImranR98/Obtainium/blob/main/assets/screenshots/1.apps.png
+- Repository license: GPL-3.0, license copy in licenses/obtainium-LICENSE.txt. No separate screenshot license is claimed.
+- Changes: converted to WebP.
+
+## f-droid.webp
+- Project: F-Droid
+- Source: https://gitlab.com/fdroid/fdroidclient/-/tree/master/src/full/fastlane/metadata/android/en-US/images/phoneScreenshots
+- Repository license: GPL-3.0, license copy in licenses/f-droid-LICENSE.txt. No separate screenshot license is claimed.
+- Changes: converted to WebP.
