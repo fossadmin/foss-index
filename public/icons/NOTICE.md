@@ -883,11 +883,11 @@ The official writing-about page asks for advance contact for logos and other vis
 - Terms: Publisher-provided material. No separate image licence claimed.
 - Changes: Resized or converted to PNG where needed. Identification only; the mark belongs to its publisher.
 
-## BitMatch (icon not used)
+## bitmatch.png
 - Project: BitMatch
-- Official icon: https://bitmatchapp.github.io/assets/icon.png?v=032
-- Branding terms: https://github.com/BitmatchApp/Bitmatch/blob/v0.3.2/BRANDING.md
-- The project directs prospective users of its branding to get in touch. Their icon is not used. The listing shows the FOSS Index's own two-letter mark.
+- Source: https://raw.githubusercontent.com/BitmatchApp/Bitmatch/main/docs/icon.png
+- Used with permission: the maintainer approved the official icon for this listing on December 27, 2026: https://github.com/BitmatchApp/Bitmatch/discussions/102
+- The BitMatch name and icon belong to the project: https://github.com/BitmatchApp/Bitmatch/blob/v0.3.2/BRANDING.md
 
 ## qino-cms.svg
 - Project: Qino CMS
@@ -1073,9 +1073,6 @@ The official writing-about page asks for advance contact for logos and other vis
 
 ## bootvine-mark.svg
 - Original two-letter mark made for the FOSS Index for bootvine. It is not the project's logo.
-
-## bitmatch-mark.svg
-- Original two-letter mark made for the FOSS Index for BitMatch. It is not the project's logo.
 
 ## synapse-mark.svg
 - Original two-letter mark made for the FOSS Index for Synapse. It is not the project's logo.

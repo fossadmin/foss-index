@@ -960,8 +960,9 @@ Pi-hole's screenshot still needs a supported replacement or permission. The Comm
 ## bitmatch.webp
 - Project: BitMatch
 - Credit: BitMatch.
-- Source: https://bitmatchapp.github.io/assets/mac.png?v=032
-- Project-published Mac transfer queue. No separate screenshot license is claimed.
+- Source: https://raw.githubusercontent.com/BitmatchApp/Bitmatch/main/docs/screenshots/mac-queue-0.3.2.png
+- Used with permission: the maintainer approved this screenshot for the listing on December 27, 2026: https://github.com/BitmatchApp/Bitmatch/discussions/102
+- Mac transfer queue. No separate screenshot license is claimed.
 - Changes: converted to WebP; no resizing, cropping or compositing.
 
 ## qino-cms.webp

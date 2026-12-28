@@ -13,7 +13,7 @@ const prompts = JSON.parse(read('src/data/setup-prompts.json'));
 // (or its terms need permission we do not have), we use our own two-letter
 // mark and set iconOriginal so the page says it is ours.
 const SOURCE_IMAGE_ONLY = new Set(['tools/opencode','tools/pi-coding-agent','tools/hermes-agent','tools/llama-cpp']);
-const OWN_MARK = new Set(['tools/bootvine','tools/bitmatch','tools/synapse','tools/hermes-agent']);
+const OWN_MARK = new Set(['tools/bootvine','tools/synapse','tools/hermes-agent']);
 const LEAD_INS = new Set(['Try it and keep a way out', 'License and what is bundled']);
 const FOLLOW_UPS = new Set(['First steps', 'First use', "Why it's listed", 'Support and contribute']);
 

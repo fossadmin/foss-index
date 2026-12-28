@@ -5,9 +5,8 @@ added: 2026-12-20
 category: Backup
 tags:
 - Local-first
-icon: bitmatch-mark.svg
+icon: bitmatch.png
 mark: BM
-iconOriginal: true
 repository: https://github.com/bitmatchapp/bitmatch
 license: MIT
 screenshot:
@@ -16,8 +15,8 @@ screenshot:
   width: 1778
   height: 1294
   credit: BitMatch
-  sourceUrl: https://bitmatchapp.github.io/assets/mac.png?v=032
-  captionNote: "Mac transfer queue shown on the project's site."
+  sourceUrl: https://github.com/BitmatchApp/Bitmatch/blob/main/docs/screenshots/mac-queue-0.3.2.png
+  captionNote: "Mac transfer queue, used with the maintainer's permission."
 ---
 
 BitMatch copies footage from a camera card to one or more destinations and keeps a record of what was copied and verified. You can queue cards during a transfer and use History to check what completed, failed or still needs review.
