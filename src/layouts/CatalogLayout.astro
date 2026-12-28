@@ -50,14 +50,14 @@ const canonicalUrl = canonical ?? (Astro.site ? new URL(Astro.url.pathname, Astr
         <p class="rail-intro">Discover &amp; Support</p>
         <div class="rail-collapse" id="rail-collapse">
         <nav aria-label="Directory categories" class="category-nav">
-          <p class="eyebrow">01 / Browse</p>
+          <p class="eyebrow">Browse</p>
           <a class:list={['nav-item', { selected: active === 'all' }]} aria-current={active === 'all' ? 'page' : undefined} href={base} data-all-nav={active === 'all' ? '' : undefined}><span>All tools</span><span class="count">{tools.length}</span></a>
           <a class="nav-item" data-saved-nav href={`${base}#saved`} hidden tabindex="-1"><span>Saved</span><span class="count" data-saved-count>0</span></a>
           {groups.map(c => <a class:list={['nav-item', { selected: active === c.slug }]} aria-current={active === c.slug ? 'page' : undefined} href={`${base}browse/${c.slug}/`}><span>{c.name}</span><span class="count">{c.count}</span></a>)}
           <a class:list={['nav-item', { selected: active === 'tags' }]} aria-current={active === 'tags' ? 'page' : undefined} href={`${base}tags/`}><span>Browse tags</span><span class="count">{tags.length}</span></a>
         </nav>
         <div class="rail-bottom">
-          <p class="eyebrow">02 / The project</p>
+          <p class="eyebrow">The project</p>
           <nav aria-label="About the index"><a href={`${base}about/`}>About the index</a><a href={`${base}funding/`}>Funding, explained</a><a href={`${base}submit/`}>Submit a tool</a><a href={`${base}sponsor/`}>Sponsor the index</a><a href={`${base}hardware-and-services/`}>Hardware and services</a><a href={`${base}about/#source-code-and-license`}>Source code and license</a></nav>
           <a class="parent-brand" href="https://fossadmin.com">A FOSSadmin project <span aria-hidden="true">↗</span></a>
         </div>
