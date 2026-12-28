@@ -15,6 +15,8 @@ import SetupPrompt from '../components/SetupPrompt.astro';
 import QuickStartPairing from '../components/QuickStartPairing.astro';
 import { buildSetupPrompts } from '../lib/setup-prompt-text.js';
 import { toolFeedPath } from '../lib/feeds.mjs';
+import pageTitles from '../data/page-titles.json';
+import { toolStructuredData } from '../lib/structured-data.mjs';
 export async function getStaticPaths() { return (await getCollection('docs')).map(entry => ({ params: { slug: entry.id }, props: { entry } })); }
 const { entry } = Astro.props;
 const { Content } = await render(entry);
@@ -22,6 +24,10 @@ const { tools, groups } = await catalog();
 const tool = tools.find(t => t.id === entry.id);
 const licInfo = tool?.license ? (licenses as Record<string, { summary: string; url: string }>)[tool.license] : undefined;
 const data = entry.data;
+const kind = (pageTitles as Record<string, string>)[entry.id];
+const structuredData = entry.id.startsWith('tools/')
+  ? toolStructuredData({ data, url: new URL(Astro.url.pathname, Astro.site).href, support: (platformSupport as Record<string, any>)[entry.id] })
+  : undefined;
 const promptRecord = (setupPrompts as Record<string, any>)[entry.id];
 const brief = (decisionBriefs as Record<string, any>)[entry.id];
 const preview = (previews as Record<string, { src: string; note: string }>)[entry.id];
@@ -38,7 +44,7 @@ const links = [
   { label: 'Polar', url: funding.polar }, { label: 'Liberapay', url: funding.liberapay }, ...(funding.custom ?? []),
 ].filter(l => l.url);
 ---
-<CatalogLayout title={data.title} description={data.description} active={data.category ? browseSlugForCategory(data.category) : ''} serifBody={['about', 'funding', 'submit', 'sponsor', 'support', 'hardware-and-services'].includes(entry.id)}>
+<CatalogLayout title={data.title} pageTitle={kind ? `${data.title}, ${kind}` : data.title} structuredData={structuredData} description={data.description} active={data.category ? browseSlugForCategory(data.category) : ''} serifBody={['about', 'funding', 'submit', 'sponsor', 'support', 'hardware-and-services'].includes(entry.id)}>
   <article class="detail">
     <a class="back-link" href={import.meta.env.BASE_URL}>← All tools</a>
     <header class="detail-heading">

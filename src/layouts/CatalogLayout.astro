@@ -4,8 +4,9 @@ import interRegular from '../assets/fonts/inter-latin-400-normal.woff2?url';
 import interSemibold from '../assets/fonts/inter-latin-600-normal.woff2?url';
 import loraMedium from '../assets/fonts/lora-latin-500-normal.woff2?url';
 import { catalog } from '../lib/catalog';
+import { jsonForScript } from '../lib/structured-data.mjs';
 const { groups, tools, tags } = await catalog();
-const { title = 'Discover open source.', description = 'Discover open source. Support the projects.', active = 'all', canonical, ogImage = 'https://fossindex.org/og-image.png', ogImageWidth = '1200', ogImageHeight = '630', ogImageType = 'image/png', serifBody = false } = Astro.props;
+const { title = 'Discover open source.', description = 'Discover open source. Support the projects.', active = 'all', canonical, ogImage = 'https://fossindex.org/og-image.png', ogImageWidth = '1200', ogImageHeight = '630', ogImageType = 'image/png', serifBody = false, pageTitle = title, structuredData } = Astro.props;
 const base = import.meta.env.BASE_URL;
 const crumbs = Astro.url.pathname.slice(base.replace(/\/$/, '').length).split('/').filter(Boolean);
 const canonicalUrl = canonical ?? (Astro.site ? new URL(Astro.url.pathname, Astro.site).href : undefined);
@@ -14,9 +15,9 @@ const canonicalUrl = canonical ?? (Astro.site ? new URL(Astro.url.pathname, Astr
 <html lang="en">
   <head>
     <meta charset="utf-8" /><meta name="viewport" content="width=device-width" />
-    <title>{title} | FOSS Index</title><meta name="description" content={description} />
+    <title>{pageTitle} | FOSS Index</title><meta name="description" content={description} />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content={`${title} | FOSS Index`} />
+    <meta property="og:title" content={`${pageTitle} | FOSS Index`} />
     <meta property="og:description" content={description} />
     <meta property="og:image" content={ogImage} />
     <meta property="og:image:width" content={ogImageWidth} />
@@ -25,6 +26,7 @@ const canonicalUrl = canonical ?? (Astro.site ? new URL(Astro.url.pathname, Astr
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content={ogImage} />
     {canonicalUrl && <link rel="canonical" href={canonicalUrl} />}
+    {structuredData && <script is:inline type="application/ld+json" set:html={jsonForScript(structuredData)} />}
     <link rel="icon" type="image/svg+xml" href={`${base}favicon.svg`} />
     <script is:inline>
       document.documentElement.classList.add('js');
