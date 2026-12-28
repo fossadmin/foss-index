@@ -7,9 +7,8 @@ tags:
 - Self-hosted
 - Docker
 - AI agents
-icon: aigov-core.svg
+icon: aigov-core.png
 mark: AG
-iconOriginal: true
 repository: https://github.com/AIGovDev/aigov-core
 license: AGPL-3.0-only
 screenshot:

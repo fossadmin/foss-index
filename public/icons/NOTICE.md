@@ -1062,8 +1062,11 @@ The official writing-about page asks for advance contact for logos and other vis
 - Terms: published in the AGPL-3.0 repository. Shown only to identify the project; no endorsement implied.
 - Changes: resized to at most 128 px.
 
-## AIGov Core
-- Original two-letter mark made for the FOSS Index. It is not the project's logo.
+## aigov-core.png
+- Project: AIGov Core
+- Source: https://raw.githubusercontent.com/AIGovDev/aigov-core/aad5b3dec2c0c63789f28ba2d8fa1d234fd9e78a/assets/aigov-core-icon-512.png
+- Used with permission: a project collaborator supplied this icon for the listing on December 28, 2026: https://github.com/AIGovDev/aigov-core/issues/725#issuecomment-8145214025
+- Changes: none. The mark belongs to the project.
 
 ## joplin.svg
 - Project: Joplin
